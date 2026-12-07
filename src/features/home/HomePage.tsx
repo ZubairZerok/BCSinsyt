@@ -73,7 +73,7 @@ export function HomePage() {
         )}
       </header>
 
-      <div className="grid gap-5 lg:grid-cols-3 lg:gap-6">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-3 lg:gap-6">
         <div className="space-y-5 lg:col-span-2 lg:space-y-6">
           {/* Hero: readiness */}
           <Card tone="lime" pad="lg" className="relative overflow-hidden">
@@ -200,7 +200,7 @@ export function HomePage() {
                 </Link>
               }
             />
-            <Card pad="sm" className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
+            <Card pad="sm" className="grid grid-cols-1 gap-x-6 gap-y-1 sm:grid-cols-2">
               {SUBJECTS.map((sub) => {
                 const p = perf.find((x) => x.code === sub.code)!;
                 const acc = p.accuracy;

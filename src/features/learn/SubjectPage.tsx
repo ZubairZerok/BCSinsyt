@@ -141,7 +141,7 @@ export default function SubjectPage() {
       {subjectLessons.length > 0 && (
         <section>
           <SectionTitle title="বিস্তারিত পাঠ" />
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {subjectLessons.map((l) => {
               const p = lessons[l.lesson.id];
               return (

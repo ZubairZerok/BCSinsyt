@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { useNavigate } from 'react-router-dom';
 import { BookOpen, CornerDownLeft, FileQuestion, Hash, Layers, Newspaper, Search, Sparkles, Target, Zap } from 'lucide-react';
 import { cn } from '../../lib/cn';
+import { bn } from '../../lib/bn';
 import { useStore } from '../../lib/store';
 import { ALL_NAV } from './nav';
 import { LESSONS, SUBJECTS, TOPICS, allNews, allQuestions, subjectName } from '../../services/content';
@@ -72,7 +73,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
     });
     SUBJECTS.forEach((s) => {
       const sc = scoreMatch(q, s.nameBn, s.nameEn);
-      if (sc) out.push({ id: 'sub' + s.code, group: 'বিষয়', title: s.nameBn, subtitle: `${s.nameEn} • প্রিলিতে ${s.marks} নম্বর`, to: `/learn/${s.code}`, icon: <BookOpen />, score: sc });
+      if (sc) out.push({ id: 'sub' + s.code, group: 'বিষয়', title: s.nameBn, subtitle: `${s.nameEn} • প্রিলিতে ${bn(s.marks)} নম্বর`, to: `/learn/${s.code}`, icon: <BookOpen />, score: sc });
     });
     LESSONS.forEach((l) => {
       const sc = scoreMatch(q, l.lesson.titleBn, `${l.lesson.titleEn} ${l.lesson.subtitleBn ?? ''} ${l.subtopicTitleBn}`);
@@ -84,7 +85,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
       const sc = scoreMatch(q, t.nameBn, t.nameEn);
       if (sc) {
         topicCount++;
-        out.push({ id: 'top' + t.id, group: 'টপিক', title: t.nameBn, subtitle: `${subjectName(t.subject)} • ১০ পরীক্ষায় ${t.total}টি প্রশ্ন`, to: `/insights?topic=${encodeURIComponent(t.id)}`, icon: <Hash />, score: sc });
+        out.push({ id: 'top' + t.id, group: 'টপিক', title: t.nameBn, subtitle: `${subjectName(t.subject)} • ১০ পরীক্ষায় ${bn(t.total)}টি প্রশ্ন`, to: `/insights?topic=${encodeURIComponent(t.id)}`, icon: <Hash />, score: sc });
       }
     }
     let qCount = 0;

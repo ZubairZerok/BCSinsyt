@@ -75,26 +75,31 @@ function SidebarProfile() {
 
 function Sidebar({ onSearch }: { onSearch: () => void }) {
   const { pathname } = useLocation();
+  const navRef = React.useRef<HTMLElement>(null);
+  // On short laptop screens the menu scrolls; keep the current page visible.
+  useEffect(() => {
+    navRef.current?.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest' });
+  }, [pathname]);
   return (
     <aside className="fixed inset-y-0 left-0 z-40 hidden w-[264px] flex-col p-3 lg:flex">
       <div className="glass flex h-full flex-col rounded-[28px] p-3">
-        <div className="flex items-center justify-between px-2 pb-3 pt-1.5">
+        <div className="flex items-center justify-between px-2 pb-2.5 pt-1">
           <Logo />
           <StreakChip />
         </div>
         <button
           onClick={onSearch}
-          className="mb-3 flex h-10 items-center gap-2 rounded-xl border border-ink-200/70 bg-white/70 px-3 text-[13.5px] text-ink-500 transition hover:border-ink-300 hover:text-ink-800"
+          className="mb-2.5 flex h-10 items-center gap-2 rounded-xl border border-ink-200/70 bg-white/70 px-3 text-[13.5px] text-ink-500 transition hover:border-ink-300 hover:text-ink-800"
         >
           <Search className="h-4 w-4" />
           <span className="flex-1 text-left">খুঁজুন…</span>
           <Kbd>Ctrl</Kbd>
           <Kbd>K</Kbd>
         </button>
-        <nav className="no-scrollbar -mx-1 flex-1 space-y-4 overflow-y-auto px-1" aria-label="প্রধান মেনু">
+        <nav ref={navRef} className="no-scrollbar -mx-1 min-h-0 flex-1 space-y-3 overflow-y-auto px-1" aria-label="প্রধান মেনু">
           {NAV_GROUPS.map((g) => (
             <div key={g.title}>
-              <div className="eyebrow mb-1 px-3 text-[11px]">{g.title}</div>
+              <div className="eyebrow mb-0.5 px-3 text-[11px]">{g.title}</div>
               <ul className="space-y-0.5">
                 {g.items.map((item) => {
                   const active = isActivePath(pathname, item.to);
@@ -105,7 +110,7 @@ function Sidebar({ onSearch }: { onSearch: () => void }) {
                         to={item.to}
                         end={item.to === '/'}
                         className={cn(
-                          'group flex h-10 items-center gap-3 rounded-xl px-3 text-[14px] font-medium transition',
+                          'group flex h-9 items-center gap-3 rounded-xl px-3 text-[14px] font-medium transition',
                           active ? 'bg-ink-900 text-white shadow-sm' : 'text-ink-600 hover:bg-white/80 hover:text-ink-900'
                         )}
                       >
@@ -119,7 +124,7 @@ function Sidebar({ onSearch }: { onSearch: () => void }) {
             </div>
           ))}
         </nav>
-        <div className="mt-3 border-t pt-2 hairline">
+        <div className="mt-2 border-t pt-2 hairline">
           <SidebarProfile />
         </div>
       </div>
@@ -259,7 +264,7 @@ export function PageFallback() {
     <div className="space-y-4 pt-2" aria-busy="true" aria-label="লোড হচ্ছে">
       <Skeleton className="h-8 w-48" />
       <Skeleton className="h-4 w-72 max-w-full" />
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
         <Skeleton className="h-28" />
         <Skeleton className="h-28" />
         <Skeleton className="h-28" />

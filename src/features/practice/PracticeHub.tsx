@@ -117,7 +117,7 @@ export default function PracticeHub() {
       )}
 
       {/* Main modes */}
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {[
           { preset: { kind: 'quick' } as Preset, icon: Zap, title: 'দ্রুত কুইজ', hint: '১০ প্রশ্ন • ৬ মিনিট', tone: 'lime' as const },
           { preset: { kind: 'model' } as Preset, icon: Target, title: 'মিনি মডেল টেস্ট', hint: '৫০ প্রশ্ন • ৩০ মিনিট • নম্বর অনুপাতে', tone: 'glass' as const },

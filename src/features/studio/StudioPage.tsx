@@ -219,7 +219,7 @@ function QuestionsTab() {
                     <Badge tone="lime">{SUBJECT_SHORT[q.subjectCode]}</Badge>
                   </div>
                   <p className="text-[14.5px] font-semibold leading-snug">{q.questionTextBn}</p>
-                  <div className="mt-2 grid gap-1 sm:grid-cols-2">
+                  <div className="mt-2 grid grid-cols-1 gap-1 sm:grid-cols-2">
                     {q.options.map((o, i) => (
                       <div key={o.key} className={cn('flex items-center gap-2 rounded-lg px-2 py-1 text-[13px]', o.isCorrect ? 'bg-brand-100 font-semibold text-brand-900' : 'text-ink-600')}>
                         <span className="text-ink-400">{optionLabel(i)}.</span>
@@ -439,7 +439,7 @@ function CardsTab() {
   };
 
   return (
-    <div className="grid gap-5 lg:grid-cols-2">
+    <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
       <section>
         <SectionTitle title="দ্রুত কার্ড তৈরি" hint="প্রতি লাইনে একটি কার্ড: সামনে | পেছনে" />
         <Card>
@@ -541,7 +541,7 @@ function BulkTab({ onDone }: { onDone: () => void }) {
   };
 
   return (
-    <div className="grid gap-5 lg:grid-cols-2">
+    <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
       <section>
         <SectionTitle
           title="প্রশ্ন পেস্ট করুন"
@@ -584,7 +584,7 @@ function BulkTab({ onDone }: { onDone: () => void }) {
                 <div className="min-w-0 flex-1">
                   <p className="text-[14px] font-semibold leading-snug">{b.question ?? '—'}</p>
                   {b.options && (
-                    <div className="mt-1.5 grid gap-1 sm:grid-cols-2">
+                    <div className="mt-1.5 grid grid-cols-1 gap-1 sm:grid-cols-2">
                       {b.options.map((o, j) => (
                         <div key={j} className={cn('rounded-lg px-2 py-0.5 text-[12.5px]', b.answer === j ? 'bg-brand-100 font-semibold text-brand-900' : 'text-ink-600')}>
                           {optionLabel(j)}. {o}

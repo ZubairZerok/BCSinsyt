@@ -64,7 +64,7 @@ export default function LearnHub() {
       )}
 
       <SectionTitle title="সব বিষয়" hint="প্রিলিমিনারির নম্বর অনুযায়ী" />
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {[...SUBJECTS]
           .sort((a, b) => b.marks - a.marks)
           .map((s) => {

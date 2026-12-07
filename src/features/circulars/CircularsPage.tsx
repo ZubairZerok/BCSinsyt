@@ -65,7 +65,7 @@ export default function CircularsPage() {
         }
       />
 
-      <div className="grid gap-5 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-5">
         <div className="space-y-5 lg:col-span-3">
           <section>
             <SectionTitle title="আমার ট্র্যাকার" hint={circulars.length ? `${bn(circulars.length)}টি বিজ্ঞপ্তি` : undefined} />

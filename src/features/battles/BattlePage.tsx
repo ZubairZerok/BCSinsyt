@@ -121,7 +121,7 @@ function Lobby() {
       </div>
 
       <SectionTitle title="প্রতিপক্ষ বেছে নিন" hint="রেটিং যত কাছাকাছি, লড়াই তত সমান" />
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
         {(Object.keys(BOTS) as Level[]).map((lv) => {
           const b = BOTS[lv];
           const winGain = eloChange(elo, b.elo, 1);

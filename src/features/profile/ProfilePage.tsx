@@ -155,7 +155,7 @@ export default function ProfilePage() {
         <Stat label="মোট XP" value={bn(profile.xp)} icon={<Award />} />
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-5">
         <div className="space-y-5 lg:col-span-3">
           <section>
             <SectionTitle title="কার্যকলাপ" hint={`গত ${bn(WEEKS)} সপ্তাহ • মোট ${bn(heat.activeDays)} সক্রিয় দিন`} />

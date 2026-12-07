@@ -42,7 +42,7 @@ export default function WrittenPage() {
           )}
         </span>
       </Card>
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         {WRITTEN_QUESTIONS.map((wq) => {
           const subs = submissions.filter((s) => s.questionId === wq.id);
           const best = subs.reduce((m, s) => Math.max(m, s.evaluation.score), 0);
@@ -163,13 +163,13 @@ function Writer({ q, onBack }: { q: WrittenQuestion; onBack: () => void }) {
             </div>
           </div>
         </Card>
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <Card>
             <h3 className="mb-2 flex items-center gap-2 text-[15px] font-bold">
               <Check className="h-4 w-4 text-brand-600" /> ভালো দিক
             </h3>
             <ul className="space-y-1.5 text-[14px] text-ink-700">
-              {e.strengths.length ? e.strengths.map((s, i) => <li key={i}>• {s}</li>) : <li className="text-ink-500">—</li>}
+              {e.strengths.length ? e.strengths.map((s, i) => <li key={i}>• {s}</li>) : <li className="text-ink-500">এখনো উল্লেখযোগ্য দিক পাওয়া যায়নি — পাশের পরামর্শগুলো ধরে আবার লিখুন।</li>}
             </ul>
           </Card>
           <Card>

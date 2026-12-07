@@ -31,15 +31,23 @@ export function schedule(prev: CardState | undefined, rating: Rating, now = new 
     ease = Math.max(MIN_EASE, ease - 0.2);
     dueMs = now.getTime() + 10 * 60 * 1000;
   } else {
+    // Compute all three so the buttons are always strictly ordered Hard < Good < Easy.
+    let hard: number;
+    let good: number;
+    let easy: number;
     if (reps === 0) {
-      interval = rating === 4 ? 4 : rating === 3 ? 1 : 1;
+      [hard, good, easy] = [1, 2, 4];
     } else if (reps === 1) {
-      interval = rating === 4 ? 7 : rating === 3 ? 4 : 2;
+      [hard, good, easy] = [2, 4, 7];
     } else {
       const base = Math.max(1, interval);
-      const factor = rating === 2 ? 1.2 : rating === 3 ? ease : ease * 1.3;
-      interval = Math.max(base + 1, Math.round(base * factor));
+      hard = Math.max(base + 1, Math.round(base * 1.2));
+      good = Math.round(base * ease);
+      easy = Math.round(base * ease * 1.3);
     }
+    good = Math.max(good, hard + 1);
+    easy = Math.max(easy, good + 1);
+    interval = rating === 2 ? hard : rating === 3 ? good : easy;
     if (rating === 2) ease = Math.max(MIN_EASE, ease - 0.15);
     if (rating === 4) ease = ease + 0.15;
     reps += 1;

@@ -153,7 +153,7 @@ export default function ResultPage() {
         </ButtonLink>
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
         {/* By subject */}
         <section>
           <SectionTitle title="বিষয়ভিত্তিক ফল" />
@@ -250,7 +250,7 @@ export default function ResultPage() {
                     <span className="ml-auto text-[12px] text-ink-400">{formatDuration(a.timeSpentSeconds)}</span>
                   </div>
                   <h3 className="text-[15.5px] font-semibold leading-relaxed">{q.questionTextBn}</h3>
-                  <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                  <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {q.options.map((o, i) => {
                       const correct = o.key === q.correctOptionKey;
                       const mine = o.key === a.selected;

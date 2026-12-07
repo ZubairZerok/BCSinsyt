@@ -95,7 +95,7 @@ export default function RevisionPage() {
       </div>
 
       {tab === 'review' ? (
-        <div className="grid gap-5 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
           <Card tone="lime" pad="lg" className="lg:col-span-2">
             {dueF.length + newF.length > 0 ? (
               <>
@@ -309,7 +309,7 @@ function BrowseCards({ cards }: { cards: Flashcard[] }) {
           <EmptyState icon={<Layers />} title="কোনো কার্ড নেই" />
         </Card>
       ) : (
-        <div className="grid gap-2.5 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
           {list.slice(0, limit).map((c) => {
             const st = cardStates[c.id];
             const stage = cardStage(st);

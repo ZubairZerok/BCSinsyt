@@ -73,7 +73,7 @@ export default function InsightsPage() {
         description={`৩৫তম থেকে ৪৬তম বিসিএস প্রিলিমিনারির প্রশ্ন ${bn(TOPICS.length)}টি টপিকে ভাগ করে বিশ্লেষণ। ফাঁপা বার = বিশেষ বিসিএস (৩৯তম, ৪২তম)।`}
       />
 
-      <div className="grid gap-5 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-5">
         <Card className="lg:col-span-3">
           <h2 className="text-[15px] font-bold">পরীক্ষাভিত্তিক বিশ্লেষিত প্রশ্ন</h2>
           <p className="text-[12.5px] text-ink-500">টপিক ম্যাট্রিক্সে শ্রেণিবদ্ধ প্রশ্নসংখ্যা</p>

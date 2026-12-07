@@ -211,7 +211,7 @@ export default function LessonReader() {
       {lesson.mnemonics.length > 0 && (
         <section className="mt-6">
           <h2 className="mb-3 text-[17px] font-bold">মনে রাখার কৌশল</h2>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {lesson.mnemonics.map((m) => (
               <Card key={m.title} tone="ink">
                 <div className="flex items-center gap-2 text-[12.5px] font-semibold text-brand-300">
@@ -292,7 +292,7 @@ export default function LessonReader() {
         </div>
       </Card>
 
-      <nav className="mt-4 grid gap-3 sm:grid-cols-2" aria-label="পাঠের নেভিগেশন">
+      <nav className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2" aria-label="পাঠের নেভিগেশন">
         {prev ? (
           <Link to={prev.path} className="tile tile-hover flex items-center gap-3 p-4">
             <ArrowLeft className="h-4 w-4 shrink-0 text-ink-400" />
@@ -438,7 +438,7 @@ function CheckpointQuiz({ lessonId, quiz }: { lessonId: string; quiz: { id: stri
                 <span className="num mr-1 text-ink-400">{bn(qi + 1)}.</span>
                 {q.questionTextBn}
               </p>
-              <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {q.options.map((o) => {
                   const show = !!chosen;
                   const state = !show ? 'idle' : o.isCorrect ? 'right' : chosen === o.key ? 'wrong' : 'muted';

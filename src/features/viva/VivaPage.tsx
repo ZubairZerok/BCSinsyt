@@ -163,7 +163,7 @@ export default function VivaPage() {
         ))}
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
         <div className="space-y-4 lg:col-span-2">
           <Card tone="ink" pad="lg" className="relative overflow-hidden">
             <div aria-hidden className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-brand-400/20 blur-2xl" />
