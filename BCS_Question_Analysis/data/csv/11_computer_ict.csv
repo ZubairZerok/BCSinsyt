@@ -1,0 +1,16 @@
+﻿SN,Topic (Bengali),Topic (English),Sub-Unit (50th Syllabus),Tier,Trend,46th,45th,44th,43rd,42nd,41st,40th,39th,38th,37th,36th,35th,Total (All Listed),Gen10 Total,Gen10 Avg,Early5 Avg (35-40),Recent5 Avg (41-46),Consistency %,Share %,Projected 50th+ Marks
+01,"কম্পিউটার পেরিফেরালস: কী-বোর্ড, মাউস, ওসিআর ইত্যাদি","Computer Peripherals (Keyboard, Mouse, OCR)",Computer Fundamentals & Architecture,A-Tier High Yield,COOLING,0,0,1,1,0,0,3,0,0,2,2,2,11,11,1.1,1.8,0.4,60,6.88,1.03
+02,কম্পিউটারের ইতিহাস,History of Computers,Computer Fundamentals & Architecture,B-Tier Selective,DECLINING,0,1,0,0,0,0,0,0,0,1,0,1,3,3,0.3,0.4,0.2,30,1.88,0.28
+03,অপারেটিং সিস্টেম,Operating Systems,Computer Fundamentals & Architecture,S-Tier Core,SURGING,1,1,1,1,0,1,1,0,1,1,0,0,8,8,0.8,0.6,1.0,80,5.0,0.75
+04,"কম্পিউটারের অঙ্গসংগঠন: সিপিইউ, এএলইউ, হার্ড ডিস্ক","Computer Architecture (CPU, ALU, Hard Disk)",Computer Fundamentals & Architecture,S-Tier Core,COOLING,3,2,0,1,0,0,1,0,1,2,3,2,15,15,1.5,1.8,1.2,80,9.38,1.41
+05,কম্পিউটার প্রোগ্রামিং,Computer Programming,Computer Fundamentals & Architecture,S-Tier Core,STEADY,1,0,1,2,0,2,2,0,0,0,2,2,12,12,1.2,1.2,1.2,70,7.5,1.12
+06,কম্পিউটারের নম্বর ব্যবস্থা,Number Systems of Computer,Computer Fundamentals & Architecture,S-Tier Core,COOLING,1,3,1,1,0,3,2,0,4,1,4,0,20,20,2.0,2.2,1.8,90,12.5,1.88
+07,কম্পিউটার নেটওয়ার্ক,Computer Networks,"IT, Networking, Security & Cloud",S-Tier Core,STEADY,0,3,5,2,0,1,5,0,1,1,3,1,22,22,2.2,2.2,2.2,90,13.75,2.06
+08,ই-কমার্স,E-Commerce,"IT, Networking, Security & Cloud",B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,1,1,0,1,3,3,0.3,0.6,0.0,30,1.88,0.28
+09,স্মার্টফোন,Smartphone & Mobile Tech,"IT, Networking, Security & Cloud",B-Tier Selective,COOLING,0,0,1,0,0,0,1,0,0,1,0,2,5,5,0.5,0.8,0.2,40,3.12,0.47
+10,ইন্টারনেট,Internet & Web Protocols,"IT, Networking, Security & Cloud",A-Tier High Yield,SURGING,2,0,0,2,0,3,0,0,2,1,0,1,11,11,1.1,0.8,1.4,60,6.88,1.03
+11,কমিউনিকেশন মাধ্যম,Communication Media,"IT, Networking, Security & Cloud",A-Tier High Yield,SURGING,2,0,0,4,0,2,0,0,0,0,0,0,8,8,0.8,0.0,1.6,30,5.0,0.75
+12,পূর্ণরূপ,IT Acronyms & Full Forms,"IT, Networking, Security & Cloud",A-Tier High Yield,SURGING,1,0,1,0,0,2,0,0,0,0,0,0,4,4,0.4,0.0,0.8,30,2.5,0.38
+13,সাইবার নিরাপত্তা,Cyber Security,"IT, Networking, Security & Cloud",A-Tier High Yield,SURGING,1,3,2,2,0,0,0,0,0,0,0,0,8,8,0.8,0.0,1.6,40,5.0,0.75
+14,ক্লাউড,Cloud Computing,"IT, Networking, Security & Cloud",A-Tier High Yield,SURGING,1,1,1,1,0,0,0,0,0,0,0,0,4,4,0.4,0.0,0.8,40,2.5,0.38
+15,অন্যান্য (আইসিটি),Others (ICT),"IT, Networking, Security & Cloud",S-Tier Core,STEADY,2,5,4,1,0,1,0,1,5,4,1,3,27,26,2.6,2.6,2.6,90,16.25,2.44

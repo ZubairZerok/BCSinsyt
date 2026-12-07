@@ -1,0 +1,35 @@
+﻿SN,Topic (Bengali),Topic (English),Sub-Unit (50th Syllabus),Tier,Trend,46th,45th,44th,43rd,42nd,41st,40th,39th,38th,37th,36th,35th,Total (All Listed),Gen10 Total,Gen10 Avg,Early5 Avg (35-40),Recent5 Avg (41-46),Consistency %,Share %,Projected 50th+ Marks
+01,"প্রাচীনকাল হতে সমসাময়িক কালের ইতিহাস, কৃষ্টি ও সংস্কৃতি","Ancient to Contemporary History, Heritage & Culture","History, Movements & Liberation War",S-Tier Core,RISING,2,2,6,3,1,7,5,1,2,2,6,3,40,38,3.8,3.6,4.0,100,12.88,3.22
+02,ভাষা আন্দোলন (১৯৫২),Language Movement (1952),"History, Movements & Liberation War",A-Tier High Yield,RISING,0,1,4,0,2,1,0,0,1,0,2,1,12,10,1.0,0.8,1.2,60,3.39,0.85
+03,১৯৫৪ সালের নির্বাচন,1954 Election,"History, Movements & Liberation War",B-Tier Selective,DECLINING,1,0,0,0,0,0,0,0,1,1,0,0,3,3,0.3,0.4,0.2,30,1.02,0.25
+04,ছয়-দফা আন্দোলন ১৯৬৬,Six-Point Movement (1966),"History, Movements & Liberation War",S-Tier Core,STEADY,1,1,0,1,0,1,1,0,1,1,1,0,8,8,0.8,0.8,0.8,80,2.71,0.68
+05,গণঅভ্যুত্থান ১৯৬৮-৬৯,Mass Uprising (1968-69),"History, Movements & Liberation War",C-Tier Long Tail,DECLINING,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0.1,0.2,0.0,10,0.34,0.08
+06,১৯৭০ সালের নির্বাচন,1970 Election,"History, Movements & Liberation War",C-Tier Long Tail,DORMANT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0,0.0,0.0
+07,অসহযোগ আন্দোলন ১৯৭১,Non-Cooperation Movement (1971),"History, Movements & Liberation War",C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0.1,0.2,0.0,10,0.34,0.08
+08,"৭ই মার্চের ভাষণ, স্বাধীনতার ঘোষণা, মুজিবনগর সরকার ও মুক্তিযুদ্ধ","7th March Speech, Mujibnagar Govt & Liberation War (1971)","History, Movements & Liberation War",S-Tier Core,DECLINING,1,1,3,2,3,4,2,2,1,3,3,4,29,24,2.4,2.6,2.2,100,8.14,2.03
+09,"বাংলাদেশের কৃষিজ সম্পদ, শস্য উৎপাদন ও খাদ্য ব্যবস্থাপনা","Agricultural Resources, Crop Production & Food Management","Agriculture, Demographics, Economy & Trade",S-Tier Core,COOLING,0,4,2,3,3,0,2,0,2,3,3,2,24,21,2.1,2.4,1.8,80,7.12,1.78
+10,"বাংলাদেশের জনসংখ্যা, আদমশুমারি",Population & Census (Demographics),"Agriculture, Demographics, Economy & Trade",S-Tier Core,COOLING,1,2,1,2,1,0,1,1,1,4,1,2,17,15,1.5,1.8,1.2,90,5.08,1.27
+11,"জাতি, গোষ্ঠী ও উপজাতি সংক্রান্ত বিষয়াদি",Ethnic Groups & Indigenous Tribes,"Agriculture, Demographics, Economy & Trade",A-Tier High Yield,RISING,2,1,1,0,0,1,1,0,0,1,2,0,9,9,0.9,0.8,1.0,70,3.05,0.76
+12,উন্নয়ন পরিকল্পনা: প্রেক্ষিত ও পঞ্চবার্ষিকী,Development Plans: Perspective & Five-Year Plans,"Agriculture, Demographics, Economy & Trade",A-Tier High Yield,STEADY,1,2,0,0,0,0,0,0,0,0,2,1,6,6,0.6,0.6,0.6,40,2.03,0.51
+13,জাতীয় আয়-ব্যয়,National Income & Expenditure (Budget),"Agriculture, Demographics, Economy & Trade",A-Tier High Yield,DECLINING,1,1,2,0,0,0,3,0,2,0,0,0,9,9,0.9,1.0,0.8,50,3.05,0.76
+14,রাজস্ব নীতি ও বার্ষিক উন্নয়ন কর্মসূচি,Fiscal Policy & Annual Development Programme (ADP),"Agriculture, Demographics, Economy & Trade",B-Tier Selective,DECLINING,0,0,0,1,0,0,1,0,2,0,0,0,4,4,0.4,0.6,0.2,30,1.36,0.34
+15,দারিদ্র্য বিমোচন,Poverty Alleviation,"Agriculture, Demographics, Economy & Trade",B-Tier Selective,SURGING,0,0,1,1,0,0,0,0,0,0,0,0,2,2,0.2,0.0,0.4,20,0.68,0.17
+16,বাংলাদেশের শিল্প ও বাণিজ্য,Industry & Commerce of Bangladesh,"Agriculture, Demographics, Economy & Trade",B-Tier Selective,SURGING,1,1,0,0,1,1,0,0,0,0,0,0,4,3,0.3,0.0,0.6,30,1.02,0.25
+17,শিল্প উৎপাদন,Industrial Production,"Agriculture, Demographics, Economy & Trade",B-Tier Selective,COOLING,0,0,0,0,1,0,0,0,0,1,0,2,4,3,0.3,0.6,0.0,20,1.02,0.25
+18,পণ্য আমদানি ও রপ্তানিকরণ,Import & Export Trade,"Agriculture, Demographics, Economy & Trade",A-Tier High Yield,COOLING,2,0,0,0,0,0,0,0,1,2,0,1,6,6,0.6,0.8,0.4,40,2.03,0.51
+19,"গার্মেন্টস শিল্প, বৈদেশিক লেনদেন ও অর্থ প্রেরণ","RMG Sector, Foreign Transactions & Remittance","Agriculture, Demographics, Economy & Trade",B-Tier Selective,DECLINING,0,0,0,1,1,0,1,0,1,1,0,0,5,4,0.4,0.6,0.2,40,1.36,0.34
+20,ব্যাংক বীমা ব্যবস্থাপনা,Banking & Insurance Management,"Agriculture, Demographics, Economy & Trade",B-Tier Selective,STEADY,0,0,0,1,0,0,0,0,0,1,0,0,2,2,0.2,0.2,0.2,20,0.68,0.17
+21,"বাংলাদেশের সংবিধান: প্রস্তাবনা, মৌলিক অধিকার ও সংশোধনী","Constitution of Bangladesh: Preamble, Rights & Amendments","Constitution, Politics & Administration",S-Tier Core,SURGING,4,3,3,5,3,4,4,0,3,2,3,2,36,33,3.3,2.8,3.8,100,11.19,2.8
+22,"রাজনৈতিক দলসমূহের গঠন, ভূমিকা ও কার্যক্রম","Political Parties: Structure, Role & Activities","Constitution, Politics & Administration",B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,1,1,0,0,2,2,0.2,0.4,0.0,20,0.68,0.17
+23,ক্ষমতাসীন ও বিরোধী দলের পারস্পরিক সম্পর্কাদি,Ruling & Opposition Party Relations,"Constitution, Politics & Administration",C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0.1,0.2,0.0,10,0.34,0.08
+24,সুশীল সমাজ ও চাপ সৃষ্টিকারী গোষ্ঠীসমূহ,Civil Society & Pressure Groups,"Constitution, Politics & Administration",B-Tier Selective,DECLINING,0,0,0,1,0,0,1,0,1,0,0,0,3,3,0.3,0.4,0.2,30,1.02,0.25
+25,বাংলাদেশের সরকার ব্যবস্থা,Government System of Bangladesh,"Constitution, Politics & Administration",B-Tier Selective,RISING,0,0,1,2,0,0,1,0,0,0,0,0,4,4,0.4,0.2,0.6,30,1.36,0.34
+26,"আইন, শাসন ও বিচার বিভাগসমূহ","Legislature, Executive & Judiciary","Constitution, Politics & Administration",A-Tier High Yield,SURGING,0,2,1,0,0,2,0,0,1,1,0,0,7,7,0.7,0.4,1.0,50,2.37,0.59
+27,"আইন প্রণয়ন, নীতি নির্ধারণ",Lawmaking & Policy Formulation,"Constitution, Politics & Administration",B-Tier Selective,STEADY,0,0,0,1,0,0,0,0,1,0,0,0,2,2,0.2,0.2,0.2,20,0.68,0.17
+28,জাতীয় ও স্থানীয় পর্যায়ের প্রশাসনিক কাঠামো ও সংস্কার,National & Local Administrative Structure & Reform,"Constitution, Politics & Administration",A-Tier High Yield,STEADY,2,0,0,1,0,0,0,0,1,1,0,1,6,6,0.6,0.6,0.6,50,2.03,0.51
+29,বাংলাদেশের জাতীয় অর্জনাদি,National Achievements of Bangladesh,"National Achievements, Personalities & Culture",A-Tier High Yield,DECLINING,0,2,2,1,0,0,1,0,0,1,2,2,11,11,1.1,1.2,1.0,70,3.73,0.93
+30,বিশিষ্ট ব্যক্তিত্ব,Eminent Personalities,"National Achievements, Personalities & Culture",A-Tier High Yield,SURGING,3,1,1,0,2,3,0,0,0,0,0,1,11,9,0.9,0.2,1.6,50,3.05,0.76
+31,গুরুত্বপূর্ণ প্রতিষ্ঠান ও স্থাপনাসমূহ,Important Institutions & Monuments,"National Achievements, Personalities & Culture",B-Tier Selective,RISING,0,1,1,0,4,1,2,0,0,0,0,0,9,5,0.5,0.4,0.6,40,1.69,0.42
+32,জাতীয় পুরস্কার,National Awards,"National Achievements, Personalities & Culture",B-Tier Selective,RISING,2,1,0,0,0,0,0,0,2,0,0,0,5,5,0.5,0.4,0.6,30,1.69,0.42
+33,"বাংলাদেশের খেলাধুলা, চলচ্চিত্র ও গণমাধ্যম","Sports, Cinema & Media of Bangladesh","National Achievements, Personalities & Culture",A-Tier High Yield,DECLINING,3,0,0,1,0,1,1,0,1,1,0,3,11,11,1.1,1.2,1.0,70,3.73,0.93
+34,অন্যান্য (বাংলাদেশ),Others (Bangladesh Affairs),"National Achievements, Personalities & Culture",S-Tier Core,COOLING,1,2,1,3,0,4,1,0,3,2,5,5,27,27,2.7,3.2,2.2,100,9.15,2.29

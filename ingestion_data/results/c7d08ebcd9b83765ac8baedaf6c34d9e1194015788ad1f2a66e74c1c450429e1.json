@@ -1,0 +1,712 @@
+{
+  "filename": "2000- Vocabulary .pdf",
+  "full_path": "D:\\BCSinsyt\\my_pdfs\\2000- Vocabulary .pdf",
+  "sha256": "c7d08ebcd9b83765ac8baedaf6c34d9e1194015788ad1f2a66e74c1c450429e1",
+  "pages": null,
+  "text_characters": 52599,
+  "ocr_used": false,
+  "model": "openrouter/free",
+  "classification": {
+    "exam": "BCS",
+    "specific_exam": "Vocabulary",
+    "subject": "English",
+    "topic": "General Vocabulary",
+    "document_type": "PDF",
+    "confidence": 95,
+    "folder": "2000-Vocabulary",
+    "reason": "Extracted from provided PDF containing vocabulary list for competitive exam preparation."
+  },
+  "mcqs": [],
+  "written_questions": [],
+  "concepts": [
+    {
+      "name": "Furious",
+      "description": "Extremely angry",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Exhausted",
+      "description": "Extremely tired",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Plethora",
+      "description": "A lot of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Precious",
+      "description": "Very valuable",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Delicious",
+      "description": "Very delicious",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Excellent",
+      "description": "Very good",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Access (verb)",
+      "description": "To be able to enter, reach, approach something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Access (noun)",
+      "description": "The ability or right to enter, reach, approach something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Accessible",
+      "description": "Capable of being accessed",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Acclaim",
+      "description": "To praise or honor",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Accurate",
+      "description": "Correct, exact",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Accuracy",
+      "description": "The quality of being accurate",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Acrid",
+      "description": "Having a strong, unpleasant smell or taste",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Adjacent",
+      "description": "Near or next to something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Adjoin",
+      "description": "To be next to or attached to something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Advantageous",
+      "description": "Providing an advantage",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Amendment",
+      "description": "A formal change to a law or agreement",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Amend",
+      "description": "To make a change to something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Anomaly",
+      "description": "Something that deviates from the norm",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Ambition",
+      "description": "A strong desire to achieve something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Achieve",
+      "description": "To successfully bring about",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Acquire",
+      "description": "To obtain or gain possession of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Analyze",
+      "description": "To examine in detail",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Aspect",
+      "description": "A part or feature of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Assist",
+      "description": "To help or aid",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Available",
+      "description": "Present or ready for use",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Aware",
+      "description": "Having knowledge or consciousness of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Benefit",
+      "description": "Advantage or improvement",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Benign",
+      "description": "Gentle or kind; not harmful",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Comment",
+      "description": "To express an opinion",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Compensate",
+      "description": "To give payment or compensation for something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Component",
+      "description": "A part of a whole",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Concentrate",
+      "description": "To focus attention",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Consequence",
+      "description": "Result or effect of an action",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Consist",
+      "description": "To be made up of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Constant",
+      "description": "Continuously occurring",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Ancestral",
+      "description": "Relating to ancestors",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Influx",
+      "description": "An arriving flow of people or things",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Fork",
+      "description": "A splitting into branches",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Spine",
+      "description": "The backbone of an animal",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Pliable",
+      "description": "Capable of being bent without breaking",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Edible",
+      "description": "Fit to be eaten",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Ridge",
+      "description": "A long narrow raised landform",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Frail",
+      "description": "Weak or delicate",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Revive",
+      "description": "To bring back to life or consciousness",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Invade",
+      "description": "To enter forcefully",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Lustful",
+      "description": "Having strong sexual desire",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Vigorous",
+      "description": "Strong, energetic",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Silver‑tongued",
+      "description": "Persuasive in speech",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Scold",
+      "description": "To reprimand",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Holy cow/smoke/mackerel",
+      "description": "Expression of surprise",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Infectious",
+      "description": "Capable of spreading disease",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Contagious",
+      "description": "Spread by direct contact",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Abundance of Caution",
+      "description": "Excessive caution",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Quarantine",
+      "description": "Isolation to prevent disease spread",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Isolation",
+      "description": "Separation from others",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Pandemic",
+      "description": "Widespread epidemic",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Epidemic",
+      "description": "Localized outbreak of disease",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Evidence",
+      "description": "Information indicating a fact",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Evince",
+      "description": "To show or reveal",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Every one",
+      "description": "Each individual person",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "name": "Everyone",
+      "description": "All people collectively",
+      "subject": "English",
+      "topic": "Vocabulary"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Furious",
+      "back": "Extremely angry",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Exhausted",
+      "back": "Extremely tired",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Plethora",
+      "back": "A lot of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Precious",
+      "back": "Very valuable",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Delicious",
+      "back": "Very delicious",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Excellent",
+      "back": "Very good",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Access (verb)",
+      "back": "To be able to enter, reach, approach something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Access (noun)",
+      "back": "The ability or right to enter, reach, approach something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Acclaim",
+      "back": "To praise or honor",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Accurate",
+      "back": "Correct, exact",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Acrid",
+      "back": "Having a strong, unpleasant smell or taste",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Adjacent",
+      "back": "Near or next to something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Adjoin",
+      "back": "To be next to or attached to something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Advantageous",
+      "back": "Providing an advantage",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Amendment",
+      "back": "A formal change to a law or agreement",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Amend",
+      "back": "To make a change to something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Anomaly",
+      "back": "Something that deviates from the norm",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Ambition",
+      "back": "A strong desire to achieve something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Achieve",
+      "back": "To successfully bring about",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Acquire",
+      "back": "To obtain or gain possession of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Analyze",
+      "back": "To examine in detail",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Aspect",
+      "back": "A part or feature of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Assist",
+      "back": "To help or aid",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Available",
+      "back": "Present or ready for use",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Aware",
+      "back": "Having knowledge or consciousness of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Benign",
+      "back": "Gentle or kind; not harmful",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Comment",
+      "back": "To express an opinion",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Compensate",
+      "back": "To give payment or compensation for something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Component",
+      "back": "A part of a whole",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Concentrate",
+      "back": "To focus attention",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Consequence",
+      "back": "Result or effect of an action",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Consist",
+      "back": "To be made up of something",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Constant",
+      "back": "Continuously occurring",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Ancestral",
+      "back": "Relating to ancestors",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Influx",
+      "back": "An arriving flow of people or things",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Fork",
+      "back": "A splitting into branches",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Spine",
+      "back": "The backbone of an animal",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Pliable",
+      "back": "Capable of being bent without breaking",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Edible",
+      "back": "Fit to be eaten",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Ridge",
+      "back": "A long narrow raised landform",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Frail",
+      "back": "Weak or delicate",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Revive",
+      "back": "To bring back to life or consciousness",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Invade",
+      "back": "To enter forcefully",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Lustful",
+      "back": "Having strong sexual desire",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Vigorous",
+      "back": "Strong, energetic",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Silver‑tongued",
+      "back": "Persuasive in speech",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Scold",
+      "back": "To reprimand",
+      "subject": "English",
+      "topic": "Vocabulary"
+    },
+    {
+      "front": "Holy cow/smoke/mackerel",
+      "back": "Expression of surprise",
+      "subject": "English",
+      "topic": "Vocabulary"
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "text": "২০০০+\n ভ োকোবু লোরি ( Vocabulary )\nভপোককন ইংরলকেি গুরুত্বপূ র্ণ অসংখ্য বোংলো টিউক োরিয়োল এি জনয , অনু সির্\nকরুন আমোি ইউটিউব চ্যোকনল :- “Spoken English Zone- Bangla to\n English”\n\f• Furious :- প্রচ্ন্ড িোগোরিত - Extremely angry ( ভকউ প্রচ্ন্ড িোগোরিত থোককল আমোিো\n Very/extremely angry নো বকল, Furious বযবহোি কিকবো )\nExamples:-\na. Sharika was furious with me for forgetting to phone her.\nb. They were furious with her.\n\n• Exhausted – ক্লোন্ত / পরিশ্রোন্ত - Extremely tired. ( ভকউ অকনক ক্লোন্ত থোককল\n আমিো Very tired নো বকল, Exhausted বযবহোি কিকবো )\nExamples :-\na. I must get some sleep – I’m exhausted .\nb. He was exhausted after working hard.\n\f• Plethora –আরিকয/ (ভকোন রকছু ) অকনক ভবেী পরিমোর্ - a lot of “sth”\nExamples:-\na. I have a plethora of shirts, so I will donate some.\nb. Libraries have a plethora of books to choose from.\n\n• Precious – মূ লযবোন – Very valuable\nExamples :-\na. A precious gift.\nb. A precious moment/memory.\n\f• Delicious – সু স্বোদু – Very delicious\nExamples:-\na. A delicious cake.\nb. The food was absolutely delicious.\n\n• Excellent = চ্মৎকোি ,Very good.\nExamples:-\na. His car is in excellent condition.\n\f• Access (verb) = প্রকবে কিকত পোিো - to be able to enter, reach,\n approach, etc. something\n- “He couldn’t access his email account because someone had\n changed his password.”"
+    },
+    {
+      "index": 1,
+      "text": "ent = চ্মৎকোি ,Very good.\nExamples:-\na. His car is in excellent condition.\n\f• Access (verb) = প্রকবে কিকত পোিো - to be able to enter, reach,\n approach, etc. something\n- “He couldn’t access his email account because someone had\n changed his password.”\n\n• Access (noun) = প্রকবেোরিকোি - the ability or right to\n enter, reach, approach, etc. something\n- “I don’t have access to those files.”\n\f• Accessible (adjective) = প্রকবেক োগয\n- Lift in tall buildings make the top floors accessible to\n everyone.( উচ্ু দোলোকনি রলফ্টগুকলো উপকিি তলোগুকলোকক সবোি কোকছ\n োতোয়োতক োগয ককি ভদয় ।\n-\n• Acclaim ( verb ) = প্রেংসো কিো\n- The man was acclaimed as a great actor.( একজন বড় অর কনতো\n রহকসকব ভলোকটি প্রেংরসত হকয়রছল )\n\f• Accurate ( adjective ) = সঠিক, থোথণ , রন ুণ ল\n- To get 100% on the test, you must be accurate.\n\n• Accuracy (noun) = রন ুণ লতো, থোথণ তো\n- Accuracy is important in shooting competition.\n\f• Acrid (adj) – রতক্ত, ক ু , রবস্বোদ, িক্ষকমজোজী\n- The factory put out ( রনিঃসির্ কিো ) an acrid smell.\n\n• Adjacent ( adjective ) = সরিরহত ,সংলগ্ন, পোর্শ্ণবতী\n- I am going to the adjacent room.\n\f• Adjoin(verb ) = সরিরহত কিো বো হওয়ো\n- The school adjoins the park. ( স্কুলটি পোককণি পোকেই )\n\n• Advantageous (adjective ) = সু রবিোজনক\n- Sometimes it is advantageous to own a car.\n\f• Amendment (noun ) = সংকেোিন\n- The new amendment to the law should bring justice to\n more people.\n\n• Amend (verb ) = সংকেোিন কিো\n- The constitution was amended by Awami league in 1975\n\f• Anomaly (noun ) = বযরতক্রম\n- A bird that cannot fly is an anomaly. (পোরখ্ উড়কত পোকিনো এটি হল\n একটি বযরতক্রম )"
+    },
+    {
+      "index": 2,
+      "text": "nt to the law should bring justice to\n more people.\n\n• Amend (verb ) = সংকেোিন কিো\n- The constitution was amended by Awami league in 1975\n\f• Anomaly (noun ) = বযরতক্রম\n- A bird that cannot fly is an anomaly. (পোরখ্ উড়কত পোকিনো এটি হল\n একটি বযরতক্রম )\n\n• Ambition (noun ) = উচ্চোকোঙ্ক্ষো\n- She works hard because of her great ambition to be a famous\nwriter.\n\f• Achieve (verb) = অজণন কিো, সম্পোদন কিো, - to accomplish; to\n reach a certain standard\n- “As a result of her hard work, she achieved an excellent score\n on her final.”\n\n• Acquire ( verb ) = সংগ্রহ কিো, ক্রয় কিো, পোওয়ো - to get or come\n into possession of something; to accumulate or collect ( Buy\n or obtain )\n- “Over 20 years of collecting stamps, I’ve acquired over 4,000 of\nthem!”\n\f• Analyze (verb) = রবকেষর্ কিো -to look at something closely; to\n examine in detail\n- “After analysing the DNA sample, the police were able to\nidentify the killer.”\n\n• Aspect (noun) = a part or an element of something\n“Flexibility is just one aspect of being a successful gymnast.”\n\f• Assist (verb ) = সহোয়তো কিো - to help or aid someone (noun =\n assistance)\n- “They were assisted by an outside company when designing\n the program.”\n\n• Available (adjective) = সহজল য, প্রোরিসোিয - free to help;\n present or in stock (in regards to inventory)\n- “We do not have enough resources available to complete the\nproject.”\n\f• Aware (adjective) = সকচ্তন, অবগত - having knowledge of\n something; being conscious or cognizant of something.\n- “I wasn’t aware of the problem. Thank you for informing me.”\n\n• Benefit (from) –verb= to receive an advantage or make\n an improvement\n\n“Society has greatly benefited from technological\nadvancements.”\n\f• Benign (adjective) = সদয়, ক্ষমোকি - gentle or kind; favorable;\n passive or inactive"
+    },
+    {
+      "index": 3,
+      "text": "k you for informing me.”\n\n• Benefit (from) –verb= to receive an advantage or make\n an improvement\n\n“Society has greatly benefited from technological\nadvancements.”\n\f• Benign (adjective) = সদয়, ক্ষমোকি - gentle or kind; favorable;\n passive or inactive\n\n- “ The military cannot afford to be benign in this war.”\n\n• Comment (on) – verb- মন্তবয কিো - to make a statement\n about something\n- “First, I would like to comment on the current environmental\nsituation”\n\f• Compensate (for) – verb- ক্ষরতপূ ির্ ভদওয়ো - to give an\n equivalent or a return for something else\n- “If the government expects citizens to do this, they must\n compensate their citizens fairly.”\n\n• Component (noun) – উপোদোন - a part or element of\n something (see also: aspect)\n- “To understand the whole problem, you must look at all of its\nseparate components.”\n\f• Concentrate (on) - verb– মকনোরনকবে কিো- to focus your\n attention on something\n- “In order to move forward, we must concentrate on finding\nrealistic solutions to the problem.”\n\n• Consequence (noun) = ফল, প্র োব - a result or effect of\n something\n- “He was executed as a consequence for his heinous actions.”\n\f• Consist (of) – verb- গঠিত - to be made of something; to be\n composed of something\n- “A healthy relationship must consist of trust and mutual\n respect.”\n\n• Constant (adjective) – অরবিত, এক োনো - regular and\n seemingly permanent (adverb = constantly)\n- “It is difficult to deal with constant disagreement when working\nin a group.”\n\f• Ancestral = ‰cwZ…K = Paternal\n= A three day holiday to visit ancestral home.\n\n• Influx = ‡Kvb ¯’v‡b ‡jvKR‡bi µgvMZ mgvMg\n\n• Fork = KvUvPvgP\n\f• Spine = KÈK , †QvU †QvU KvUvi g‡Zv hv iv¤^y`vb ev Kijv Gme UvB‡ci\n d‡ji Pvi cv‡k _v‡K\n\n• Pliable = bgbxq, mn‡R †bvqv‡bv ev evKvb ev fvR Kiv hvq Ggb ,easily\n bent without breaking ."
+    },
+    {
+      "index": 4,
+      "text": "me.\n\n• Influx = ‡Kvb ¯’v‡b ‡jvKR‡bi µgvMZ mgvMg\n\n• Fork = KvUvPvgP\n\f• Spine = KÈK , †QvU †QvU KvUvi g‡Zv hv iv¤^y`vb ev Kijv Gme UvB‡ci\n d‡ji Pvi cv‡k _v‡K\n\n• Pliable = bgbxq, mn‡R †bvqv‡bv ev evKvb ev fvR Kiv hvq Ggb ,easily\n bent without breaking .\n\n= Some kind of plastic becomes pliable if they are heated.\n= Rambudan is covered with pliable spines around its edge.\n\f• Edible = Lvevi †hvM¨, eatable\n\n• Ridge = A long , narrow raised part of a surface.\n= We walked along the narrow mountain ridge.\n= a mountain ridge .\n• Frail = a weak or easily damaged or broken = f½yi , ÿY¯’vqx\n Momentary , makeshift, Deciduous.\n• Revive: - cybivq RxweZ Kiv, to come or bring sth back to life.\n= to revive someone’s hopes/confidence/fortunes.\n= She tried to revive the unconscious woman.\n\f• Invade :- Avµgb Kiv, nvbv †`qv\n\n• Lustful = KvgyKZvc~Y© = feeling or connected with strong sexual\n desire. (noun = lust)\n= Lustful thought.\n\n• Vigorous = mej, cÖvYkw³m¤úbœ, very forceful or energetic\n= A vigorous debate\n= He did it in a vigorous way.\n\f• Silver-tongued = wgwófvlx, good at persuading people\n= a silver-tongued guy.\n\n• Scold = agK †`qv = He scolded me for breaking her favourite\n vase."
+    },
+    {
+      "index": 5,
+      "text": "s = mej, cÖvYkw³m¤úbœ, very forceful or energetic\n= A vigorous debate\n= He did it in a vigorous way.\n\f• Silver-tongued = wgwófvlx, good at persuading people\n= a silver-tongued guy.\n\n• Scold = agK †`qv = He scolded me for breaking her favourite\n vase.\n\n• Holy cow/smoke/mackerel!= evc‡i evc ! sth is surprising or\n shocking or impressive\n= Holy cow! How did you get that black eye?\n\f Antibody vs Antigen\nAntibody হলিো প্রোটিনসমূহ যো অ্যোন্টিলেনগুন্টি সনোক্ত কলে এবং প্সগুলিোে\n সোলে আবদ্ধ হয়। আে Antigen সোধোেণতঃ প্রোটিনসমূহ আবোে\n পন্টিসযকোেোইড, ন্টিন্টপড বো ন্টনউন্টিক এন্টসডসমূহও হলত পোলে যো প্েোগ\n রন্টতলেোলধে রন্টতন্টিয়োলক রভোন্টবত বো সংঘটিত কলে।\n Virus vs Bacteria\n একটি েীন্টবত প্কোষলক সংিন্টমত কেলত পোলে এমন একটি অ্ন্টত ক্ষুদ্র\n পেেীবী হলিো virus যো প্সই প্কোলষে প্ভতলেই প্বলে ওলে এবং\n বংশন্টবস্তোে কলে, তো নোহলি সুপ্তোবস্থোয় েোলক। Bacteria হলিো ভোইেোস\nপ্েলক আকোলে বলেো একটি ক্ষুদ্র অ্নুেীব যো ন্টনলেই ন্টনলেে খোবোে ততেী\n কেলত পোলে, চিোচি কেলত পোলে, এবং বংশন্টবস্তোে কেলত পোলে।\n\f Furlough vs Layoff\nFurlough হলিো কোে প্েলক একটি অ্স্থোয়ী প্ি-অ্ফ বো বোধযতোমূিক\n ছু টিলত েোকোে অ্নুমুন্টত। এলক্ষলে, এই কমমচোেীেো সোধোেণতঃ এে\n পলে আবোে তোলেে কোলে ন্টফলে প্যলত পোলেন। Layoff বিলত\n প্বোঝোয় একেন ন্টনলয়োগকোেীে কমমচোেীলেে ছোাঁটোই কেো ।\n Plague vs Epidemic\n Plague হলিো একটি মোেোত্মক সংিোমক প্েোগ যো সোধোেণত\n বযোকটিন্টেয়ো দ্বোেো সৃষ্ট। এটি রোণী (প্যমন ইাঁেে\n ু ) প্েলক মোনুলষে\n মলধয ছেোয় যো মোেোত্মক মহোমোেী সৃন্টষ্ট কেলত পোলে।\n\fEvidence Vs Evince\nEvidence শব্দটি noun এবং verb ন্টহলসলব বযবহৃত হলত পোলে। Meaning\nas a noun: রমোণ। এমন ন্টকছু যো প্কোলনোন্টকছু ে সতযতো রমোণ কেলত\nসোহোযয কলে। Meaning as a verb: প্েখোলনো । স্পষ্ট কেো। সোক্ষী হওয়ো।\nEvince শব্দটি একটি verb. Meaning: স্পষ্ট কেো বো প্কোনন্টকছু স্পষ্টভোলব\nপ্েখোলনো।\nEvery one Vs Everyone\nEvery one শব্দ েুটি একলে pronoun ন্টহলসলব বযবহৃত হয়। Meaning:\nরলতযক, রলতযলক, রলতযক বযন্টক্ত। Each one, each person. Everyone\nশব্দটিও একটি pronoun. Meaning: রলতযলক, সকলি বো সবোই। Every\nperson, everybody.\n\f Infectious vs Contagious\n Infectious এমন প্েোগ যো েীবোণুে মোধযলম সংিন্টমত হয় এবং\n সোধোেণত শোেীন্টেক সংস্পলশম non-contagious প্েোগ ছেোলত পোলে\n নো। প্যমন - মযোলিন্টেয়ো। আে Contagious হলিো ঐসব প্েোগ যো\n সেোসন্টে শোেীন্টেক প্যোগোলযোলগে মোধযলম ছন্টেলয় পলে।\n Abundance of Caution\n Abundance of Caution phrase-টি এমন প্কোলনো পেলক্ষপলক বণমনো\nকেলত বযবহৃত হয় যো রলয়োেনীয় নয়, তবুও অ্ন্টতন্টেক্ত বো বোেন্টত\n সতকম তোে েনয প্নয়ো হলব বো হলয়লছ ।\n\f Quarantine vs Isolation\n Quarantine মোলন একটি সময়কোি ধলে পৃেকভোলব েোকো এমন\nপ্কোলনো রোণী/মোনুষ প্য প্কোলনো সংিোমক প্েোলগ আিোলেে সংস্পলশম\n ন্টছি। আে Isolation হলিো সংিোমক প্েোলগ আিোে বযন্টক্তলক\n অ্নযলেে প্েলক সম্পণ\n ূ ম ন্টবন্টিন্ন কলে েোখো ।\n Pandemic vs Epidemic\n Pandemic মোলন তবন্টিক মহোমোেী বো পুলেো ন্টবি বো পৃন্টেবীবযোন্টপ\n মহোমোেী বযোন্টধ/প্েোলগে রোেুভমোব। আে Epidemic মোলন প্কোলনো\n ন্টনন্টেমষ্ট অ্ঞ্চি বো এিোকোয় মহোমোেী প্েোলগে রোেুভমোব।\n\fEspecial Vs Special\nEspecial শব্দটি একটি adjective. Meaning: 1. ন্টবলশষ; সোধোেণ প্েলক আেও\nউন্নত বো ভোলিো। 2. রধোনতঃ বো মূিতঃ একেন বযন্টক্ত বো ন্টেন্টনলসে েনয।\nSpecial শব্দটি একটি adjective এবং noun ন্টহলসলব বযবহৃত হলত পোলে।\nMeaning as an adjective: ন্টবলশষ। যো সোধোেণ নয়। Meaning as a noun:\nপ্কোন ন্টেন্টনস প্যমন: সম্প্রচোে বো পণয যো একটি ন্টনন্টেমষ্ট উলেলশয বো উপিলক্ষয\nআলয়োন্টেত বো ন্টনন্টমমত হলয়লছ।\nEscapee, Escaper, Escapist or EscapologistEscapee/ Escaper শব্দ\nেুইটিই noun. Meaning: পিোতক। এমন প্কউ প্য প্কোলনো েোয়গো বো\nকোেোগোে প্েলক পোন্টিলয় যোয়। Escapee শব্দটিে ন্টবকল্প হলিো Escaper.\nEscapist শব্দটি noun এবং adjective ন্টহলসলব বযবহৃত হয়. Meaning as a\nnoun: প্য বযন্টক্ত েীবলনে কঠিন বোস্তবলক এন্টেলয় যোয় ন্টবলশষতঃ ন্টনলেলক\nকল্পনো বো ন্টবলনোেলনে মলধয ডু ন্টবলয় েোখোে মোধযলম।\n\fEuphemism Vs Euphuism\nEuphemism শব্দটি একটি noun. Meaning: শ্রুন্টতকটু শলব্দে পন্টেবলতম\nপ্কোমিতে প্কোলনো শলব্দে রলয়োগ। Using a milder word instead of a harsh\nor unpleasant word. Euphuism শব্দটিও একটি noun. Meaning: অ্সংযত\nবো বোগোেম্বেপূণম েচনোশশিী। Extravagant or high-flown style of writing.\nEstimate Vs Guesstimate\nEstimate শব্দটি verb এবং noun ন্টহলসলব বযবহৃত হয়। Meaning as a verb:\nপ্মোটোমুটিভোলব প্কোলনোন্টকছু ে বযন্টপ্ত, সংখযো, পন্টেমোণ বো মোন ন্টহলসব বো ন্টবলবচনো\nকেো। Meaning as a noun: প্কোলনোন্টকছু ে বযন্টপ্ত, সংখযো, পন্টেমোণ বো মোলনে\nএকটি সম্ভোবয বো প্মোটমুটি ন্টবলবচনো বো ন্টহলসব ।Guesstimate শব্দটিও verb\nএবং noun ন্টহলসলব বযবহৃত হয়। Meaning as a verb: এই শব্দটি\nঅ্নোনুষ্ঠোন্টনভোলব verb ন্টহলসলব বযবহৃত হয়।\n\fEnquiry Vs Inquiry\nEnquiry শব্দটি একটি noun. Meaning: সোধোেণভোলব প্কোলনোন্টকছু ন্টেলেস\nকেো। Inquiry শব্দটিও একটি noun. Meaning: আনুষ্ঠোন্টনকভোলব প্কোলনোন্টকছু\nন্টেলেস কেো। কখনও কখনও একটি েোপ্তন্টেক তেেও প্বোঝোয়। প্বশীেভোগ\nঅ্ন্টভধোলনই enquiry এবং inquiry শব্দ েুইটিলক একটিলক অ্পেটিে পন্টেবলতম\nবযবহোে কেলত প্েখো যোয়। আলমন্টেকোন ইংলেেী “inquiry” শব্দটিে বযবহোে\nসমেমন কলে।\nEnormity Vs Enormousness\nEnormity শব্দটি একটি noun. Meaning: 1. ন্টবেোটত্ব, ন্টবশোিতো বো অ্পন্টেসীম\nগুরুত্ব। Greatness, immensity or very great importance. 2. একটি অ্সৎ\nবো ভয়োনক কোে। An immoral or a terrible act. Enormousness শব্দটিও\nএকটি noun. Meaning: খুব অ্স্বোভোন্টবক বো ন্টবশোি আয়তন, মোেো বো আকোে।\n\fEquable Vs Equitable\nEquable শব্দটি একটি adjective. Meaning: 1. সহলে প্েলগ যোয় নো বো\nন্টবেক্ত হয় নো এমন। শোে এবং প্খোশলমেোেী। 2. অ্পন্টেবতম নীয় বো\nপ্তমনভোলব অ্ন্টস্থে বো পন্টেবতম ন হয় নো এমন, সুষম। Equitable শব্দটিও\nএকটি adjective. Meaning: নযোয়সঙ্গত।\nEnvelop Vs Envelope\nEnvelop শব্দটি একটি verb. Meaning: সম্পূণভ ম োলব প্কোলনোন্টকছু লক আবৃত\nকেো বো ন্টঘলে প্ফিো। উচ্চোেলণে সময় শব্দটিে মোঝখোলন প্েোে রলয়োগ\nকেো হয়। Envelope শব্দটি একটি noun. Meaning: কোগলেে খোম যো\nন্টচঠি বো অ্নযোনয গুরুত্বপূণম কোগেপে ধোেণ কলে। এগুলিো সোধোেণতঃ\nবগমোকোে বো আয়তোকোে হয়। উচ্চোেলণে সময় শব্দটিে শুরুলত প্েোে\nরলয়োগ কেো হয়।\n\f\fআরও িশখুনঃ-\nNumber Bengali in English\n1 িহসা ব as\n2 আিম I\n3 তার his\n4 য that\n5 িতিন he\n6 িছল was\n7 জন for\n8 উপর on\n\f9 হয় are\n10 স with\n11 তারা they\n12 হ ত be\n13 এ at\n14 এক one\n15 আ ছ have\n16 এই this\n17 থ ক from\n18 ারা by\n\f19 গরম hot\n20 শ word\n21 িক but\n22 িক what\n23 িকছ some\n24 হয় is\n25 এটা it\n26 আপিন you\n27 বা or\n28 িছল had\n\f29 দী the\n30 এর of\n31 থ ক to\n32 এবং and\n33 এক a\n34 ম ধ in\n35 আমরা we\n36 কর ত পা রন can\n37 আউট out\n38 অন ান other\n\f39 িছল were\n40 যা which\n41 িক do\n42 তা দর their\n43 সময় time\n44 যিদ if\n45 অিভলাষ will\n46 িকভা ব how\n47 িতিন ব লন, said\n48 এক an\n\f49 িত each\n50 বলুন tell\n51 না does\n52 সট set\n53 িতন three\n54 চান want\n55 বায়ু air\n56 ভাল well\n57 এছাড়াও also\n58 খলা play\n\f59 ছাট small\n60 শষ end\n61 করা put\n62 হাম home\n63 পড়া read\n64 হাত hand\n65 পাট port\n66 বড় large\n67 বানান spell\n68 যাগ করা add\n\f69 এমনিক even\n70 জিম land\n71 এখা ন here\n72 অবশ ই must\n73 বড় big\n74 উ high\n75 এমনsuch\n76 অনুসরণ করা follow\n77 আইন act\n78 কন why\n\f79 িজ াসা ask\n80 পু ষ men\n81 পিরবতন change\n82 িগ য়িছলাম went\n83 আ লা light\n84 ধর নর kind\n85 ব off\n86 য়াজন need\n87 ঘর house\n88 ছিব picture\n\f89 চ া try\n90 আমা দর us\n91 আবার again\n92 প animal\n93 িব ু point\n94 মা mother\n95 িব র world\n96 কাছাকািছ near\n97 িনমাণ build\n98 self\n\f99 পৃিথবী earth\n100 বাবা father\n101 কা না any\n102 নতন new\n103 কাজ work\n104 অংশ part\n105 হণ করা take\n106 পাওয়া get\n107 ান place\n108 তির made\n\f109 বাস live\n110 যখা ন where\n111 প র after\n112 িফ র back\n113 সামান little\n114 ধুমা only\n115 বৃ াকার round\n116 মানুষ man\n117 বছর year\n118 আ সন came\n\f119 শা show\n120 িত every\n121 ভাল good\n122 আমা ক me\n123 িদ ত give\n124 আমা দর our\n125 অধীন under\n126 নাম name\n127 খুব very\n128 মাধ ম through\n\f129 ক just\n130 ফম form\n131 বাক sentence\n132 মহান great\n133 ম ন think\n134 ব ল say\n135 সাহায help\n136 কম low\n137 লাইন line\n138 পৃথক differ\n\f139 পালাturn\n140 কারণ cause\n141 অ নক much\n142 গড় mean\n143 আ গ before\n144 পদ প move\n145 অিধকার right\n146 ছ ল boy\n147 পুরাতন old\n148 খুব too\n\f149 একই same\n150 িতিন she\n151 সব all\n152 সখা ন there\n153 যখন when\n154 আপ up\n155 ব বহার use\n156 আপনার your\n157 উপায় way\n158 স কabout\n\f159 অ নক many\n160 তারপর then\n161 তা দর them\n162 িলখুন write\n163 হ ব would\n164 মত like\n165 সুতরাং so\n166 এই these\n167 তার her\n168 দীঘ long\n\f169 না make\n170 িবষয় thing\n171 দখা see\n172 তা ক him\n173 দুই two\n174 আ ছ has\n175 চহারা look\n176 আ রা more\n177 িদন day\n178 পারা could\n\f179 যাওয়া go\n180 আসা come\n181 িক did\n182 সংখ া number\n183 শ sound\n184 কান no\n185 সব চ য় most\n186 মানুষ people\n187 আমার my\n188 উপর over\n\f189 জানা know\n190 জল water\n191 তলনায় than\n192 কল call\n193 থম first\n194 যারা who\n195 হ ত পা র may\n196 িন চ down\n197 পাশ side\n198 হ য় ছ been\n\f199 এখন now\n200 এ find\n201 মাথা head\n202 দঁ াড়া না stand\n203 িনজ own\n204 পৃ া page\n205 উিচত should\n206 দশ country\n207 পাওয়া found\n208 উ র answer\n\f209 ল school\n210 হ য়া grow\n211 গ বষণা study\n212 এখনও still\n213 শখা learn\n214 উি দ plant\n215 কভার cover\n216 খাদ food\n217 সূয sun\n218 চার four\n\f219 ম ধ between\n220 রা state\n221 রাখা keep\n222 চাখ eye\n223 না never\n224 শষ last\n225 যাক let\n226 িচ ার thought\n227 শহর city\n228 গাছ tree\n\f229 ু শ cross\n230 খামার farm\n231 ক ন hard\n232 start\n233 হ ত পা র might\n234 গ story\n235 করাত saw\n236 পয far\n237 সমু sea\n238 আঁ কা draw\n\f239 বািক left\n240 দরী late\n241 রান run\n242 না don’t\n243 যখন while\n244 স press\n245 ব close\n246 রাত night\n247 বা ব real\n248 জীবন life\n\f249 ক য়ক few\n250 উ র north\n251 বই book\n252 বহন carry\n253 হণ took\n254 িব ান science\n255 খাওয়া eat\n256 ম room\n257 ব ু friend\n258 began\n\f259 ধারণা idea\n260 মাছ fish\n261 পবত mountain\n262 ব stop\n263 একবার once\n264 ঘঁা base\n265 বণ hear\n266 ঘাড়া horse\n267 কাটা cut\n268 িনি ত sure\n\f269 ঘিড় watch\n270 রঙ color\n271 মুখ face\n272 কাঠ wood\n273 ধান main\n274 খালা open\n275 ম ন হ seem\n276 একস together\n277 পরবত next\n278 সাদা white\n\f279 িশ children\n280 begin\n281 প য়িছলাম got\n282 পদ জ মণ walk\n283 উদাহরণ example\n284 আরাম ease\n285 কাগজ paper\n286 প group\n287 সবসময় always\n288 স ীত music\n\f289 যারা those\n290 উভয় both\n291 িচ mark\n292 ায়ই often\n293 িচ letter\n294 পয until\n295 মাইল mile\n296 নদী river\n297 গাড়ী car\n298 ফু ট feet\n\f299 য care\n300 ি তীয় second\n301 য থ enough\n302 সাধারণ plain\n303 ম য় girl\n304 াভািবক usual\n305 ত ণ young\n306 ত ready\n307 উপ র above\n308 কখনও ever\n\f309 লাল red\n310 তািলকা list\n311 যিদও though\n312 ম ন feel\n313 আলাপ talk\n314 পািখ bird\n315 শী ই soon\n316 শরীর body\n317 কু কু র dog\n318 পিরবার family\n\f319 সরাসির direct\n320 জািহর করা pose\n321 ত াগ leave\n322 গান song\n323 পিরমাপ measure\n324 দরজা door\n325 পণ product\n326 কা লা black\n327 সংি short\n328 সংখ া numeral\n\f329 বগ class\n330 বায়ু wind\n331 question\n332 ঘটা happen\n333 স ূণ complete\n334 জাহাজ ship\n335 area\n336 অধ half\n337 িশলা rock\n338 যা ত order\n\f339 আ ন fire\n340 দি ণ south\n341 সমস া problem\n342 টকরা piece\n343 বলা told\n344 জানতাম knew\n345 পাস pass\n346 খবর since\n347 শীষ top\n348 সম whole\n\f349 রাজা king\n350 রা ায় street\n351 ইি inch\n352 সংখ াবৃি multiply\n353 িকছই nothing\n354 মাঠ course\n355 থাকার stay\n356 চাকা wheel\n357 পূণ full\n358 বল force\n\f359 নীল blue\n360 ব object\n361 ি র করা decide\n362 পৃ surface\n363 গভীর deep\n364 চঁ াদ moon\n365 ীপ island\n366 পাfoot\n367 িস ম system\n368 ব busy\n\f369 পরী া test\n370 রকড record\n371 নৗকা boat\n372 সাধারণ common\n373 ণ gold\n374 স ব possible\n375 সমতল plane\n376 উপকার stead\n377 dry\n378 আ যর wonder\n\f379 মজা laugh\n380 হাজার thousand\n381 আ গ ago\n382 িব শষ হীন ran\n383 চক check\n384 খলা game\n385 আকৃ িত shape\n386 সমীকরণ equate\n387 গরম hot\n388 িমস্ miss\n\f389 উপনীত brought\n390 তাপ heat\n391 তষার snow\n392 টায়রা tire\n393 আনা bring\n394 হঁ া yes\n395 দূরবত distant\n396 পূরণ fill\n397 পূব east\n398 আঁ কা paint\n\f399 ভাষা language\n400 ম ধ among\n401 ইউিনট unit\n402 মতা power\n403 শহ র town\n404 জিরমানা fine\n405 িনিদ certain\n406 উ ড় fly\n407 পড়া fall\n408 নতৃ lead\n\f409 কা াকা cry\n410 অ কার dark\n411 মিশন machine\n412 নাট note\n413 অ প া ক ন wait\n414 পিরক না plan\n415 ব ি figure\n416 তারা star\n417 ব box\n418 িব শষ noun\n\f419 field\n420 বািক rest\n421 স ক correct\n422 স ম able\n423 আধা কিজ pound\n424 কাজ done\n425 সৗ য beauty\n426 াইভ drive\n427 দঁ ািড় য় stood\n428 ধারণ contain\n\f429 সাম ন front\n430 শখান teach\n431 স া হ week\n432 চড়া final\n433 িদ য় ছন gave\n434 সবুজ green\n435 উ oh\n436 ত quick\n437 িবকাশ develop\n438 মহাসাগর ocean\n\f439 উ warm\n440 িবনামূ ল free\n441 িমিনট minute\n442 শি শালী strong\n443 িব শষ special\n444 মন mind\n445 িপছ ন behind\n446 clear\n447 ল ড়\n ু tail\n448 উত্ পাদন produce\n\f449 আস ল fact\n450 ান space\n451 শানা heard\n452 সরা best\n453 ঘ া hour\n454 ভাল better\n455 সত true\n456 সময় during\n457 শত hundred\n458 পঁ াচ five\n\f459 ম ন রাখ বন, remember\n460 পদ প step\n461 থম early\n462 রাখা hold\n463 পি ম west\n464 ল ground\n465 সুদ interest\n466 নাগাল reach\n467 ত fast\n468 ি য়া verb\n\f469 গা য়া sing\n470 ন ত listen\n471 ছয় six\n472 টিবল table\n473 মণ travel\n474 কম less\n475 সকাল morning\n476 দশ ten\n477 সহজ simple\n478 িবিভ several\n\f479 রবণ vowel\n480 িদ ক toward\n481 যু war\n482 রাখা lay\n483 িব against\n484 প াটান pattern\n485 ধীর slow\n486 ক center\n487 ম love\n488 ব ি person\n\f489 টাকা money\n490 পির বশন করা serve\n491 দিশত appear\n492 রা া road\n493 মানিচ map\n494 বৃ rain\n495 িনয়ম rule\n496 শাসন করা govern\n497 টান pull\n498 ঠা া cold\n\f499 িব ি notice\n500 ভ য়স voice\n501 শি energy\n502 খঁ াজা hunt\n503 স াব probable\n504 িবছানা bed\n505 ভাই brother\n506 িডম egg\n507 যা ায় ride\n508 সল cell\n\f509 িব াস believe\n510 স বত perhaps\n511 বাছাই pick\n512 আকি ক sudden\n513 গণনা count\n514 বগ square\n515 কারণ reason\n516 দঘ length\n517 িতিনিধ represent\n518 িশ art\n\f519 িবষয় subject\n520 অ ল region\n521 আকার size\n522 পিরবিতত হ ত vary\n523 ায়ীভা ব বসবাস করা\nsettle\n524 কথা বল ত speak\n525 ওজন weight\n526 সাধারণ general\n527 বরফ ice\n528 ব াপার matter\n\f529 বৃ circle\n530 জাড়া pair\n531 অ ভ include\n532 িবভ করা divide\n533 শ াংশ syllable\n534 অনুভত felt\n535 া grand\n536 বল ball\n537 এখ না yet\n538 তর wave\n\f539 ঝরা drop\n540 দয় heart\n541 অপরা am\n542 বতমান present\n543 ভারী heavy\n544 নাচ dance\n545 ইি ন engine\n546 অব ান position\n547 হাত arm\n548 ব াপক wide\n\f549 পাল তালা sail\n550 উপাদান material\n551 ভ াংশ fraction\n552 বন forest\n553 বস ত sit\n554 জািত race\n555 উই া window\n556 দাকান store\n557 ী summer\n558 ন train\n\f559 ঘুম sleep\n560 মাণ prove\n561 িনজন lone\n562 পাleg\n563 ব ায়াম exercise\n564 াচীর wall\n565 ধরা catch\n566 মাউ mount\n567 ই ক wish\n568 আকাশ sky\n\f569 বাড board\n570 আন joy\n571 শীতকালীন winter\n572 শিন sat\n573 লখা written\n574 বন wild\n575 উপকরণ instrument\n576 রাখা kept\n577 কাচ glass\n578 ঘাস grass\n\f579 গাভী cow\n580 কাজ job\n581 া edge\n582 সাইন sign\n583 দশন visit\n584 গত past\n585 নরম soft\n586 মজা fun\n587 উ ল bright\n588 গ াস gas\n\f589 আবহাওয়া weather\n590 মাস month\n591 িমিলয়ন million\n592 ভালুক bear\n593 শষ finish\n594 খুিশ happy\n595 আশা hope\n596 ফু ল flower\n597 আবৃত করা clothe\n598 অ ত strange\n\f599 সব া gone\n600 বািণজ trade\n601 সুর melody\n602 প trip\n603 অিফস office\n604 পা বন receive\n605 সাির row\n606 মুখ mouth\n607 স ক exact\n608 তীক symbol\n\f609 মরা die\n610 অ ত least\n611 ক trouble\n612 িচত্ কার shout\n613 ছাড়া except\n614 িল খ ছন wrote\n615 বীজ seed\n616 ন tone\n617 যাগদান join\n618 সুপািরশ suggest\n\f619 পির ার clean\n620 িবরিত break\n621 ভ মিহলা lady\n622 গজ yard\n623 ওঠা rise\n624 খারাপ bad\n625 ঘা blow\n626 তল oil\n627 র blood\n628 শ touch\n\f629 বড় হ য়িছ grew\n630 শতাংশ cent\n631 িমি ত করা mix\n632 দল team\n633 তা রর wire\n634 খরচ cost\n635 হাির য় lost\n636 বাদামী brown\n637 পিরধান wear\n638 বাগান garden\n\f639 সমান equal\n640 পাঠা না sent\n641 িনবাচন choose\n642 িহং fell\n643 মাপসই fit\n644 বাহ flow\n645 ন ায fair\n646 ব াংক bank\n647 সং হ করা collect\n648 সংর ণ save\n\f649 িনয় ণ control\n650 দশিমকdecimal\n651 কান ear\n652 অন else\n653 পু রাপুির quite\n654 ভ ঙ broke\n655 কস case\n656 মধ ম middle\n657 হত া kill\n658 ছ ল son\n\f659 দ lake\n660 মুহত moment\n661 ল scale\n662 অ loud\n663 বস spring\n664 পালন করা observe\n665 িশ child\n666 সাজা straight\n667 ব নবণ consonant\n668 জািত nation\n\f669 অিভধান dictionary\n670 দুধ milk\n671 গিত speed\n672 প িত method\n673 অ organ\n674 পির শাধ pay\n675 বয়স age\n676 অধ ায় section\n677 পাশাক dress\n678 মঘ cloud\n\f679 িব য় surprise\n680 শা quiet\n681 পাথর stone\n682 অিত ু tiny\n683 আ রাহ নর climb\n684 শা cool\n685 নকশা design\n686 দির poor\n687 অ নক lot\n688 পরী া experiment\n\f689 নী চ bottom\n690 চািব key\n691 লাহা iron\n692 একক single\n693 লা stick\n694 াট flat\n695 িবশ twenty\n696 ক skin\n697 হািস smile\n698 ভঁ াজ করা crease\n\f699 গত hole\n700 ঝঁ াপ jump\n701 িশ র baby\n702 আট eight\n703 াম village\n704 দখা meet\n705 ট root\n706 িকন ত buy\n707 বাড়া ত raise\n708 সমাধান solve\n\f709 ধাত metal\n710 িকনা whether\n711 ধা া push\n712 সাত seven\n713 অনু দ paragraph\n714 তৃ তীয় third\n715 হই ব shall\n716 অনুি ত held\n717 চল hair\n718 বণনা describe\n\f719 রা াঘর cook\n720 ম ঝ floor\n721 হয় either\n722 ফ ল result\n723 বান burn\n724 পাহাড় hill\n725 িনরাপদ safe\n726 িবড়াল cat\n727 শতা ীর century\n728 িব বচনা করা consider\n\f729 টাইপ type\n730 আইন law\n731 িকছ ণ bit\n732 উপকূ ল coast\n733 কিপ copy\n734 জ phrase\n735 নীরব silent\n736 ল া tall\n737 বািল sand\n738 মা soil\n\f739 রাল roll\n740 তাপমা া temperature\n741 আঙল finger\n742 িশ industry\n743 মূল value\n744 যু fight\n745 িমথ া lie\n746 বীট beat\n747 জাগান excite\n748 াকৃ িতক natural\n\f749 দখুন view\n750 ান sense\n751 রাজধানী capital\n752 না কর ব না won’t\n753 চয়ার chair\n754 িবপদ danger\n755 ফল fruit\n756 সমৃ rich\n757 পু thick\n758 সিনক soldier\n\f759 ি য়া process\n760 কাজ operate\n761 অনুশীলন practice\n762 পৃথক separate\n763 ক ন difficult\n764 ডা ার doctor\n765 ক ন please\n766 র া protect\n767 দুপুর noon\n768 ফসল crop\n\f769 আধুিনক modern\n770 উপাদান element\n771 আঘাত hit\n772 ছা student\n773 কাণ corner\n774 দল party\n775 সরবরাহ supply\n776 যার whose\n777 সনা locate\n778 িরং ring\n\f779 চির character\n780 পাকা insect\n781 ধরা caught\n782 সম য়র period\n783 িন দশ indicate\n784 রিডও radio\n785 ব ব রা খন spoke\n786 পরমাণু atom\n787 মানবীয়human\n788 ইিতহাসhistory\n\f789 ভাব effect\n790 বদু িতক electric\n791 আশা করা expect\n792 হাড় bone\n793 রল rail\n794 ক না imagine\n795 দান provide\n796 একমত agree\n797 এইভা ব thus\n798 মৃদু gentle\n\f799 নারী woman\n800 অিধনায়ক captain\n801 অনুমানguess\n802 য়াজনীয় necessary\n803 ধারা লা sharp\n804 গ ৎ wing\n805 তির create\n806 িত বশী neighbor\n807 ধায়ার wash\n808 বাদুড় bat\n\f809 বরং rather\n810 িভড় crowd\n811 ভ া corn\n812 তলনা compare\n813 কিবতা poem\n814 ি ং string\n815 ঘ া bell\n816 িনভর ক র depend\n817 মাংস meat\n818 িবপি rub\n\f819 উব tube\n820 িবখ াত famous\n921 ডলার dollar\n822 বাহ stream\n823 ভয় fear\n284 দৃ শি sight\n825 পাতলা thin\n826 ি ভজ triangle\n827 হ planet\n828 রা hurry\n\f829 ধান chief\n830 উপিন বশ colony\n831 ঘিড় clock\n832 খিন mine\n833 টাই tie\n834 বশ enter\n835 ধান major\n836 তাজা fresh\n837 অনুস ান search\n838 পাঠান send\n\f839 হলুদ yellow\n840 ব ক\n ু gun\n841 অনুমিত allow\n842 মু ণ print\n843 মৃত dead\n844 অকু ল spot\n845 ম ভিম desert\n846 মামলা suit\n847 বতমান current\n848 িলফট lift\n\f840 গালাপ rose\n850 পৗছা arrive\n851 মা ার master\n852 াক track\n853 িপতা বা মাতা parent\n854 তী র shore\n855 িবভাগ division\n856 শীট sheet\n857 পদাথ substance\n858 আনুকূল favor\n\f859 সং যাগ connect\n860 পা post\n861 ব য় spend\n862 জ া chord\n863 চিব fat\n864 আনি ত glad\n865 মূল original\n866 ভাগ share\n867 শন station\n868 বাবা dad\n\f869 bread\n870 চাজ charge\n871 স ক proper\n872 বার bar\n873 াব offer\n874 অংশ segment\n875 ীতদাস slave\n876 হঁ াস duck\n877 তাত্ িণক instant\n878 বাজার market\n\f879 িড ীdegree\n880 পূরণ populate\n881 কু ট chick\n882 দুমল\n ূ dear\n883 শ enemy\n884 উ র reply\n885 পানীয় drink\n886 ঘট ত occur\n887 সমথন support\n888 ব ৃ তা speech\n\f889 কৃ িত nature\n890 পিরসর range\n891 বা steam\n892 গিত motion\n893 পথ path\n894 তরল liquid\n895 লগ ইন log\n896 বাঝা না meant\n897 ভাগফল quotient\n898 দঁ াত teeth\n\f899 খালা shell\n900 ঘাড় neck\n901 অি জন oxygen\n902 িচিন sugar\n903 মৃত র death\n904 চমত্ কার pretty\n905 দ তা skill\n906 নারী women\n907 ঋত season\n908 সমাধান solution\n\f909 চ কmagnet\n910 পালী silver\n911 ধন বাদ thank\n912 শাখা branch\n913 ম াচ match\n914 মূল শ র অ যু তয়\nিবভি ভৃ িত suffix\n915 িব শষ ক র especially\n916 ডমুর fig\n917 ভয় afraid\n918 িবশাল huge\n\f919 বান sister\n920 ই াত steel\n921 আ লাচনা discuss\n922 অ বত forward\n923 অনু পsimilar\n924 কৗশল guide\n925 অিভ তা experience\n926 ার score\n927 আ পল apple\n928 কনা bought\n\f929 চািলত led\n930 িপচ pitch\n931 কাট coat\n932 ভর mass\n933 কাড card\n934 ব া band\n935 দিড় rope\n936 ি প slip\n937 জয় win\n938 dream\n\f939 স ায় evening\n940 শত condition\n941 িফড feed\n942 টল tool\n943 মাট total\n944 মৗিলক basic\n945 গ smell\n946 উপত কা valley\n947 না nor\n948 ডবল double\n\f949 আসন seat\n950 অিবরত continue\n951 ক block\n952 চাট chart\n953 টিপ hat\n954 িবি sell\n955 সাফল success\n956 কা ািন company\n957 িব য়াগ করা subtract\n958 ঘটনা event\n\f959 িব শষ particular\n960 লন দন deal\n961 সঁাতার কাটা swim\n962 শ term\n963 িবপরীত opposite\n964 ী wife\n965 জু তা shoe\n966 কঁ াধ shoulder\n967 িব ার spread\n968 ব ব া arrange\n\f969 িশিবর camp\n970 উ ািবত invent\n971 তলা cotton\n972 জ born\n973 িনধারণ determine\n974 গ াল নর চতথাংশ quart\n975 নয় nine\n976 াক truck\n977 শ noise\n978 র level\n\f979 সু যাগ chance\n980 জ ড়া করা gather\n981 দাকান shop\n982 সািরত stretch\n983 িন প throw\n984 উ ল shine\n985 স ি property\n986 কলাম column\n987 অণু molecule\n988 িনবাচন select\n\f989 ভল wrong\n990 ধূসর gray\n991 পুনরাবৃি repeat\n992 য়াজন require\n993 িব ত broad\n994 ত prepare\n995 লবণ salt\n996 নাক nose\n997 ব বচনplural\n998 রাগ anger\n\f999 দািব claim\n1000 মহা দশ continent\n\f##িবগত ১৫ বছেরর সকল কার Exam এর 1000 #VOCABULRY.\n1: Fortuitous -আকি ক\n2: Inherent – াভািবক\n3: Legible -সহজপাঠ\n4: Indelible -অেমােচানীয়\n5: Endurable -সহনীয়/ টকসই\n6: gregarious -িম ক /সামািজক\n7: Introverted -অ মুখী ব ি (আ েকি ক িচ া\n চতনা )\n8: Alleviate -উপশম করা\n9: Aggravate -অিধক তর/ শাচনীয় কের তালা\n10: Elevate -উে ালন করা,উ ীত করা\n11: Desultory -িনয়মশৃংখলাহীন\n12: Methodical -সুশংৃ খল\n13: Integral -অপিরহায অংশ\n14: Dissipate – দূর করা/অপচয় করা\n15: Exempt - রহাই /অব হিত দয়া\n17: Obliged -বািধত বা ঋণী হেয়েছ এমন\n18: Steadfast -অিবচিলত\n19: Valiant -সাহসী\n20: Repute -সুখ ািত\n21: Susceptible - শকাতর\n22: opaque- অ\n24: Tepid -অ গরম বা সুম সুম গরম\n25: Seething -ফু েট উপেচ পড়া এমন\n26: Intimate -অ র\n27: Turbid – ঘালােট\n28: Swollen – ফালা বা ফু েল যাওয়া\n29: Accretion -সংেযাজেনর মাধ েমবৃি\n30: Procession : িমিছল বা শাভাযা া\n31: Applaud - শংসা\n32: Evasion -এিড়েয় যাওয়া\n33: Transmit - রণ বা হ া র করা\n34: Obscure -অ কার\n35: Withhold - পছেন টেন রাখা বা আটিকেয় রাখা\n36: Generous -উদার\n37: Craven -কাপু ষ\n38: Ulterior – গাপন বা অ কািশত\n39: Stated - কািশত হওয়া\n40: Rampage -উে িজত অব া\n41: Strident-ককশ\n42: Euphonious -সুমধুর\n43: Laconic - ভাষী\n44: Verbose -বাকসব\n45: Wicked -দু ির\n46: Bureaucrat -সরকারী কমকতা\n\f47: Reinstate -পুনবহাল করা\n48: Indict -অিভযু করা\n49: Scam -জািলয়ািত করা\n50: Extempore -পূব িত ছাড়া কান ব ব দয়া\n51: Elocution – বাচনভি\n52: Cupid -ধনস ি র জন লাভাতু র\n53: Sneer – িব প করা\n54: Cynic – য সবদা অপেরর ভূ ল ধের\n55: Tipped – একপাশ বা াে উঠােনা\n56: Sparkle - ল ল করা\n57: Lethargic -অলস\n58: Distasteful-অপছ নীয়\n59: Fragrance -সুগ ী\n60: Restless-অি র\n61: Crone – িবগত যৗবনা (ঘৃণা অেথ)\n62: Kleptomania - চৗয উ াদ\n63: Anemometer- বাতােসর বগ িনণায়ক য\n64: Jaunt : লঘু েমাদ মণ\n65: voyage :সমু যা া\n66: Philatelist -ডাক েকট সং হকারী\n67: Vendor -িবে তা\n68: Philanthropist -মানবিহৈতষী ব ি (িব ে িমক)\n69: Misanthrope -মানবিবে ষ\n70: Highbrow -বড়াইকারী\n71: Aristocrat -অিভজাত\n72: Expand -আয়তেন বৃি করা\n73: Proliferate -সংখ ায় বৃি পাওয়া\n74: Deflect -ঘুের যাওয়া\n75: Cynical - নরাশ বাদী\n76:Traitor -িব াসঘাতক\n77: Unequivocal -সু\n78: Gloss -উ ল তল\n79: Barrier - িতব ক\n80: Agile -তৎপর\n81: Frisky -চ ল\n82: Parallelism -সমা রাল\n83: Obliquity -ব তা\n84: Divergence - ক চু িত\n85: Disparity - বসাদৃশ\n86: Contrast - বপিরত\n87: Debonair -সদা হািস খুিশ\n88: Balmy -ি\n88: Awkward - বমানান\n89: Windy -ঝেড়া\n90: Landscape - াকৃ িতক ভূ -দৃশ\n91: Intellectual -বুি বৃি ক সং ৃ িতবান\n\f92: Lexicographer -অিভধান রচিয়তা\n93: Venerate -স ান করা\n94: Severe - কট\n95: Condemn -িতর ার\n96: Inculcate -িচ িন\n97: Ascend -আেরাহণ করা\n98: Stern – কেঠার\n99: Bend -বাঁকােনা\n100: Eulogistic -উ শংসােযাগ\n101: Deleterious - িতকর/অিন কর\n102: Impulsive -আেবগ বণ\n103: Salubrious - া কর\n104: Inclusive -অ ভু ি মূলক\n105: Usurp -জবরদখল\n106: Discordant – িতকটু\n107: Harsh -ককশ\n108: Insouciance -ঔদাসীন\n109:Composure - ধয\n110: Slumber -ত া\n111: Pretentious -দাি ক\n112: Egoistic - াথপর\n113: Grandiose -জমকােলা/সুিবশাল\n114: Indolent/Lethargic -অলস\n115: Disinterested -িনিল\n116: Halcyon -শা /শাি পূণ\n117: Motionless -িন ল\n118: Casual -আকি ক\n119: Harmonious -সুেরলা\n120: Venerate - া করা\n121: Defame -মানহািন\n122: Accuse -অিভযু\n123: Obdurate -অনমনীয়\n124: Contrary -িবপরীত\n125: Stubborn -এক ঁেয়\n126: Callous -অনুভূিতহীন\n127: Pathetic -ক ন/মম শ\n128: Rise rapidly - ততার সােথ বৃি\n129: Modest -িবনয়ী\n130: Rightfully - বধ ভােব\n131: Abuse -অপব বহার\n132: Pithy – সংি\n133: Illusive -মায়াময়\n134: Luminous -উ ল\n135: Enigmatic/Puzzling -িব াি কর\n136: Notion -ধারণা\n137: Congenial -ব ু ভাবাপ\n\f138: Intrinsic - কীয়/জ গত\n139: Reprimand /Rebuke -িতর ার\n140: Humble -িবনীত\n141: Obsolete -পুরাতন/অ চিলত\n142: Legitimate -আইনস ত\n143: Fragile – দুবল\n144: Bona-fide – খাঁ\n145: Spurious - ভজাল\n146: Bondage -বি দশা\n147: Debacle - ংস হওয়া/পতন হেয় যাওয়া\n148: Occupy -দখেল রাখা\n149: Amalgamate -একসােথ করা\n150: Materialize -দৃি গাচর হওয়া /বা েব পিরণত হওয়া\n151: Generate -উৎপাদন করা\n152: Equip - ত করা /সি ত করা\n153: Mercury -পারদ/বুধ হ/\n দবরােজর দবতা\n154: Humidity -আ তা\n155: Entrepreneur -উেদ া া\n156: Conflict -সং াম করা\n157: Communism -সাম বাদ\n158: Capitalist -পূিঁ জতাি ক\n159: Conduit -পয়ঃ ণালী\n160: Scissors -কাঁিচ\n161: Wagon -মালবাহী গািড়\n162: Saw -করাত\n163: Exclusion -বজন\n164: Condone -উেপ া করা (অপরাধ )\n165: Isolation -িবি তা\n166: Discover -আিব ার করা\n167: Suppress - চেপ রাখা\n168: Redirect -পুনিনেদশ\n169: Belittle - ছাট করা\n170: Exhort -উ সািহত করা / েণািদত করা /আ ান করা\n171: Magnanimous : দয়ালু\n172: Genesis -\n173: Adapt -খাপ খাওয়ােনা\n174: Innovate -আিব ার করা\n175: Ponder -গভীরভােব িচ া করা\n176: Vacillate -ি ধা করা\n177: Revert -িফের আসা\n178: Upheld -উপেরর িদেক নওয়া\n179: Resist - িতেরাধ করা\n180: Publicize - চার করা\n181: Subvert - মতা ংস করা\n182: Refinery -পিরেশাধনাগার\n\f183: Ore -আকিরক\n184: Merchandise -মালপ\n185: Mine -খিন\n186: Warehouse -মালপ রাখার ান\n187: Lumber -খুব ক কের হাঁটা\n188: Grain -শস\n189: Gargantuan -খুব বড়\n190: Tiny in size -খুব ছাট\n191: Irritate -িবর করা\n192: Amplification -ভাবস সারণ করা\n1 Loaf -পাউ\n194: Stale -টাটকা নয় (বািস )\n195:Butter -মাখন\n196: Forecast -পূবাভাস\n197: Override -অ াহ করা\n198: Diagnosis - রাগ িনণয়\n199: Estimate -িহসাব\n200: Appraisal - কান িকছু র মূল পিরমাপ করা.\n201: Trivial – নগণ /তু\n202: Fade -িববণ হওয়া\n203: Inscribe -অ িলিখত\n204: Epitaph -সমািধ িলিপ\n205: Epithet – ডাকনাম/উপািধ\n206: Epitome – সংি\n207: Scenic -দৃশ ময়\n208: Melancholy -দুঃখ\n209: Barren -অনুবর\n210: Skepticism – সংশয়বাদ\n211: Audacity -দুঃসাহস\n212: Plausibility -িব াসেযাগ তা\n213: Conviction-দৃঢ় িব াস\n214: Harmony -সাদৃশ\n215: Glow -খুিশেত ঝলমল করা\n216: Mild -শা\n217: Untamed -অশা /বন\n218: Feeble -দুবল\n219: Unruly -অবাধ\n220: Compliance -স িত/ িতপালন\n221: Adverse - িত ল\n222: In deep water -িবপেদ থাকা\n223: Hostile - িত ল/\nিবেরাধী\n224: Brevity – সংি ভােব\n225: Wallet -মািন ব াগ\n226: Tomb -কবর\n227: Flexible -নমনীয়\n\f228: Obese - মাটা / ল ূ কায়\n229: Tough/Rigid -শ\n230: Breakable -ভ র ু\n231: Complacency -আ তৃ ি\n232: Conger -সামুি ক বানমাছ\n233: Dispatch -কােরা উে েশ কান িকছু পাঠােনা\n234: Postulate - ীকায\n235: Invisible -অদৃশ\n236: Inevitable -অিনবায\n237: Inaudible -যা শানা যায় না\n238: Irresistible -অ িতেরাধ\n239: Expose/Reveal/Uncover/Unearth- কাশ করা\n240: Inadvertent/Unintended -অিন াকৃ ত\n241: Intentional /Deliberately -ই াকৃ তভােব\n242: Accidental -আকি ক\n243: Gratifying -তৃ ি দায়ক\n244: Gracious -সদয়\n245: Splendid/Glorious -জমকােলা\n246: Disgraceful -বােজ/অসু র\n247: Conceal - গাপন করা\n248: Conciliate -শা করা\n249: Benevolent -িহৈতষী\n250: Curious -অ ু ত\n251: Flashy - লাক দখােনা\n252: Velocity - বগ\n253: Doctrine -মতবাদ\n254: Expound -ব াখ া করা\n254: Confound -িব া করা\n255: Perplex -জ ল করা\n256: Multiple -ব িবধ\n257: Composite - যৗিগক\n258: Barter -িবিনময় করা\n259: Transient -অ ায়ী\n260: Relevant - াসি ক\n261: Enlarge -দীঘািয়ত করা\n262: Shrink -সং িচত করা\n263: Slip -পলায়ন/এিড়েয় যাওয়া\n264: Pact -চু ি\n265: Expand -িব ৃ ত করা\n266: Repercussion - িতি য়া\n267: Aftermath -পিরণাম /ফলাফল\n268: Influence - ভাব\n269: Scatter -ছিড়েয় যাওয়া\n270: Accumulate -একি ত করা বা জমােনা\n271: Tentative -অিনি ত/ দাদুল মান\n272: Hyperbolic -অিতরি ত কের বলা\n\f273: Argumentative -তক িবতক\n274: Reasoning -যুি তক\n275: Astute - ানী/িবচ ণ\n276: Cogent - বল/অকাট\n277: Deceived - তািরত হওয়া বা করা\n278: Coherent -সাম স পূণ\n279: Ailment - ছাট খােটা অসু তা\n280: Indigent -অত গরীব\n281: Assiduous -অধ বসায়ী\n282: Harbinger -অ দূত\n283: Autocrat -একনায়ক/ রশাসক\n284: Inauspicious -অ ভ /অকল াণসূচক\n285: Untenable - িকেয় রাখা যায়না এমন\n286: Defensible - কােনা বা িকেয় রাখা যায় এমন\n287: Hypothetical -অনুমান কৃ ত / কি ত\n288: Precise -সংি করা\n289: Recidivist -অপরাধ বণ\n290: Depart - ান ত াগ করা\n291: Recuperative-আেরাগ হয় এমন/পুন ার হয় এমন\n292: Evasive/Elusive -এিড়েয় যায় এমন বা ধরা যায়না এমন\n293: Pensive -িচ ািনম\n294: Plethora -আিধক বা চু র পিরমাণ\n295: Despair -হতাশ\n296: Aversion -অিনহা\n297: Scarcity -\n298: Put up with -সহ করা\n299: Overt - কাশ\n300: Erratic - পূণ/উ াপা া\n301: Appall/Dismay -আতি ত করা,মমাহত করা\n302: Dearth -অভাব\n303: Abundance -আিধক\n304: Superannuate -কাজ বা ব বহােরর জন অিত\n াচীন /বয়স উ ীন\n305: Innate -সহজাত\n306: Solace -সা না\n307: Engross -সবসময় কােজ লেগ থাকা\n308: Garrulous -বাচাল\n309: Punctilious -খুঁ না ব াপাের অিত সতক\n310: Observant -দৃি শীল,মেনােযাগী\n311: Buried -সমািহত বা কবর দয়া হেয়েছ এমন\n312: Tender - কামল , পশা , াব\n313: Preamble - াবনা\n314: Commencement -\n315: Preface - াবনা\n316: Postscript -অিতির বা সবেশষ তথ 316:\nSycophancy - তাষামুিদ\n\f317: Escape -পািলেয় যাওয়া\n318: Abscond -আ েগাপন করা\n319: Eternal -িচর ন\n320: Exult -অত আনি ত\n321: Jubilate -আন করা\n322: Imprudent -অিবেবচক\n323: Sagacity - খর ান\n324: Reverential - ািমি ত\n325: Redundant-বাড়িত, অনাবশ ক\n326: Incautious -অিবেবচক\n327: Synopsis -সারাংশ\n328: Encumber -পথেরাধ করা\n329: Recapitulate -আেলাচনা করা\n330: Gourmet -পান ও ভাজন রিসক ব ি\n331: Omnipotent -সবশি মান (আ াহ )\n332: Asylum -আ য় ,িনরপ া\n333: Sanatorium - া িনবাস\n334: Impostor- ভ\n335: Mountebank - য ব ি চটকদার কথা বেল মানুষেক\nঠকােনার চ া কের\n336: Acrimonious -িত\n337: Severe -মারা ক\n338: Cursive -টানা টানা হােতর লখা (জড়ােনা )\n339: Anomalous -ব িত ম\n340: Vicious -ঘৃণ\n341: Capacious -সু শ\n342: Intractable -অবাধ\n343: Wayward - াচারী\n344: Easygoing – বাধ\n345: Bleak -িনরান ,মিলন\n346: Abstinent -সংযমী\n347: Segregate -পৃথক করা\n348: Abolish -িবলু করা\n349: Darken -অ কার করা\n350: Compile -এক করা\n351: Reclusive -স াসী\n352: Urban -শ ের\n353: A bone to pick -রাগাি ত হওয়া\n354: Knotty -ঝােমলাযু\n355: Errant - মণরত\n356: Bucolic - াম\n357: Castigate -িন া করা\n358: Hidebound -সংকীণমনা\n359: Evaluate -মূল ায়ন করা\n360: Corroborate -দৃঢ় করা\n361: Refute -যুি /তক খ ন করা\n\f362: Contradict -অ ীকার করা\n363: Contravene -আইন বা রীিত লংঘন করা\n364: Profane -অপিব করা\n365: Vulgarity -অ ীলতা\n366: Compensate - িতপূরন দয়া\n367: Deprecate -িন া করা\n368: Enhance -বৃি করা\n369: Bait- টাপ\n370: Disparage -কাউেক ছাট /তু করা\n371: Heckle - বােন জজিরত করা\n372: Adequate -পযা\n373: Muddle – িব লতা\n374: Abatement -কমােনা\n375: Incapacitate -অেযাগ করা\n376: Stout -শি শালী,িনভ ক\n377: Hook -ফাঁদ\n378: Crook -বাঁকা\n379: Biased/Partial/Partisan/Prejudiced -প পাতী\n380: Axle -অ\n381: Build in -অ গত\n382: leaning - ঝাঁক\n383: Yield -বশ তা ীকার করা\n384: Gloomy -অ কারা\n385: Provincial -সীমাব\n386: Cosmopolitan -সাবজনীন\n387: Extol - শংসা\n388: Monotonous -একেঘেয়\n389: Rite -রীিতনীিত, থা\n390: Writ- কান িবষয় স েক কােটর িলিখত অডার\n391: Laid back -অলস\n392: Inflated -অত িধক\n393: Reasonable - যৗি ক\n394: Ingenuous -অকপট\n395: Sophisticated -কৃ ি ম\n396: Exorbitant -অিতির\n397: Devious -আঁকাবাঁকা\n398: Cunning -দ\n399: Debacle -মহািবপযয়\n400: Friction -িবেরাধ\n401: Disputation /Argument -িবতক\n402: Counterfeit- ভজাল,কৃ ি ম\n403: Shaky -দুবল\n404: Expedite -অ গিত রাি ত করা\n405: Impede – ব াহত করা\n406: Torpor/Lassitude/Languor -অলস\n407: Apathetic/Lukewarm -উদাসীন\n\f408: Rush - ত ধাবন\n409: Hexagon -ষড়ভূ জ\n410: Subtraction -িবেয়াগ\n411: Fathom -গভীরতা িনণয় করা\n412: Truant - য ব ি তার কম ল হেত পালায়\n413: Malingerer - য ব ি কতব এড়ােনার জন\nঅসু তার ভান কের\n414: Hypocrite -ভ\n415: Concubine -উপ ী\n416: Telepathy -অেন র িচ ার অনুভূিত ত বুেঝ নয়ার\n মতা\n417: Elegy - শাকগাঁথা\n418: Utopia -ক রাজ\n419: Statesman - টনীিত ব ি\n420: Demagogue -জনেনতা\n421: Dictator -একনায়ক\n422: Martinet -িনয়মিন\n423: Malign - িতকর\n424: Meager/Scanty -\n425: proportionate -আনুপািতক\n426: Ancillary -আনুষি ক\n427: Unstable -অি র\n428: Conventional - চিলত\n429: Potty -তু\n430: Reparation - িতপূরণ\n431: Decay - য় হওয়া\n432: Transmission -ছড়ােনা, চার\n434: Frugal/ Parsimonious -িমতব য়ী\n435: Bigot -অ িব াসী\n436: Indispensable -অপিরহায\n437: Inconsiderate -অিবেবচক\n438: Hasty - তগিত\n439: Conceited -আ িভমানী\n440: Wrath -রাগ\n441: Prompt - ত\n442: Divine - গ য়\n443: Malign - িতকর\n444: Meager/Scanty -\n445: proportionate -আনুপািতক\n446: Hindrance/Barrier -বাঁধা\n447: Discontented -অস ,অতৃ\n448: Miserable - শাচনীয়\n449: Myopic - ীনদৃি /সংকীণমনা\n450: Intolerant -অসহনীয়\n451: Affirm/Assert -দৃঢ়ভােব কান িকছু বলা\n452: Deny -দৃঢ়ভােব কান িকছু অ ীকার করা\n\f453: Panic -ভয় পাওয়া\n454: Abandon/Desert - ছেড় যাওয়া\n455: Waive -মও ফ করা\n456: Evenhanded -িনরেপ\n457: Enunciate -উ ারন করা\n458: Consolidation -ঐক ব /\nএকসােথ\n459: Instigation -উে জনা\n460: Provocation - েরাচনা\n461: Painstaking/\nPersevering -পির মী\n462: Stimulus/\nImpetus -আেবগ, রণা\n463: Revulsion/Abhorrence/\nAversion/Repugnance - িতি য়া\n464: Evanescent/Fleeting - ন ায়ী\n465: Limpid - 466: Evident -\n467: Subtlety -অ\n468: Prima facie - থম দশেন\n469: Subterfuge /Trickery - তারনা\n470: Simplicity -সরল\n471: Applause -সাধুবাদ\n472: Impinge -আঘাত হানা\n473: Facilitate -সহজতর\n474: Trespass -পাপ/সীমাল ন\n475: Profligate -ল ট\n476: Intermittent- অিনয়িমতভােব\n477: Broker -দালাল\n478: Merchant prince -মহা ধনবান বিণক\n479: Persistent -নােছাড়বাি া\n482: Intense -তী\n483: Abrasive -ঘষেণর মাধ েম তু েল ফলা\n484: Attempts - চ া করা\n485: Screams -আতনাদ করা\n486: Admits - ীকার করা\n487: Lucrative -লাভজনক\n488: Ridiculous -হাস কর\n489: Continuation -ধারাবািহকতা\n490: Offshore -সাগরমুখী\n491: Solemn -আনু ািনক\n492: Wholesale -পাইকারী\n493: Retail -খুচরা\n494: Push sale - জার কের িবি করা\n495: Slothful -িনি য়\n496: Quarrelsome -ঝগড়ােট\n497: Flat out - সাজা\n\f498: Backtrack - ত াখ ান করা\n499: Curved -ব েরখা\n500: To do away with /\nTo drive off -পিরহার করা\n501: Hastening - ত চলা\n502: Braking -গিতেরাধ\n503: Slackening -িঝমুিন\n504: Vigorous -সবল\n505: Sluggish -আলস পরায়ণ, েড়\n506: Infuriate - ােধ ি হওয়া\n507: Commend - শংসা করা\n508: Manifest -\n509: Apparent -দৃশ মান\n510: Circulation - চার, চলন,মু ণ 511: Surreal -\nপরাবা ব\n512: Appeal -আেবদন\n513: Repression -দমন,িনপীড়ন\n514: Greeting -অিভবাদন\n515: Notorious/Ominous -ভয়ংকর\n516: Robbery -ডাকািত\n517: Cursory - ত িন\n518: Demur -আপি /আশংকা কাশ করা\n519: Convicted - দাষী/অপরাধী\n520: Culpable -শাি পাবার যাগ\n521: Pay off old scores - িতেশাধ নয়া\n522: Worth yours -দ\n523: Host in himself -আেয়াজক\n524: Hang in balance -সাফেল র জন কান িকছু র উপর\nিনভর\nকরা\n525: Pusillanimous -ভীতু\n526: Venturesome/Valorous/plucky/\nSpunky -সাহসী\n527: Reproach/Chide/\nRebuke/Scold -িতর ার করা\n528: Bustling - হ চ পূণ\n529: Tranquil -শা\n530: Prodigal - বিহসাবী ভােব ব য় করা\n531: Thrifty/Parsimonious/\nNiggardly/Skinflint -িমতব য়ী,িকপেট\n532: Sage - ানী\n533: Cretin/\nImbecile/Dullard/Ninny - বাকা জাতীয়\n534: Pretty Penny -অত ব য় ব ল\n535: On their toes -সজাগ সতক হওয়া\n536: Step on somebody’s toes -অনুভূিত বা সং াের\n\fআঘাত\nহানা\n537: Toot your own horn -গব করা\n538: Possess -করায় করা\n539: Destruction - ংস\n540: Intimacy -গভীর সুস ক\n541: Alluring - লাভনীয়\n542: Arouse -জাগােনা\n543: Tenacity - কান িকছু র িত আ হ,িজদ\n544: Elusiveness -বুঝেত বা রণ করেত ক কর এমন\n545: Adornment -অলংকরণ\n546: Anonymous -নামহীন/ বনামী 547: Namesake -\nিমতা,অেন র নােমর সােথ িমল\n548: Pseudonym -ছ নাম\n549: Cannibal -নরখাদক\n550: Holocaust -ব াপক হত াকা\n551: Nugatory -বাদ দয়া\n552: Judiciary -আইন িবভাগ\n553: Jurisdiction -আইনগত অিধকার 554: Famish - চ\n ু ধায় মৃত ায় হওয়া\n555: Keen -তী\n556: Amenable - ু ভাবাপ\n557: Covenant -আইনস ত চু ি প 558: Summons - ডেক\nপাঠােনা\n559: Subpoena -আদালেত ডাকা\n560: Tract -ধম বা নিতকতা িবষেয় পুি কা\n561: Treatise -গেবষণামূলক আেলাচনা\n562: Chronic -িনয়িমত ঘটা\n563: Impute -আেরাপ করা\n564: Honorary -িবনােবতেন\n565: Interpret -ব াখ া করা\n566: Memento - ারকিচ ,অিভ\n567: Elegy -িবষাদস ীত\n568: Cosmos -িনসগ\n569: Duffer -িনেবাধ লাক\n570 : Snob -উ ািসক লাক ( য ব ি িন তর\nসামািজক\n ণীর মানুষেক অব ার চাঁেখ দেখ)\n571: Licentious -দু ির লাক\n572: Suspect – সে হভাজন\n573: Trick/Deceit - তারনা\n574: Hazardous -িবপ নক\n575: Represent- িচি ত করা\n576: Superior -\n577: Revealing - কাশ করা\n578: Complexity -জ লতা\n\f579: Vigilant -সজাগ\n580: Diversion -গিতপিরবতন,অপসারণ 581: Alienation -\nিবে দ,িবি তা 582: Worthy of - যাগ\n583: Emulation -অনুকরণীয়\n584: Exploration -অনুস ান\n585: Trial - চ া\n586: Demise -মৃতু\n587: Unimaginable -অক নীয়\n588: Inexplicable -বণনাতীত\n589: Entertain -আপ ায়ন\n590: Enamoured - মমু\n591: Possessed -অিধকারী\n592: Fanciful schemes -কা িনক পিরক না\n593: Unforeseen -অ ত ািশত\n594: To blow hot and cold -অসাম স পূণ হওয়া\n595: Initiate -সূচনা করা\n596: Blaze -আেলাক টা\n597: Horn -িশঙা\n598: visionary -কা িনক\n599: Newborn -নবজাত\n600: Trustworthy -িব\n601: Gratitude -কৃ ত েবাধ\n602: Thankless -অকৃ ত\n603: Indebted/Grateful -কৃ ত\n604: Owe -ঋণী থাকা\n605: Ingest -গলাধঃকরণ করা\n607: Inertia -জড়তা\n608: Inadvertent -অিন াকৃ ত\n609: Inundate - ািবত হওয়া\n610: Trapped -আটকা পরা\n611: Coherent -সুসি ত, যৗি ত\n612: Amity -িম তা\n613: Vague -অ\n614: Vocation -বৃি ,ব বসায়\n615: Vital -অত াবশ ক ,সজীব\n616: Faculty -অনুষদ ,কমদ তা\n617: Vehemently -তী ভােব\n618: Meticulous /Precise /fussy -অিতসতক\n619: Colossal /Enormous /Mammoth /Massive /Titanic -\nিবশাল\n620: Homogeneous /Uniform /Identical -সমজাতীয়\n621: Allay /Mitigate /Ameliorate - শিমত করা\n(ক ,য ণা )\n622: Worsen /Exacerbate - শাচনীয় হওয়া\n623: Inquisitive -স ানী\n624: Proximate -িনকটতম\n\f625: Idyllic -শা\n626: Contemplative /brooding /Cogitating /Ruminative -\nিচ ািনম\n628: Affinity /Kinship/\nRapport -ঘিন স ক\n629: Suffrage - ভাটািধকার\n630: Dearth - তা\n631: Amass -পু ীভূ ত করা\n632: Accrue -বৃি\n633: Disperse -ছ ভ\n634: Plenty - চু র\n635: Animate /Lively - শা ,সজীব\n636: Squalor - নাংরা,অ ি কর অব া\n637: Pressurizing -চাপ েয়াগ\n638: Arouse -জা ত করা\n639: Pressing/Urgency -জ রী\n640: Odds and ends - ছাটখাট িজিনস\n641: Exhausted -িনঃেশষ হওয়া\n642: Dead and buried -পুেরাপুির থেম যাওয়া\n643: At bottom - কৃ তপে\n644: Offended -িব ু\n645: Cut and dried -\n646: Dealings -আচরণ\n647: Above board /Frank -অকপট, খালাখুিল\n648: Abate /Soothe - শিমত করা,কমােনা\n649: Grant -অনুদান\n650: Frown -িতর ার করা\n651: Regret -অনুেশাচনা করা\n652: Head and Ears -পুেরাপুির\n653: Interrupt /Eat into vitals -িছ করা ,ব াঘাত করা\n654: Square meal -সুষম খাদ\n655: Rank and file -সাধারণ জনগণ\n656: Plainness -সরলতা\n657: Adequacy -সাদৃশ\n658: Drowsiness -আলস\n659: Vigor -শারীিরক বা মানিসক শি\n660: Mild -হালকা , কামল\n661: Artistic - শি ক\n662: Shortcoming - ,সীমাব তা\n663: Extravagance -অিমতব িয়,সীম\n◌াল ন\n664: Enduring - ায়ী\n665: Ball to the wall -পুেরাদেম\n666: Pitfall -ফাঁদ\n667: Toppling -িডগবািজ খাইেয় পড়া\n668: Regime -শাসন\n\f669: Tantamount -সমপিরমাণ\n670: Arbitrary -িবিধবিহভূ ত,স\n◌রচারী\n671: Worship -পূজা\n672: Bibliography - পুি\n673: Amicable person -ব ু ভাবাপ\n674: Naive/\nCandour -সাধািসধা,িব াস বণ\n675: Lenient -দয়ামায়া বণ\n676: Obstinate /Adamant -এক ঁেয়\n677: Exaggeration -বািড়েয় বলা\n678: Hegemony/Predominance -আিধপত\n679: Subordination -অধীন\n680: Fiasco -বড় ধরেনর ব থতা\n681: Fruitful -ফল সূ\n682: Triumph -িবজয়\n683: Adopted - হণ করা\n684: Forsaken -পিরত করা\n685: Discarded -বাদ দয়া\n686: Vociferous -শ ব ল , গালমালকারী\n687: Courageous -সাহসী\n688: Mockery -উপহাস\n689: Mean -নীচ\n690: Negotiation -আলাপােলাচনা\n691: Shallow -ভাসাভাসা\n692: Excessive -অিতির\n693: Wear out -ব বহােরর ধারা য় হওয়া\n694: Brittle -ভ রু\n695: Negligible -অবেহলার যাগ\n696: Uninfluenced - ভাবমু\n697: Thorough -পু ানুপু\n698: Imprison -শৃ লাব করা\n699: Expel -বিহ ার করা\n700: Exonerate /Exculpate /\nAcquit -অিভেযাগ হেত মুি দয়া\n701: Castigate -িতর ার করা\n702: Fastidious -খুতঁ খুেঁ ত\n703: Aloof -একাকী ,িনিল\n704: Lawn -বনভূ িম\n705: Stream -জল বাহ\n706: Petrology -িশলাত\n707: Shore -তীরভূ িম, ল\n708: Flatten -সমতল হেয় যাওয়া\n709: Valley -উপত কা\n710: Interminable -থােমনা এমন ,অ হীন\n711: Easygoing -সহেজ মেন নয়া\n\f712: Indictment -অিভেযাগ\n713: Tirade -িতর ারপূণ দীঘ ব ৃ তা\n714: Taciturn - ভাষী\n715: Placatory -আেপাস\n716: Espy -পযেব ণ করা\n717: Cogitate -বুঝেত পারা\n718: Attribute -আেরাপ করা\n719: Reassurance -পুনরায় িনি ত করা\n720: Dilemma -উভয়সংকট\n721: Constraint -বাঁধা\n722: Agitation -অশা\n723: Stir -আেলািড়ত করা\n724: Void -বািতল\n725: Refute -অ ীকার করা\n726: Optimist-আশাবাদী\n727: Idealistic -আদশবাদী\n728: Pessimist -হতাশাবাদী\n729: Peak -সেবা চূ ড়া\n730: Extreme -চরম\n731: Get along -দুজেনর মােঝ চমৎকার ব ু পূণ স ক\n732: Pragmatic -বা বধম েয়াগবাদী\n733: Insectivorous-পত ভূ ক\n734: Electorate -িনবাচকম লী\n735: Exigency -জ রী েয়াজন\n736: Complacent -স ি\n737: Austere -উ ,কেঠার\n738: Artillery -কামান\n739: Docile -ভ\n740: Biased -প পাতদু\n741: Salient - ধান বিশ\n742: Shove -ধা া মারা\n743: Visible -দৃশ মান\n744: Omission - াি\n745: Inamorata - ণয়ী\n746: Come round -আেরাগ লাভ করা\n747: Hit Upon -খুেঁ জ পাওয়া\n748: Depart -গমন করা\n749: Conclude - শষ করা\n750: Elective -িনবাচক\n751: Craft -দ তা\n752: Impede -ব াহত করা\n753: Mutation -পিরবতন\n754: Commence - করা\n756: Episodic -অিনয়িমত\n757: Conventional -গতানুগিতক\n758: Recapture -পুন ার করা\n\f759: Conducive -সহায়ক\n760: Facile -সাবলীল\n761: Crank -বাঁকা\n762: Formless -আকৃ িতহীন\n763: Equitable -ন ায়স ত\n764: Cereal /grain -খাদ শস\n765: Queue -লাইন\n766: Inimical -শ ভাবাপ\n767: Impel /\nGoad -অনু ািণত করা\n768: Orchestrate -সুসমি ত করা (স ীত)\n769: Repent -অনুেশাচনা করা\n770: Braggart -দাি ক\n771: Dilettante -অপটু কম\n772: Pilferer -িছঁচেক চার\n773: Prevaricator -সেত র আলাপকারী\n774: Raconteur -গ কথক\n775: Scurrilous -অমািজত,অপমান করা\n776: Compassionate -ক ণাময়\n777: Servile - ীতদাস সুলভ\n778: Strict -কেঠার\n779: Outshine/Steal a march -ঔ েল ছািপেয় যাওয়া\n780: Hole and Corner - গাপনীয়\n781: Defy -বাধা দয়া\n782: State of Shock -িকংকতব িবমূঢ়\n784: Amateur -অেপশাদার\n785: Anticipated -অনুমান বা বুঝেত পারা\n786: Antagonism - িত ীতা 787: Delirious -\nিবকার\n788: Hefty - বল,তাগড়া\n789: Delusive - াি\n790: Heinous -জগন\n791: Inveigle -চাটু কািরতায় মু করা\n792: Monopoly -একেচ য়া অিধকার\n793: Rational -যুি স ত\n794: Demolish -চূ ণ করা\n795: Understatement -কিমেয় বলা\n796: Tenure -কাযকাল\n797: Protract -দীঘািয়ত করা\n798: Distract -িব া করা\n799: Currency - চিলত\n800: Obsolescence -অ চিলত\n801: Propensity - বণতা\n802: Inebriated /Intoxicated -মদ প\n803: Befuddled -িব া\n804: Sane /Rational -িবেবকী ,যুি স ত\n\f805: Arrogant -অহংকারী\n806: Vicissitudes -উথানপতন\n807: Bohemian -ভবঘুের ধরেনর লাক\n808: Sinister -অপকারী ,অ ভ\n809: Meditative -িচ াশীল\n810: Categorical -িনরেপ\n811: Sermon - নিতক ব ৃ তা\n812: Fire and brimstone -জাহা ােমর অনুিমত শাি\n813: Agnostic -অ ানবাদী\n814: Oracular - ানিবিশ\n815: Sacrilegious -পিব ব ি র অস ানকারী\n816: Empirical -গেবষণামূলক\n817: Puerile -তু\n820: Nonchalant -উদাসীন\n821: Sardonic -ঘৃণাপূণ\n822: Voluptuous -আন বাদী\n823: Rotund - গালাকার\n824: Gourmand - পটু ক\n825: Condiment -আচার ,মশলা\n826: Piquant -তী ,কটু\n827: Repast -আহার\n828: Nourishing -পুি কর\n829: Gifted - িতভাধর\n830: Prolific -উবর\n831: Revolution -িব ব\n832: Warlock -মায়াবী\n833: Adopt - হণ করা\n834: Pose -জািহর করা\n835: Infrared -অবেলািহত\n836: Finagle/\nSwindle - তারণা করা\n837: Supplant - ানচু ত\n838: Incite -উৎসািহত করা\n839: Abyss -গ র\n840: Alabaster -সাদা পাথর\n841: Boaster -অহংকারী ব ি\n843: Fatalist -অদৃ বাদী\n844: Tenterhooks -উে গপূণ অিনি ত অব া\n845: Reproof -অসমথন\n846: Impertinence -অ াসি কতা\n847: Denigration -দুনাম\n848: Imbecility -মূখতা\n849: Senility -বাধক\n850: Dotage -ভীমরিত\n851: Notwithstanding -তথািপ,যিদও\n852: Adoring - মপূণ\n\f853: Myriad -অসংখ\n854: Shortcomings -\n855: Idolatrous -পরম ভি শীল\n856: Exaltation -পদমযাদায় উ িতসাধন\n857: Venture -উেদ াগ\n858: Conspire -চ া করা\n859: Reimburse -পিরেশাধ করা\n860: Pretend -সাজা ,িমথ া বণনা করা\n861: Incongruous - বমানান\n862: Hedge - িতব ক\n863: Derrick -ভার উে ালন য\n864: Sacrosanct -অল নীয়\n865: Resentment -আে াশ\n866: Equanimity - শাি\n867: Dubiousness -অিন য়তা\n868: Supercilious -অহংকৃ ত,গিবত\n869: Flagitious -িন ু র\n870: Frivolous - ছেলমানুষীপূ\nণ,নগণ\n871: Impair -দুবল করা\n872: Spool/Reel -নাটাই\n873: Thread -সুতা\n874: Convolution - লী\n875: Queer -অ ু ত\n876: Orderly - গাছােলা\n877: Murky -আবছা,অ\n878: Archives -নিথপ\n879: Pedestal - ে র পাদভূ িম\n880: Regicide -রাজহত া\n881: Belittlement -হীনতা,খবতা\n882: Zest - িচ, ানব তা\n883: Fiddling -তু\n884: Linguistic -ভাষািব ান\n885: Polyglot -ব ভাষী\n886: Green eye -ঈষাি ত\n887: Taunting -িব প\n888: Deter -িন ৎসািহত করা\n889: Blight - য় করা\n890: Theist -আি ক\n891: Theologist -ধমত িবৎ\n892: Pantheist -সেব রবাদী\n893: Monotheist -এেক রবাদী\n894: Debris - ংসাবেশষ\n895: Relics -পুরাতাি ক িনদশন\n896: Prick – িছ করা\n897: Paleontology -জীবা িব ান\n\f898: Encyclopedia -িব েকাষ\n899: Bygone -িবগত\n900: Polity -রা ব ব া\n901: Muster -সমেবশ\n902: Demobilize -সামিরক দািয় থেক অব াহিত দয়া\n903: Troops -দল বা পাল\n904: Jury -িনণায়ক সভা\n905: Laggard -িপিছেয় পড়া ব ি\n906: Haggler - য ব ি দরকষাকিষ কের\n907: Perjury -শপথভা\n908: Embezzlement -অথ আ সাৎ\n909: Oath /Vow -শপথ করা\n910: Encomium -উ শংসা\n911: Aphorism -সংি ানগব\n912: Insolent -অপমানজনক\n913: Delicate - কামল,উপােদয়\n914: Effusive -উ াস বণ\n915: Mercenary -ভাড়ােট সিনক\n916: Altruistic -পেরর জন ম লজনক\n917: Deceptive - তারণামূলক\n918: Far-fetched -অ াভািবক,স\n দহজনক\n919: Paucity -অভাব\n920: Plaintiff -বাদী\n921: Preponderance -ভারািধক\n922: Indulgent - য়, মাশীল\n923: Pampered -অত ািধক য়\n924: Pout -িবরি ভাব, ঠাঁট ফু িলেয় রাগ দখােনা\n925: Sullen -চাপা াধযু\n926: Elated -অত আনি ত\n927: Desolation -িনজন\n928: Pittance -সামান বতন\n929: Enthralling -িবমু\n930: Pedestrian -পথচারী\n931: Ravages - ংস বা ন করা\n932: Masterful -দ\n933: Critique -সমােলাচনামূলক িনব\n934: Towered high -মাথা উঁচু কের দাড়ােনা\n935: Electrify -উে িজত করা\n936: Bankrupt - দওিলয়া\n937: Solvent - দনা পিরেশােধ স ম\n938: Unwitting -অিন াকৃ ত\n939: Zenith -চূ ড়া\n940: Nadir/lowest point -সবিন িব ু\n941: Poignant - ািনকর/দুঃখ উে ককারী\n942: Freak -খামেখয়াল\n\f943: Prodigy - দত\n944: Resemble -অনু প\n945: Renowned -িবখ াত\n946: Revamp -পুনগঠন\n947: Esteem -স ান করা\n948: Furtive -চু িপচু িপ\n949: Cud chew -জাবর কাটা ন পায়ী াণী\n950: Grasp accurately -বুঝেত পারা\n951: Misconstrue -ভূ ল বাঝা\n952: Effeminacy - মেয়লী ভাব\n953: Boorishness - তা\n954: Celibacy /Chastity -সতী\n955: Misogyny -নারীেদর ঘৃণা কের য\n956: Matrimony -িববািহত\n957: Eat drink and be merry -খাও,দাও ফু িত করা জাতীয়\nবি\n958: Epicurean -ইি য় সুেখ িব াসী\n959: Versatility -ব মুখী\n960: Extradition -আসামী হ া র\n961: Patronage -সহেযািগতা\n962: Correspond -িমল\n963: Manliness -সাহিসকতা\n964: Instability -অ ায়ী\n965: Materialistic - কৃ িতবাদী\n966: Remnants - ংসাবেশষ\n967: Abeyance - িগতাব া\n968:Chagrin/Irk -িবরি\n969: Distraught -অত িধক িবমষ\n970: Lodge a complaint -অিফিসয়ািল অিভেযাগ করা\n971: Tenant -ভাড়া য়া\n972: Recluse -স াসী\n973: Prevalent - চিলত\n974: Implacable -িনদয়, মাশীল\n975: Sober -গা ীযপূণ\n976: Frantic -িনয় ণহীন\n977: Ambiguous -অ\n978: Admonish -সতক করা\n979: Reconcile -িমলনসাধন করা\n980: Equilibrate -ভারসাম\n981: Undertake -দািয় ভার হণকরা\n982: Intake -পানাহার\n983: Ambivalent -িবপরীত\n984: Ambidextrous -সব সাচী\n985: Retractable -সংেকাচনীয়\n986: Conscript/Recruit/Novice/Rookie-নতু ন িনেয়াগ া\nঅনিভ কম\n\f987: Devoid -বিজত\n988: Repeal/Quash/\nRescind/Annul-বািতল করা\n989: Arduous/Onerous/Grueling/\nLaborious-ক সাধ বা পির মসাধ িকছু\n990: Hoard -মজুতদাির\n991: Unfathomable -অতল/গভীর\n992: Traduce/Disparage/Denigrate/\nVilify -িন া করা,অপবাদ দয়া\n993: Emigrant - দশা রী\n994: Immigrant -অিভবাসী\n995: Wander -উে শ হীনভােব মণ করা\n996: Meddle -হ ে প করা\n997: Discern -দৃশ মান হওয়া\n998: Refugees -শরণাথ"
+    }
+  ],
+  "processed_at": "2026-08-14T20:45:38.237Z"
+}

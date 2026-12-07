@@ -1,0 +1,63 @@
+﻿SN,Topic (Bengali),Topic (English),Sub-Unit (50th Syllabus),Tier,Trend,46th,45th,44th,43rd,42nd,41st,40th,39th,38th,37th,36th,35th,Total (All Listed),Gen10 Total,Gen10 Avg,Early5 Avg (35-40),Recent5 Avg (41-46),Consistency %,Share %,Projected 50th+ Marks
+01a,যুগবিভাগ,Literary Periodization,Ancient & Medieval Era,B-Tier Selective,STEADY,0,0,0,1,0,0,0,0,0,0,0,1,2,2,0.2,0.2,0.2,20,0.93,0.18
+01b,প্রাচীনযুগ (সাধারণ),Ancient Era (General),Ancient & Medieval Era,B-Tier Selective,RISING,1,1,0,0,0,0,1,0,0,0,0,0,3,3,0.3,0.2,0.4,30,1.4,0.27
+02a,চর্যাপদ,Charyapada,Ancient & Medieval Era,A-Tier High Yield,DECLINING,0,0,0,3,0,1,2,0,1,2,0,1,10,10,1.0,1.2,0.8,60,4.67,0.89
+02b,মধ্যযুগ (সাধারণ),Medieval Era (General),Ancient & Medieval Era,A-Tier High Yield,SURGING,4,2,3,1,0,0,0,0,0,0,0,0,10,10,1.0,0.0,2.0,40,4.67,0.89
+03,শ্রীকৃষ্ণকীর্তন কাব্য,Srikrishnakirtana Kavya,Ancient & Medieval Era,B-Tier Selective,STEADY,1,0,1,0,0,0,0,0,1,0,0,1,4,4,0.4,0.4,0.4,40,1.87,0.36
+04,মঙ্গলকাব্য,Mangalkavya,Ancient & Medieval Era,B-Tier Selective,RISING,0,0,1,1,0,0,0,0,0,0,0,1,3,3,0.3,0.2,0.4,30,1.4,0.27
+05,পদাবলী,Vaishnava / Medieval Padabali,Ancient & Medieval Era,B-Tier Selective,COOLING,0,1,0,0,0,0,1,0,1,2,0,0,5,5,0.5,0.8,0.2,40,2.34,0.45
+06,জীবনী সাহিত্য,Biographical Literature (Medieval),Ancient & Medieval Era,B-Tier Selective,STEADY,0,1,0,0,0,1,1,0,0,0,1,0,4,4,0.4,0.4,0.4,40,1.87,0.36
+07,মহাভারত (অনুবাদ),Mahabharata (Medieval Translations),Ancient & Medieval Era,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.47,0.09
+08,পুঁথি ও লোক সাহিত্য,Punthi & Folk Literature,Ancient & Medieval Era,B-Tier Selective,COOLING,0,0,0,0,1,1,1,0,2,1,0,0,6,5,0.5,0.8,0.2,40,2.34,0.45
+09,রোমান্টিক প্রণয়োপাখ্যান,Romantic Narrative Poetry (Medieval),Ancient & Medieval Era,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.47,0.09
+10,নাথ সাহিত্য,Nath Literature,Ancient & Medieval Era,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0.1,0.2,0.0,10,0.47,0.09
+11,আরাকান রাজসভার বাংলা সাহিত্য,Arakan Royal Court Literature,Ancient & Medieval Era,B-Tier Selective,DECLINING,1,0,0,0,0,0,0,0,1,0,1,1,4,4,0.4,0.6,0.2,40,1.87,0.36
+12,কবিগান,Kobigan,Ancient & Medieval Era,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0.1,0.2,0.0,10,0.47,0.09
+13,যুগসন্ধিক্ষণ,Transitional Era (Jugsondhikkhon),Ancient & Medieval Era,B-Tier Selective,STEADY,0,1,0,0,0,0,0,0,0,0,1,0,2,2,0.2,0.2,0.2,20,0.93,0.18
+14,ফোর্ট উইলিয়াম কলেজ,Fort William College,Modern Era (1800–Present) & Misc,B-Tier Selective,DECLINING,1,0,0,0,0,0,0,0,1,0,1,0,3,3,0.3,0.4,0.2,30,1.4,0.19
+15,রাজা রামমোহন রায়,Raja Ram Mohan Roy,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,1,0,0,0,1,0,2,2,0.2,0.4,0.0,20,0.93,0.13
+16,ইয়ংবেঙ্গল,Young Bengal Movement,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,1,0,0,0,1,0,2,2,0.2,0.4,0.0,20,0.93,0.13
+17,ঈশ্বরচন্দ্র বিদ্যাসাগর,Ishwar Chandra Vidyasagar,Modern Era (1800–Present) & Misc,B-Tier Selective,RISING,1,1,0,1,0,0,0,0,1,0,0,1,5,5,0.5,0.4,0.6,50,2.34,0.32
+18,জসীমউদ্‌দীন,Jasimuddin,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,1,0,1,0,1,0,3,3,0.3,0.6,0.0,30,1.4,0.19
+19,রোকেয়া সাখাওয়াত হোসেন,Begum Rokeya Sakhawat Hossain,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,0,1,1,1,0,0,3,2,0.2,0.4,0.0,20,0.93,0.13
+20,রবীন্দ্রনাথ ঠাকুর,Rabindranath Tagore,Modern Era (1800–Present) & Misc,S-Tier Core,RISING,1,2,3,2,0,2,2,1,2,1,2,2,20,19,1.9,1.8,2.0,100,8.88,1.2
+21,কাজী নজরুল ইসলাম,Kazi Nazrul Islam,Modern Era (1800–Present) & Misc,S-Tier Core,STEADY,1,1,1,1,0,1,1,1,1,1,2,0,11,10,1.0,1.0,1.0,90,4.67,0.63
+22,বঙ্কিমচন্দ্র চট্টোপাধ্যায়,Bankim Chandra Chattopadhyay,Modern Era (1800–Present) & Misc,A-Tier High Yield,DECLINING,1,0,1,1,0,0,2,0,0,1,1,0,7,7,0.7,0.8,0.6,60,3.27,0.44
+23,শামসুর রাহমান,Shamsur Rahman,Modern Era (1800–Present) & Misc,B-Tier Selective,STEADY,1,1,0,0,0,0,0,0,1,1,0,0,4,4,0.4,0.4,0.4,40,1.87,0.25
+24,হুমায়ুন কবির,Humayun Kabir,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0.1,0.2,0.0,10,0.47,0.06
+25,মাইকেল মধুসূদন দত্ত,Michael Madhusudan Dutt,Modern Era (1800–Present) & Misc,B-Tier Selective,DECLINING,1,1,0,0,0,0,1,0,1,0,1,0,5,5,0.5,0.6,0.4,50,2.34,0.32
+26,মুনীর চৌধুরী,Munier Choudhury,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,1,0,1,0,2,2,0.2,0.4,0.0,20,0.93,0.13
+27,সঞ্জয় ভট্টাচার্য,Sanjay Bhattacharya,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0.1,0.2,0.0,10,0.47,0.06
+28,প্রমথ চৌধুরী,Pramatha Chaudhuri,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,1,0,1,1,3,3,0.3,0.6,0.0,30,1.4,0.19
+29,কায়কোবাদ,Kaikobad,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0.1,0.2,0.0,10,0.47,0.06
+30,দীনবন্ধু মিত্র,Dinabandhu Mitra,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,1,0,1,0,0,0,2,2,0.2,0.4,0.0,20,0.93,0.13
+31,মীর মশাররফ হোসেন,Mir Mosharraf Hossain,Modern Era (1800–Present) & Misc,B-Tier Selective,STEADY,0,1,1,0,0,0,0,1,0,1,1,0,5,4,0.4,0.4,0.4,40,1.87,0.25
+32,হাসান হাফিজুর রহমান,Hasan Hafizur Rahman,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0.1,0.2,0.0,10,0.47,0.06
+33,হুমায়ূন আজাদ,Humayun Azad,Modern Era (1800–Present) & Misc,B-Tier Selective,STEADY,0,0,0,0,0,1,0,0,0,1,0,0,2,2,0.2,0.2,0.2,20,0.93,0.13
+34,আবু জাফর ওবায়দুল্লাহ,Abu Zafar Obaidullah,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0.1,0.2,0.0,10,0.47,0.06
+35,মোতাহের হোসেন চৌধুরী,Motaher Hossain Chowdhury,Modern Era (1800–Present) & Misc,B-Tier Selective,STEADY,0,1,0,0,0,0,0,0,0,1,0,0,2,2,0.2,0.2,0.2,20,0.93,0.13
+36,সেলিম আল দীন,Selim Al Deen,Modern Era (1800–Present) & Misc,B-Tier Selective,STEADY,1,0,0,0,1,0,0,0,0,1,0,0,3,2,0.2,0.2,0.2,20,0.93,0.13
+37,সৈয়দ মুস্তফা সিরাজ,Syed Mustafa Siraj,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0.1,0.2,0.0,10,0.47,0.06
+38,শওকত ওসমান,Shawkat Osman,Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,0,1,1,0,2,2,0.2,0.4,0.0,20,0.93,0.13
+39,জীবনানন্দ দাশ (সারণি-১),Jibanananda Das (Row 39),Modern Era (1800–Present) & Misc,B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,0,1,1,0,2,2,0.2,0.4,0.0,20,0.93,0.13
+40,তারেক মাসুদ,Tareque Masud,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.47,0.06
+41,কৃষ্ণকুমারী (বিবিধ),Krishnakumari,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.47,0.06
+42,শেখ ওয়াহিদ,Sheikh Wahid,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.47,0.06
+43,আখতারুজ্জামান ইলিয়াস,Akhtaruzzaman Elias,Modern Era (1800–Present) & Misc,B-Tier Selective,RISING,0,1,0,0,0,1,0,0,0,0,0,1,3,3,0.3,0.2,0.4,30,1.4,0.19
+44,সোমেন চন্দ,Somen Chanda,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.47,0.06
+45,শেখ মুজিবুর রহমান,Sheikh Mujibur Rahman,Modern Era (1800–Present) & Misc,B-Tier Selective,RISING,0,1,0,1,0,0,0,0,0,0,0,1,3,3,0.3,0.2,0.4,30,1.4,0.19
+46,নির্মলেন্দু গুণ,Nirmalendu Goon,Modern Era (1800–Present) & Misc,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.47,0.06
+47,সুনীল গঙ্গোপাধ্যায়,Sunil Gangopadhyay,Modern Era (1800–Present) & Misc,B-Tier Selective,STEADY,0,0,0,1,0,0,0,0,0,0,0,1,2,2,0.2,0.2,0.2,20,0.93,0.13
+48,সৈয়দ শামসুল হক,Syed Shamsul Haq,Modern Era (1800–Present) & Misc,B-Tier Selective,SURGING,0,0,0,0,0,2,0,0,0,0,0,0,2,2,0.2,0.0,0.4,10,0.93,0.13
+49,সমরেশ বসু,Samaresh Basu,Modern Era (1800–Present) & Misc,C-Tier Long Tail,RISING,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.47,0.06
+50,জীবনানন্দ দাশ (সারণি-২),Jibanananda Das (Row 50),Modern Era (1800–Present) & Misc,B-Tier Selective,SURGING,0,0,0,1,0,1,0,0,0,0,0,0,2,2,0.2,0.0,0.4,20,0.93,0.13
+51,মমতাজউদ্দীন আহমদ,Momtazuddin Ahmed,Modern Era (1800–Present) & Misc,C-Tier Long Tail,RISING,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.47,0.06
+52,আবুল ফজল,Abul Fazal,Modern Era (1800–Present) & Misc,B-Tier Selective,SURGING,1,1,0,0,0,0,0,0,0,0,0,0,2,2,0.2,0.0,0.4,20,0.93,0.13
+53,স্বর্ণকুমারী দেবী,Swarnakumari Devi,Modern Era (1800–Present) & Misc,B-Tier Selective,SURGING,1,0,0,1,0,0,0,0,0,0,0,0,2,2,0.2,0.0,0.4,20,0.93,0.13
+54,হরপ্রসাদ শাস্ত্রী,Haraprasad Shastri,Modern Era (1800–Present) & Misc,B-Tier Selective,SURGING,1,0,0,1,0,0,0,0,0,0,0,0,2,2,0.2,0.0,0.4,20,0.93,0.13
+55,জরাসন্ধ,Jarasandha,Modern Era (1800–Present) & Misc,C-Tier Long Tail,RISING,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.47,0.06
+56,পত্র-পত্রিকা,Newspapers & Periodicals,Modern Era (1800–Present) & Misc,A-Tier High Yield,DECLINING,0,0,1,1,1,1,1,0,0,1,1,1,8,7,0.7,0.8,0.6,70,3.27,0.44
+57,ভাষা বিষয়ক গ্রন্থ,Books on Language & Linguistics,Modern Era (1800–Present) & Misc,A-Tier High Yield,STEADY,0,1,1,0,0,1,1,0,0,2,0,0,6,6,0.6,0.6,0.6,50,2.8,0.38
+58,বিবিধ,Miscellaneous (Bibidh),Modern Era (1800–Present) & Misc,B-Tier Selective,RISING,1,0,1,0,0,1,0,0,0,0,1,0,4,4,0.4,0.2,0.6,40,1.87,0.25
+59,অনুবাদ সাহিত্য,Translated Literature,Modern Era (1800–Present) & Misc,B-Tier Selective,STEADY,1,0,0,0,0,0,0,0,0,0,0,1,2,2,0.2,0.2,0.2,20,0.93,0.13
+60,অন্যান্য,Others (Onnanno),Modern Era (1800–Present) & Misc,S-Tier Core,SURGING,0,3,7,5,1,4,4,0,0,1,0,0,25,24,2.4,1.0,3.8,60,11.21,1.52

@@ -1,0 +1,38 @@
+﻿SN,Writer / Category,Literary Period,Total (10th-46th),Gen10 (35th-46th),Early5 Avg,Recent5 Avg,46th,45th,44th,43rd,42nd,41st,40th,39th,38th,37th,36th,35th,Earlier Hits (<35th)
+01,William Shakespeare,Elizabethan / Jacobean,22,18,2.2,1.4,1,1,3,1,0,1,4,1,0,3,2,2,"29th, 28th, 16th"
+02,George Bernard Shaw,Modern Period,8,6,0.8,0.4,0,0,1,0,0,1,0,0,1,0,2,1,"12th, 12th"
+03,T. S. Eliot,Modern Period,6,4,0.4,0.4,0,0,1,0,0,1,0,0,0,1,0,1,"17th, 13th"
+04,Ernest Hemingway,Modern (American),6,3,0.2,0.4,1,0,0,0,0,1,0,0,0,1,0,0,"12th, 11th, 10th"
+05,William Wordsworth,Romantic Period,6,6,0.8,0.4,0,1,0,1,0,0,0,0,0,0,3,1,
+06,W. B. Yeats,Modern Period,5,4,0.6,0.2,0,0,1,0,0,0,1,0,0,0,2,0,25th
+07,S. T. Coleridge,Romantic Period,4,3,0.6,0.0,0,0,0,0,0,0,0,0,1,1,1,0,13th
+08,Robert Browning,Victorian Period,3,1,0.2,0.0,0,0,0,0,0,0,0,0,0,1,0,0,"17th, 11th"
+09,Charles Dickens,Victorian Period,6,4,0.4,0.4,1,0,0,0,0,1,0,1,0,0,2,0,29th
+10,Thomas Gray,Neoclassical (Age of Sensibility),2,2,0.4,0.0,0,0,0,0,0,0,0,0,0,0,1,1,
+11,Ben Jonson,Jacobean Period,2,1,0.2,0.0,0,0,0,0,0,0,0,0,0,1,0,0,15th
+12,Jonathan Swift,Neoclassical (Augustan),3,2,0.2,0.2,1,0,0,0,0,0,0,0,1,0,0,0,12th
+13,P. B. Shelley,Romantic Period,4,3,0.2,0.4,0,1,0,1,0,0,0,0,0,1,0,0,28th
+14,Thomas Kyd,Elizabethan Period,1,1,0.2,0.0,0,0,0,0,0,0,0,0,0,1,0,0,
+15,E. M. Forster,Modern Period,2,2,0.2,0.2,0,0,0,0,0,1,0,0,0,0,1,0,
+16,Thomas Hardy,Victorian Period,2,2,0.2,0.2,0,1,0,0,0,0,0,0,0,0,1,0,
+17,Herman Melville,Victorian (American),1,1,0.0,0.2,0,0,0,1,0,0,0,0,0,0,0,0,
+18,Christopher Marlowe,Elizabethan Period,2,2,0.2,0.2,0,0,0,0,0,1,0,0,0,0,0,1,
+19,Alexander Pope,Neoclassical (Augustan),3,2,0.2,0.2,0,0,1,0,0,0,1,0,0,0,0,0,16th
+20,John Keats,Romantic Period,3,2,0.2,0.2,0,0,0,1,0,0,1,0,0,0,0,0,15th
+21,William Blake,Romantic (Pre-Romantic),2,1,0.0,0.2,0,0,0,1,0,0,0,0,0,0,0,0,15th
+22,D. H. Lawrence,Modern Period,3,2,0.0,0.4,0,0,0,1,0,1,0,0,0,0,0,0,13th
+23,O' Henry,Modern (American),2,1,0.0,0.2,0,0,0,1,0,0,0,0,0,0,0,0,13th
+24,George Orwell,Modern / Post-Modern,2,1,0.0,0.2,0,1,0,0,0,0,0,0,0,0,0,0,10th
+25,John Donne,Metaphysical (Jacobean),1,1,0.2,0.0,0,0,0,0,0,0,1,0,0,0,0,0,
+26,Emily Bronte,Victorian Period,1,1,0.2,0.0,0,0,0,0,0,0,1,0,0,0,0,0,
+27,Lord Byron,Romantic Period,2,2,0.2,0.2,0,1,0,0,0,0,1,0,0,0,0,0,
+28,Edward FitzGerald,Victorian Period,1,1,0.2,0.0,0,0,0,0,0,0,1,0,0,0,0,0,
+29,Guy de Maupassant,Realist (French),1,1,0.2,0.0,0,0,0,0,0,0,1,0,0,0,0,0,
+30,Alfred Tennyson,Victorian Period,3,3,0.2,0.4,0,1,0,0,0,1,1,0,0,0,0,0,
+31,James Joyce,Modern Period,2,2,0.2,0.2,0,1,0,0,0,0,1,0,0,0,0,0,
+33,W. M. Thackeray,Victorian Period,1,1,0.0,0.2,0,0,0,0,0,1,0,0,0,0,0,0,
+34,Harold Pinter,Post-Modern Period,1,1,0.0,0.2,0,0,0,0,0,1,0,0,0,0,0,0,
+35,John Milton,Puritan / Commonwealth,1,1,0.0,0.2,0,0,0,1,0,0,0,0,0,0,0,0,
+36,Nobel Laureates,World Literature,1,1,0.2,0.0,0,0,0,0,0,0,0,0,0,0,0,1,
+37,Literary Terms,Figures of Speech & Genres,10,10,1.6,0.4,1,1,0,0,0,0,0,0,1,4,1,2,
+38,Quotations,Famous Lines & Context,10,10,1.6,0.4,0,0,1,1,0,0,2,0,1,0,3,2,

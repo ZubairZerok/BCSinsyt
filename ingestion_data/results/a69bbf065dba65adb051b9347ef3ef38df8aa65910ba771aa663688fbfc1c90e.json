@@ -1,0 +1,100 @@
+{
+  "filename": "Agradut-Bangladesh.pdf",
+  "full_path": "D:\\BCSinsyt\\my_pdfs\\Agradut-Bangladesh.pdf",
+  "sha256": "a69bbf065dba65adb051b9347ef3ef38df8aa65910ba771aa663688fbfc1c90e",
+  "pages": null,
+  "text_characters": 3861,
+  "ocr_used": false,
+  "model": "gemini-3.5-flash",
+  "classification": {
+    "exam": "Job Preparation",
+    "specific_exam": "BCS, Bank, NTRCA, Primary",
+    "subject": "Job Preparation Resources",
+    "topic": "Job Circular Android Application Features",
+    "document_type": "Information Booklet / App Feature Guide",
+    "confidence": 95,
+    "folder": "Job Preparation Resources",
+    "reason": "The document describes the features and categories of the 'Job Circular' Android application, which is designed to assist candidates preparing for competitive exams in Bangladesh such as BCS, Bank, NTRCA, and Primary School recruitment."
+  },
+  "mcqs": [],
+  "written_questions": [],
+  "concepts": [
+    {
+      "name": "Job Circular App",
+      "description": "An Android application designed for job seekers in Bangladesh, providing job circulars, exam notices, preparation materials, model tests, and results.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "name": "Job Age Calculator",
+      "description": "A tool within the Job Circular app that allows users to calculate their exact age to determine eligibility for various job applications.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "name": "Translation Practice (অনুবাদ চর্চা)",
+      "description": "A feature in the app that provides vocabulary and translation practice from important articles in English and Bangla newspapers, along with vocabulary-based quizzes.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "name": "Question Bank (প্রশ্ন ব্যাংক)",
+      "description": "A repository of previous years' exam questions and solutions for competitive exams like BCS, NTRCA, Primary, and other recruitment tests, updated regularly.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "name": "Model Test (মডেল টেস্ট)",
+      "description": "Practice tests available in the app with or without explanations and timers, allowing candidates to assess their preparation level.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the primary purpose of the 'Job Circular' Android app?",
+      "back": "To provide job circulars, exam notices, preparation materials, model tests, and results for competitive exams in Bangladesh.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "front": "What features are included in the 'Special Job Category' of the Job Circular app?",
+      "back": "Hot Jobs, Date Wise Jobs, Part Time Jobs, Under Graduate Jobs, Graduates Jobs, Post Graduate Jobs, and Deadline reminders.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "front": "How does the 'Translation Practice' section help job seekers?",
+      "back": "It provides vocabulary and translations from English and Bangla newspapers, along with vocabulary-based model tests and quizzes.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "front": "What is the function of the 'Job Age Calculator' in the app?",
+      "back": "It helps job applicants calculate their exact age to check eligibility for various job applications.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    },
+    {
+      "front": "What types of exams are covered in the app's Question Bank?",
+      "back": "BCS, NTRCA, Primary school recruitment, and other recent competitive job exams in Bangladesh.",
+      "subject": "Job Preparation Resources",
+      "topic": "Job Circular Android Application Features"
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "text": "Android Application “ Job Circular ”\n\n👇 সংক্ষিপ্ত বৈক্ষিষ্ট্য 👇\n বৈক্ষিক পক্ষিকা এৈং অিলাইনি প্রকাক্ষিত প্রক্ষতক্ষৈনির চাকক্ষরর ক্ষৈজ্ঞক্ষপ্ত\n পরীিা সময়সূ চী এৈং ফলাফল সহ পরীিা সংক্রান্ত সকল নিাক্ষিি\n সাপ্তাক্ষহক চাকক্ষরর পক্ষিকা (HD Picture এৈং PDF আকানর)\n আনৈৈনির ফরম ডাউিনলাড এৈং চালাি/ৈযাংক ড্রাফি ফরম পূ রণ ও\n আনৈৈনির ক্ষিয়ম এৈং অিলাইনি আনৈৈনির ক্ষিকািা\n ক্ষিনয়াগ পরীিার প্রস্তুক্ষত, মনডল নিস্ট সহ পরীিা প্রস্তুক্ষত সহায়ক সকল তথ্য\n Favorite (Bookmark) system: এর মাধ্যনম আপক্ষি আপিার পছনের ক্ষৈজ্ঞক্ষপ্ত,\n নিাক্ষিি, চাকক্ষরর প্রস্তুক্ষত সহায়ক ক্ষৈক্ষিন্ন ক্ষৈষয় Save কনর রাখনত পারনৈি।\n আবেদবের মেয়াদ মেষ হওয়ার পূ বেে গুরুত্বপূ র্ে চাকররর রেজ্ঞরি ও প্রবেে পত্র\n ডাউেব াড এৈং অিযািয নিাক্ষিি এর Reminder"
+    },
+    {
+      "index": 1,
+      "text": " system: এর মাধ্যনম আপক্ষি আপিার পছনের ক্ষৈজ্ঞক্ষপ্ত,\n নিাক্ষিি, চাকক্ষরর প্রস্তুক্ষত সহায়ক ক্ষৈক্ষিন্ন ক্ষৈষয় Save কনর রাখনত পারনৈি।\n আবেদবের মেয়াদ মেষ হওয়ার পূ বেে গুরুত্বপূ র্ে চাকররর রেজ্ঞরি ও প্রবেে পত্র\n ডাউেব াড এৈং অিযািয নিাক্ষিি এর Reminder\n\nক্ষৈস্তাক্ষরত বৈক্ষিষ্ট্য\n িতুি/গুরুত্বপূ ণণ ক্ষিনয়াগ ক্ষৈজ্ঞক্ষপ্ত ও পরীিার নিাক্ষিনির \"Notification\" সাম্প্রক্ষতক তথ্য\nএর মাধ্যনম আপক্ষি আপিার নমাৈাইনলর Notification ৈার এ জািনত পারনৈি ক্ষৈক্ষিন্ন পক্ষিকা ও অিযািয উৎস নথ্নক ৈাংলানৈি এৈং ক্ষৈনের সাম্প্রক্ষতক তথ্য।\nগুরুত্বপূ ণণ চাকক্ষরর খৈর এৈং পরীিার নিাক্ষিি। ডাউিনলাড নজাি\n Notification Category চাকক্ষরর প্রস্তুক্ষতর জিয ক্ষৈক্ষিন্ন ৈই এৈং অিলাইনি প্রকাক্ষিত সকল ক্ষৈষনয়র\nমকাে ধরবর্র মোরিরিবকেে মপবে চাে মেরি োছাই করবে পারবেে এেং তনথ্যর PDF।\nআপোর অপছবের কযািাগরর/মোরিরিবকেে েন্ধ রাখবে পারবেে। ইন্টারক্ষিউ ক্ষিপস\n≣ জৈ কযািাগক্ষর ইন্টারক্ষিউ এর জিয ক্ষকিানৈ ক্ষিনজনক প্রস্তুত করনৈি নসই সকল ক্ষৈষনয়\nক্ষৈজ্ঞক্ষপ্তগুনলা সহনজ খুনজ পাৈার জিয আবছ রেরিন্ন কযািাগক্ষর। নেমি - অক্ষিজ্ঞনৈর পরামিণ।\nGeneral Job Category: িাইিা অক্ষিজ্ঞতা\n ➲ েরকারর চাকরর ➲ েযাংক জে ➲ এেরজও জৈস চাকক্ষরর িাইিানত ক্ষকধ্রনণর প্রনের সম্মু খীি হনত হয় নসই সকল তথ্য ক্ষিনয়\n ➲ রেক্ষক রেবয়াগ ➲ োবকেরিং / মে ে ➲ মর ওবয় জে এই কযািাগক্ষর। ক্ষৈক্ষসএস, ৈযাংক সহ অিযািয ক্ষিনয়াগ িাইিা অক্ষিজ্ঞতা এখানি\n ➲ রডবিন্স এ চাকরর ➲ োিারহক চাকররর ➲ অেযেয মেেরকারর পানৈি।\n পরত্রকা চাকরর ❓ প্রশ্ন েযাংক এেং োম্প্ররেক পরীক্ষার প্রশ্ন - উির\nSpecial Job Category: রেরিন্ন রেবয়াগ পরীক্ষা- BCS, NTRCA, Primary েহ অেযােয রেবয়াগ পরীক্ষার\n ➲ Hot Jobs ➲ Date Wise Jobs রেগে োব র প্রশ্ন এেং েোধাে। এেং প্ররেরেয়ে মে েক রেবয়াগ পরীক্ষা\n ➲ Part Time Jobs ➲ Under Graduate Jobs অেু রিে হয় োর প্রশ্ন-েোধাে।\n ➲ Graduates Jobs ➲ Post Graduate Jobs মনডল নিস্ট\n ➲ Deadline Today Jobs ➲ Deadline Tomorrow Jobs এই কযািাগররবে \"েযাখযা েহ/ছাড়া\" েবড মিস্ট পাবেে। (With timer\n ➲ Any Other Deadline Jobs ➲ Archive / Expired Job /Without timer আপোর পছে েে েবড মিস্ট রদবে পারবেে)।"
+    },
+    {
+      "index": 2,
+      "text": "es Jobs ➲ Post Graduate Jobs মনডল নিস্ট\n ➲ Deadline Today Jobs ➲ Deadline Tomorrow Jobs এই কযািাগররবে \"েযাখযা েহ/ছাড়া\" েবড মিস্ট পাবেে। (With timer\n ➲ Any Other Deadline Jobs ➲ Archive / Expired Job /Without timer আপোর পছে েে েবড মিস্ট রদবে পারবেে)।\n\n≣ জৈ এক্সাম নিাক্ষিি কযািাগক্ষর রেষয়রিরিক েহ আবরা অবেক কযািাগররর েবড মিস্ট।\n\nক্ষিনয়াগ পরীিা সংক্রান্ত সকল নিাক্ষিি পানৈি এই কযািাগক্ষরনত। National University News\n জাতীয় ক্ষৈেক্ষৈৈযালনয়র সকল খৈরাখৈর ক্ষিনয় আনছ আলাৈা কযািাগক্ষর ।\n পরীিার সময়সূচী পরীিার ফলাফল প্রনৈিপি অিযািয নিাক্ষিি\n Job Age Calculator\n Reminder\n চাকক্ষরর ৈয়স নৈর করার কযালকুনলির। এই Job Age Calculator এর মাধ্যনম\nআবেদবের মেয়াদ মেষ হওয়ার পূ বেে গুরুত্বপূ র্ে রেবয়াগ রেজ্ঞরি ও প্রবেে পত্র\n আপক্ষি আপিার কাক্ষিত ৈয়স নৈর করনত পারনৈি।\nডাউেব াড এেং অেযােয মোরিে এর Reminder\n Search Option\n কযাররয়ার গাইড\n রেবয়াগ রেজ্ঞরি ো পরীক্ষার মোরিে খুবজ পাওয়ার জেয আবছ োচে অপেে।\nচাকররর পরীক্ষা েহায়ক রেরিন্ন েথ্য এেং Article ও পরােেে। রেষয়রিরিক\n Day-Night Mode\nচাকররর প্রস্তুরে, েিেকাি মিকরেক, মোরিবিেে েহ আবরা অবেক রকছু ।\n েহবজ এেং দীর্েক্ষর্ অযাপ েযেহার উপবোগী মড/োইি েু ড অপেে।\n প্রক্ষতক্ষৈনির তথ্য\n এছাড়াও Notification Sound and Vibration Control, Keep\nক্ষৈক্ষিন্ন বৈক্ষিক পক্ষিকা ও অিলাইনি নথ্নক গুরুত্বপূ ণণ সাধ্ারণ জ্ঞািমূ লক তথ্য।\n Screen On, Dim Light mode Option, National University News\n অিু ৈাৈ চচণা\n েহ আবরা অবেক রিচার।\nবৈক্ষিক ইংনরক্ষজ ও ৈাংলা পক্ষিকার গুরুত্বপূ ণণ Article এর Vocabulary ও\n এক কথ্ায় চাকররর প্রস্তুরে/মখাোঁজা মথ্বক শুরু কবর চাকরর পাওয়া\nঅিু ৈাৈ। এেং এই Vocabulary গুব ার আব াবক েবড মিস্ট/কুইজ।\n পেেন্ত েক েথ্য পাবেে এই অযাপরিবে।\n\nএই আপস এর বৈক্ষিষ্ট্য গুনলা েক্ষৈ আপিার িাল লানগ তাহনল আজই ডাউিনলাড করুি।\n App Download Link: https://play.google.com/store/apps/details?id=com.careerguidebd.jobcircular"
+    }
+  ],
+  "processed_at": "2026-08-14T21:04:06.547Z"
+}

@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-08-14T20:55:00.879Z",
+  "root": "D:\\BCSinsyt\\my_pdfs",
+  "model": "openrouter/free",
+  "test_limit": null,
+  "stats": {
+    "processed": 0,
+    "completed": 0,
+    "ocr_required": 0,
+    "pdf_errors": 0,
+    "ai_failed": 0,
+    "already_completed": 0,
+    "mcqs": 0,
+    "written_questions": 0,
+    "concepts": 0,
+    "flashcards": 0,
+    "chunks": 0
+  }
+}

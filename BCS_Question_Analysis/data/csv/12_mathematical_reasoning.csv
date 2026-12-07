@@ -1,0 +1,24 @@
+﻿SN,Topic (Bengali),Topic (English),Sub-Unit (50th Syllabus),Tier,Trend,46th,45th,44th,43rd,42nd,41st,40th,39th,38th,37th,36th,35th,Total (All Listed),Gen10 Total,Gen10 Avg,Early5 Avg (35-40),Recent5 Avg (41-46),Consistency %,Share %,Projected 50th+ Marks
+01,বাস্তব সংখ্যা,Real Numbers,Arithmetic (পাটিগণিত),A-Tier High Yield,SURGING,2,0,1,1,0,1,2,1,0,1,0,0,9,8,0.8,0.6,1.0,60,5.56,1.11
+02,ল.সা.গু ও গ.সা.গু,LCM & HCF,Arithmetic (পাটিগণিত),S-Tier Core,STEADY,1,1,1,1,0,0,1,1,1,0,1,1,9,8,0.8,0.8,0.8,80,5.56,1.11
+03,শতকরা,Percentage,Arithmetic (পাটিগণিত),A-Tier High Yield,COOLING,0,0,0,1,1,1,0,0,1,0,2,1,7,6,0.6,0.8,0.4,50,4.17,0.83
+04,সরল ও যৌগিক মুনাফা,Simple & Compound Interest,Arithmetic (পাটিগণিত),A-Tier High Yield,STEADY,1,0,0,1,0,1,1,0,1,1,0,0,6,6,0.6,0.6,0.6,60,4.17,0.83
+05,লাভ-ক্ষতি,Profit & Loss,Arithmetic (পাটিগণিত),A-Tier High Yield,SURGING,0,1,2,0,1,1,0,2,0,0,0,0,7,4,0.4,0.0,0.8,30,2.78,0.56
+06,অনুপাত-সমানুপাত,Ratio & Proportion,Arithmetic (পাটিগণিত),B-Tier Selective,DECLINING,1,1,0,0,0,0,1,0,0,1,0,1,5,5,0.5,0.6,0.4,50,3.47,0.69
+07,বীজগাণিতিক সূত্রাবলি,Algebraic Formulae,Algebra & Equations (বীজগণিত),S-Tier Core,COOLING,1,1,0,1,0,1,1,0,1,1,3,1,11,11,1.1,1.4,0.8,90,7.64,1.53
+08,বহুপদী উৎপাদক,Polynomial Factorization,Algebra & Equations (বীজগণিত),C-Tier Long Tail,RISING,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.69,0.14
+09,সরল ও দ্বিপদী সমীকরণ,Linear & Quadratic Equations,Algebra & Equations (বীজগণিত),B-Tier Selective,RISING,1,1,0,1,0,0,1,0,0,0,0,1,5,5,0.5,0.4,0.6,50,3.47,0.69
+10,সরল ও দ্বিপদী অসমতা,Linear & Quadratic Inequalities,Algebra & Equations (বীজগণিত),A-Tier High Yield,DECLINING,1,0,0,1,1,1,1,0,1,1,0,1,8,7,0.7,0.8,0.6,70,4.86,0.97
+11,সরল সহ সমীকরণ,Simultaneous Linear Equations,Algebra & Equations (বীজগণিত),C-Tier Long Tail,RISING,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.69,0.14
+12,সূচক ও লগারিদম,Exponents & Logarithms,"Exponents, Logarithms & Progressions",S-Tier Core,RISING,2,2,3,2,1,2,2,1,2,1,2,3,23,21,2.1,2.0,2.2,100,14.58,2.92
+13,সমান্তর ও গুণোত্তর ধারা,Arithmetic & Geometric Progressions,"Exponents, Logarithms & Progressions",S-Tier Core,DECLINING,0,1,2,1,1,1,1,1,1,2,1,1,13,11,1.1,1.2,1.0,90,7.64,1.53
+14,"রেখা, কোণ ও ত্রিভুজ","Lines, Angles & Triangles","Geometry, Mensuration, Set, Comb & Stats",S-Tier Core,COOLING,1,0,1,1,1,1,1,0,3,1,2,0,12,11,1.1,1.4,0.8,80,7.64,1.53
+15,চতুর্ভুজসংক্রান্ত উপপাদ্য,Quadrilateral Theorems,"Geometry, Mensuration, Set, Comb & Stats",B-Tier Selective,COOLING,0,0,0,0,1,0,0,0,0,1,1,0,3,2,0.2,0.4,0.0,20,1.39,0.28
+16,পিথাগোরাসের উপপাদ্য,Pythagorean Theorem,"Geometry, Mensuration, Set, Comb & Stats",C-Tier Long Tail,RISING,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.69,0.14
+17,বৃত্তসংক্রান্ত উপপাদ্য,Circle Theorems,"Geometry, Mensuration, Set, Comb & Stats",B-Tier Selective,RISING,1,1,0,1,1,0,0,0,0,1,0,1,6,5,0.5,0.4,0.6,50,3.47,0.69
+18,পরিমিতি: সরলক্ষেত্র ও ঘনবস্তু,Mensuration (Plane & Solid Geometry),"Geometry, Mensuration, Set, Comb & Stats",A-Tier High Yield,SURGING,1,0,2,0,1,2,0,0,0,0,0,0,6,5,0.5,0.0,1.0,30,3.47,0.69
+19,সেট,Set Theory,"Geometry, Mensuration, Set, Comb & Stats",A-Tier High Yield,COOLING,0,1,1,0,0,0,1,1,1,1,1,1,8,7,0.7,1.0,0.4,70,4.86,0.97
+20,বিন্যাস,Permutation,"Geometry, Mensuration, Set, Comb & Stats",B-Tier Selective,RISING,1,1,0,0,0,0,0,0,0,0,0,1,3,3,0.3,0.2,0.4,30,2.08,0.42
+21,সমাবেশ,Combination,"Geometry, Mensuration, Set, Comb & Stats",A-Tier High Yield,COOLING,0,0,0,1,0,1,1,1,1,1,1,1,8,7,0.7,1.0,0.4,70,4.86,0.97
+22,পরিসংখ্যান ও সম্ভাব্যতা,Statistics & Probability,"Geometry, Mensuration, Set, Comb & Stats",S-Tier Core,STEADY,1,1,0,1,2,1,0,2,1,1,1,1,12,8,0.8,0.8,0.8,80,5.56,1.11
+23,ত্রিকোণমিতি,Trigonometry,"Geometry, Mensuration, Set, Comb & Stats",C-Tier Long Tail,RISING,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.69,0.14

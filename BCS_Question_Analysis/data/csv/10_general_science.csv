@@ -1,0 +1,35 @@
+﻿SN,Topic (Bengali),Topic (English),Sub-Unit (50th Syllabus),Tier,Trend,46th,45th,44th,43rd,42nd,41st,40th,39th,38th,37th,36th,35th,Total (All Listed),Gen10 Total,Gen10 Avg,Early5 Avg (35-40),Recent5 Avg (41-46),Consistency %,Share %,Projected 50th+ Marks
+01,এটমের গঠন,Atomic Structure (Physical),Physical Science (ভৌত বিজ্ঞান),A-Tier High Yield,COOLING,0,2,0,1,0,0,2,0,1,0,0,2,8,8,0.8,1.0,0.6,50,5.44,0.6
+02,"এসিড, ক্ষার ও লবণ","Acids, Bases & Salts (Physical)",Physical Science (ভৌত বিজ্ঞান),A-Tier High Yield,SURGING,1,0,1,0,0,3,0,0,0,0,0,2,7,7,0.7,0.4,1.0,40,4.76,0.52
+03,ভৌত রাশি এবং এর পরিমাপ,Physical Quantities & Measurement (Physical),Physical Science (ভৌত বিজ্ঞান),C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0.1,0.2,0.0,10,0.68,0.07
+04,"চৌম্বকত্ব, তড়িৎ চৌম্বক, ট্রান্সফরমার","Magnetism, Electromagnetism & Transformer (Physical)",Physical Science (ভৌত বিজ্ঞান),B-Tier Selective,DECLINING,0,1,0,1,0,0,2,0,0,0,1,0,5,5,0.5,0.6,0.4,40,3.4,0.37
+05,আলোর প্রকৃতি ও আলোর যন্ত্রপাতি,Nature of Light & Optical Instruments (Physical),Physical Science (ভৌত বিজ্ঞান),A-Tier High Yield,SURGING,1,0,1,1,0,1,0,0,1,0,0,0,5,5,0.5,0.2,0.8,50,3.4,0.37
+06,কার্বনের বহুমুখী ব্যবহার,Versatile Uses of Carbon (Physical),Physical Science (ভৌত বিজ্ঞান),B-Tier Selective,STEADY,0,0,0,0,0,1,0,0,1,0,0,0,2,2,0.2,0.2,0.2,20,1.36,0.15
+07,শক্তির উৎস ও ব্যবহার,Sources & Uses of Energy (Physical),Physical Science (ভৌত বিজ্ঞান),A-Tier High Yield,COOLING,1,0,0,1,0,1,1,0,2,1,1,0,8,8,0.8,1.0,0.6,70,5.44,0.6
+08,জারণ-বিজারণ ও তড়িৎ কোষ,Oxidation-Reduction & Electric Cells (Physical),Physical Science (ভৌত বিজ্ঞান),A-Tier High Yield,SURGING,0,3,0,1,0,0,1,0,0,1,0,0,6,6,0.6,0.4,0.8,40,4.08,0.45
+09,তাপ ও তাপগতিবিদ্যা,Heat & Thermodynamics (Physical),Physical Science (ভৌত বিজ্ঞান),B-Tier Selective,DECLINING,0,0,1,0,0,0,0,0,0,1,0,1,3,3,0.3,0.4,0.2,30,2.04,0.22
+10,তরঙ্গ এবং শব্দ,Waves & Sound (Physical),Physical Science (ভৌত বিজ্ঞান),B-Tier Selective,STEADY,0,1,0,0,0,0,0,0,0,1,0,0,2,2,0.2,0.2,0.2,20,1.36,0.15
+11,"আধুনিক পদার্থবিজ্ঞান, এক্স-রে, তেজস্ক্রিয়তা","Modern Physics, X-ray & Radioactivity (Physical)",Physical Science (ভৌত বিজ্ঞান),A-Tier High Yield,SURGING,3,1,0,0,0,3,1,0,0,0,2,1,11,11,1.1,0.8,1.4,60,7.48,0.82
+12,স্থির এবং চল তড়িৎ,Static & Current Electricity (Physical),Physical Science (ভৌত বিজ্ঞান),A-Tier High Yield,SURGING,0,0,2,1,0,2,1,0,0,0,1,1,8,8,0.8,0.6,1.0,60,5.44,0.6
+13a,অধাতব পদার্থ,Non-metallic Elements (Physical),Physical Science (ভৌত বিজ্ঞান),C-Tier Long Tail,RISING,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.68,0.07
+13b,টিস্যু (কোষ),Cell & Tissue (Biological),Biological Science (জীববিজ্ঞান),B-Tier Selective,DECLINING,2,0,0,0,0,0,0,0,1,1,0,1,5,5,0.5,0.6,0.4,40,3.4,0.5
+14,জীববৈচিত্র্য,Biodiversity (Biological),Biological Science (জীববিজ্ঞান),B-Tier Selective,STEADY,1,0,0,0,0,0,0,0,0,0,0,1,2,2,0.2,0.2,0.2,20,1.36,0.2
+15,"ভাইরাস, ব্যাকটেরিয়া",Viruses & Bacteria (Biological),Biological Science (জীববিজ্ঞান),A-Tier High Yield,SURGING,1,1,2,1,0,0,0,0,0,1,1,0,7,7,0.7,0.4,1.0,60,4.76,0.7
+16,প্রাণিজগৎ,Animal Kingdom (Biological),Biological Science (জীববিজ্ঞান),B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,0,1,0,1,2,2,0.2,0.4,0.0,20,1.36,0.2
+17,"রক্ত ও রক্ত সঞ্চালন, রক্তচাপ","Blood, Circulation & Blood Pressure (Biological)",Biological Science (জীববিজ্ঞান),B-Tier Selective,RISING,1,1,0,0,0,1,0,0,0,0,1,1,5,5,0.5,0.4,0.6,50,3.4,0.5
+18,হৃৎপিণ্ড এবং হৃদরোগ,Heart & Cardiac Diseases (Biological),Biological Science (জীববিজ্ঞান),B-Tier Selective,RISING,0,0,0,1,0,1,0,0,0,0,0,1,3,3,0.3,0.2,0.4,30,2.04,0.3
+19,স্নায়ু এবং স্নায়ুরোগ,Nervous System & Neurological Diseases (Biological),Biological Science (জীববিজ্ঞান),C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0.1,0.2,0.0,10,0.68,0.1
+20,"খাদ্য ও পুষ্টি, ভিটামিন","Food, Nutrition & Vitamins (Biological)",Biological Science (জীববিজ্ঞান),S-Tier Core,RISING,1,1,2,2,0,1,1,0,0,2,2,0,12,12,1.2,1.0,1.4,80,8.16,1.2
+21,উদ্ভিদজগৎ,Plant Kingdom (Biological),Biological Science (জীববিজ্ঞান),B-Tier Selective,DECLINING,0,0,1,0,0,0,2,0,1,0,0,0,4,4,0.4,0.6,0.2,30,2.72,0.4
+22,মাইক্রোবায়োলজি,Microbiology (Biological),Biological Science (জীববিজ্ঞান),B-Tier Selective,RISING,0,0,1,2,0,0,0,0,1,0,1,0,5,5,0.5,0.4,0.6,40,3.4,0.5
+23,জেনেটিকস,Genetics (Biological),Biological Science (জীববিজ্ঞান),B-Tier Selective,DECLINING,0,1,0,0,0,0,0,0,0,0,1,1,3,3,0.3,0.4,0.2,30,2.04,0.3
+24,আধুনিক কৃষি,Modern Agriculture (Biological),Biological Science (জীববিজ্ঞান),C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0.1,0.2,0.0,10,0.68,0.1
+25,পৃথিবী সৃষ্টির ইতিহাস,Origin of Earth (Modern Science),Modern Science (আধুনিক বিজ্ঞান),B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,1,1,0,0,2,2,0.2,0.4,0.0,20,1.36,0.33
+26,বারিমণ্ডল,Hydrosphere (Modern Science),Modern Science (আধুনিক বিজ্ঞান),B-Tier Selective,DECLINING,0,0,0,1,0,0,2,0,1,0,0,0,4,4,0.4,0.6,0.2,30,2.72,0.67
+27,"টেকটোনিক প্লেট, সাইক্লোন, সুনামি","Tectonic Plates, Cyclone & Tsunami (Modern Science)",Modern Science (আধুনিক বিজ্ঞান),C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0.1,0.2,0.0,10,0.68,0.17
+28,রোগের কারণ ও প্রতিকার,Disease Causes & Remedies (Modern Science),Modern Science (আধুনিক বিজ্ঞান),B-Tier Selective,DECLINING,0,0,1,0,0,0,1,0,1,1,0,0,4,4,0.4,0.6,0.2,40,2.72,0.67
+29,মা ও শিশু স্বাস্থ্য,Maternal & Child Health (Modern Science),Modern Science (আধুনিক বিজ্ঞান),B-Tier Selective,STEADY,0,0,1,0,0,0,0,0,1,0,0,0,2,2,0.2,0.2,0.2,20,1.36,0.33
+30,গ্রিন হাউজ গ্যাস,Greenhouse Gases (Modern Science),Modern Science (আধুনিক বিজ্ঞান),B-Tier Selective,DECLINING,1,0,0,0,0,0,0,0,1,2,0,0,4,4,0.4,0.6,0.2,30,2.72,0.67
+31,বায়ুমণ্ডল,Atmosphere (Modern Science),Modern Science (আধুনিক বিজ্ঞান),A-Tier High Yield,COOLING,0,1,0,0,0,1,0,0,2,0,1,1,6,6,0.6,0.8,0.4,50,4.08,1.0
+32,এপিকালচার,Apiculture (Modern Science),Modern Science (আধুনিক বিজ্ঞান),B-Tier Selective,COOLING,0,0,0,0,0,0,1,0,1,0,0,0,2,2,0.2,0.4,0.0,20,1.36,0.33
+33,বিবিধ (বিজ্ঞান),Miscellaneous Science,Modern Science (আধুনিক বিজ্ঞান),A-Tier High Yield,SURGING,1,2,1,0,0,0,0,0,0,0,1,0,5,5,0.5,0.2,0.8,40,3.4,0.83

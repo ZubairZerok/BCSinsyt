@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-08-14T14:13:18.828Z",
+  "model": "gemini-3.5-flash",
+  "test_limit": 3,
+  "total_processed": 3,
+  "results": [
+    {
+      "filename": "01. Biman (CAAB). MCQ.pdf",
+      "full_path": "D:\\BCSinsyt\\my_pdfs\\01. Biman (CAAB). MCQ.pdf",
+      "relative_path": "01. Biman (CAAB). MCQ.pdf",
+      "current_folder": ".",
+      "pages": 133,
+      "size_human": "4.95 MB",
+      "title": "163",
+      "author": "Muhammad Nahidul Islam",
+      "subject_metadata": null,
+      "local_text_characters": 27321,
+      "extraction_mode": "local_text",
+      "classification": {
+        "exam_family": "Government Jobs",
+        "specific_exam": "CAAB and Biman Bangladesh Airlines Exams",
+        "subject": "Job Solutions",
+        "topic": "Previous Year Questions",
+        "subtopic": "",
+        "material_type": "Question Bank & Solutions",
+        "question_type": "MCQ",
+        "language": "Bengali",
+        "exam_year": null,
+        "publication_year": 2023,
+        "publisher": "MATRIX BCS Series",
+        "author": "Muhammad Nahidul Islam",
+        "is_scanned": false,
+        "evidence": [
+          "Filename contains 'Biman (CAAB)'",
+          "Extracted text on Page 1 mentions '‡emvgwiK wegvb PjvPj KZ…©cÿ ( CAAB ) 2017 †_‡K 20 2 3 ch©šÍ mKj cixÿvi mgvavb' (Civil Aviation Authority of Bangladesh (CAAB) 2017 to 2023 all exam solutions)",
+          "Extracted text mentions 'wegvb evsjv‡`k GqvijvBbm wjwg‡UW' (Biman Bangladesh Airlines Limited)"
+        ],
+        "confidence": 95,
+        "recommended_folder": "03_Government_Jobs/CAAB_Biman",
+        "reason": "The PDF is a compilation of MCQ exam solutions for Biman Bangladesh Airlines and Civil Aviation Authority of Bangladesh (CAAB) from 2017 to 2023, published by MATRIX BCS Series. It is best classified under the CAAB_Biman folder of Government Jobs."
+      }
+    },
+    {
+      "filename": "02. Biman (CAAB). Written.pdf",
+      "full_path": "D:\\BCSinsyt\\my_pdfs\\02. Biman (CAAB). Written.pdf",
+      "relative_path": "02. Biman (CAAB). Written.pdf",
+      "current_folder": ".",
+      "pages": 38,
+      "size_human": "1.58 MB",
+      "title": "163",
+      "author": "Muhammad Nahidul Islam",
+      "subject_metadata": null,
+      "local_text_characters": 8650,
+      "extraction_mode": "local_text",
+      "classification": {
+        "exam_family": "Government Jobs",
+        "specific_exam": "CAAB and Biman Bangladesh Airlines Recruitment Exams",
+        "subject": "Job Exam Solutions",
+        "topic": "Written Exam Questions and Solutions",
+        "subtopic": "",
+        "material_type": "Question Bank & Solutions",
+        "question_type": "Written",
+        "language": "Bengali",
+        "exam_year": null,
+        "publication_year": null,
+        "publisher": "MATRIX BCS Series",
+        "author": "Muhammad Nahidul Islam",
+        "is_scanned": false,
+        "evidence": [
+          "Filename: 02. Biman (CAAB). Written.pdf",
+          "MATRIX BCS Series wegvb 1 ‡emvgwiK wegvb PjvPj KZ…©cÿ ( CAAB ) 20 20 †_‡K 2023 ch©šÍ mKj wjwLZ cixÿvi mgvavb",
+          "evsjv‡`k †emvgwiK wegvb PjvPj KZ©„c¶ mk¯¿ wbivcËv cÖýix 27/05/2022"
+        ],
+        "confidence": 98,
+        "recommended_folder": "03_Government_Jobs/CAAB_Biman",
+        "reason": "The document is a compilation of written exam questions and solutions for various posts under the Civil Aviation Authority of Bangladesh (CAAB) and Biman Bangladesh Airlines from 2020 to 2023. It is published under the MATRIX BCS Series and compiled by Muhammad Nahidul Islam. Therefore, it is classified under the CAAB_Biman folder of Government Jobs."
+      }
+    },
+    {
+      "filename": "10 minute School Grammar Hand Note .pdf",
+      "full_path": "D:\\BCSinsyt\\my_pdfs\\10 minute School Grammar Hand Note .pdf",
+      "relative_path": "10 minute School Grammar Hand Note .pdf",
+      "current_folder": ".",
+      "pages": 79,
+      "size_human": "22.17 MB",
+      "title": null,
+      "author": null,
+      "subject_metadata": null,
+      "local_text_characters": 55,
+      "extraction_mode": "local_render_gemini_ocr",
+      "classification": {
+        "exam_family": "General preparation",
+        "specific_exam": "",
+        "subject": "English",
+        "topic": "Grammar",
+        "subtopic": "Preposition",
+        "material_type": "Notes",
+        "question_type": "",
+        "language": "Bilingual",
+        "exam_year": null,
+        "publication_year": null,
+        "publisher": "10 Minute School",
+        "author": "TSM Arezah",
+        "is_scanned": true,
+        "evidence": [
+          "The filename is '10 minute School Grammar Hand Note .pdf'.",
+          "The pages contain handwritten notes on English Grammar, specifically focusing on 'Preposition' (e.g., on, over, to, with, into, of, from, in, between, for, behind, before, against, by).",
+          "The '10 MINUTE SCHOOL' logo is printed on the top right of the first page.",
+          "The watermark 'TSM AREZAH' is present on all pages."
+        ],
+        "confidence": 95,
+        "recommended_folder": "04_Subject_Materials/English/Grammar",
+        "reason": "The document is a comprehensive handwritten grammar note published by 10 Minute School, authored/compiled by TSM Arezah. The visual evidence clearly shows detailed explanations of English grammar topics (specifically prepositions) with diagrams and examples in Bengali and English, making it a perfect fit for English Grammar subject materials."
+      }
+    }
+  ]
+}

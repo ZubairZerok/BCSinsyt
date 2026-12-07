@@ -1,0 +1,23 @@
+﻿SN,Topic (Bengali),Topic (English),Sub-Unit (50th Syllabus),Tier,Trend,46th,45th,44th,43rd,42nd,41st,40th,39th,38th,37th,36th,35th,Total (All Listed),Gen10 Total,Gen10 Avg,Early5 Avg (35-40),Recent5 Avg (41-46),Consistency %,Share %,Projected 50th+ Marks
+01,বাংলা ভাষা ও ব্যাকরণ,Bangla Language & Grammar Overview,Bangla Language & Grammar,C-Tier Long Tail,DORMANT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0,0.0,0.0
+02,ধ্বনি,Phonetics & Sound (Dhoni),Bangla Language & Grammar,S-Tier Core,SURGING,3,2,1,3,1,3,0,1,1,2,2,2,21,19,1.9,1.4,2.4,90,12.67,1.9
+03,বর্ণ,Letters & Orthography (Borno),Bangla Language & Grammar,B-Tier Selective,COOLING,0,0,0,0,0,0,0,0,1,0,2,0,3,3,0.3,0.6,0.0,20,2.0,0.3
+04,শব্দ,Word Structure & Vocabulary Origin (Shobdo),Bangla Language & Grammar,S-Tier Core,STEADY,2,2,2,1,1,1,2,1,2,2,1,1,18,16,1.6,1.6,1.6,100,10.67,1.6
+05,সন্ধি,Sandhi (Morphophonemic Joining),Bangla Language & Grammar,B-Tier Selective,DECLINING,1,0,1,0,0,0,0,1,1,0,1,1,6,5,0.5,0.6,0.4,50,3.33,0.5
+06,প্রত্যয়,Suffixes & Affixes (Pratyaya),Bangla Language & Grammar,A-Tier High Yield,COOLING,1,0,0,0,1,1,2,0,2,0,1,1,9,8,0.8,1.2,0.4,60,5.33,0.8
+07,পদ,Parts of Speech (Pod),Bangla Language & Grammar,B-Tier Selective,STEADY,0,2,0,0,0,0,0,2,0,0,1,1,6,4,0.4,0.4,0.4,30,2.67,0.4
+08,সমাস,Compounds (Samas),Bangla Language & Grammar,S-Tier Core,STEADY,1,1,1,1,1,1,0,1,1,2,1,1,12,10,1.0,1.0,1.0,90,6.67,1.0
+09a,বচন,Number (Bochon),Bangla Language & Grammar,A-Tier High Yield,STEADY,0,0,1,1,1,2,0,0,1,1,1,1,9,8,0.8,0.8,0.8,70,5.33,0.8
+09b,বানান ও বাক্য শুদ্ধি,Spelling & Sentence Correction,Bangla Language & Grammar,S-Tier Core,COOLING,2,1,1,1,3,2,1,0,2,2,1,3,19,16,1.6,1.8,1.4,100,10.67,1.6
+10,প্রয়োগ-অপপ্রয়োগ,Usage & Misusage (Proyog-Oproyog),Bangla Language & Grammar,B-Tier Selective,DECLINING,0,1,1,0,0,0,0,1,1,1,1,0,6,5,0.5,0.6,0.4,50,3.33,0.5
+11,পরিভাষা,Terminology (Poribhasha),Bangla Language & Grammar,S-Tier Core,COOLING,1,1,0,1,0,0,1,1,1,2,1,1,10,9,0.9,1.2,0.6,80,6.0,0.9
+12,সমার্থক শব্দ,Synonyms (Somarthok Shobdo),Bangla Language & Grammar,S-Tier Core,COOLING,1,1,1,0,0,1,2,2,1,2,1,2,14,12,1.2,1.6,0.8,90,8.0,1.2
+13,বিপরীতার্থক শব্দ,Antonyms (Biporitarthok Shobdo),Bangla Language & Grammar,B-Tier Selective,DECLINING,1,1,0,0,0,0,1,1,1,0,0,1,6,5,0.5,0.6,0.4,50,3.33,0.5
+14,ণ-ত্ব ও ষ-ত্ব বিধান,Natva & Shatva Rules,Bangla Language & Grammar,C-Tier Long Tail,DECLINING,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0.1,0.2,0.0,10,0.67,0.1
+15,কারক ও বিভক্তি,Case & Inflection (Karok & Bibhokti),Bangla Language & Grammar,B-Tier Selective,DECLINING,1,0,0,0,0,0,2,0,0,0,0,0,3,3,0.3,0.4,0.2,20,2.0,0.3
+16,বাগধারা,Idioms & Proverbs (Bagdhara),Bangla Language & Grammar,A-Tier High Yield,SURGING,0,0,2,3,1,0,2,0,0,0,0,0,8,7,0.7,0.4,1.0,30,4.67,0.7
+17,এক কথায় প্রকাশ,One-Word Substitution,Bangla Language & Grammar,B-Tier Selective,RISING,0,0,2,1,1,0,2,0,0,0,0,0,6,5,0.5,0.4,0.6,30,3.33,0.5
+18,উপসর্গ,Prefixes (Uposhorgo),Bangla Language & Grammar,B-Tier Selective,SURGING,1,0,0,0,0,1,0,0,0,0,0,0,2,2,0.2,0.0,0.4,20,1.33,0.2
+19,উক্তি,Narration / Direct-Indirect Speech (Ukti),Bangla Language & Grammar,C-Tier Long Tail,RISING,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.67,0.1
+20,বাচ্য,Voice (Bachyo),Bangla Language & Grammar,C-Tier Long Tail,RISING,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0.1,0.0,0.2,10,0.67,0.1
+21,বিবিধ / অন্যান্য (ব্যাকরণ),Miscellaneous Grammar (Bibidh),Bangla Language & Grammar,A-Tier High Yield,SURGING,0,3,2,3,1,1,0,4,0,1,0,0,15,10,1.0,0.2,1.8,50,6.67,1.0

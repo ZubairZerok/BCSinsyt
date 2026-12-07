@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BCS Preliminary Question Analysis & Marks Heatmap</title>
+<script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+<style>
+  .hm-scroll::-webkit-scrollbar { height: 8px; width: 8px; }
+  .hm-scroll::-webkit-scrollbar-track { background: transparent; }
+  .hm-scroll::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--muted-foreground) 30%, transparent); border-radius: 999px; }
+  .hm-cell-0 { background: color-mix(in srgb, var(--foreground) 3%, var(--card)); color: var(--muted-foreground); }
+  .hm-cell-1 { background: color-mix(in srgb, var(--chart-1) 18%, var(--card)); color: var(--foreground); }
+  .hm-cell-2 { background: color-mix(in srgb, var(--chart-1) 38%, var(--card)); color: var(--foreground); font-weight: 700; }
+  .hm-cell-3 { background: color-mix(in srgb, var(--chart-2) 55%, var(--card)); color: var(--foreground); font-weight: 700; }
+  .hm-cell-4 { background: color-mix(in srgb, var(--warning) 62%, var(--card)); color: var(--foreground); font-weight: 800; }
+  .hm-cell-5 { background: color-mix(in srgb, var(--error) 65%, var(--card)); color: var(--foreground); font-weight: 800; }
+  .hm-cell-special { background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--muted-foreground) 8%, var(--card)), color-mix(in srgb, var(--muted-foreground) 8%, var(--card)) 4px, transparent 4px, transparent 8px); }
+  .sticky-col { position: sticky; left: 0; z-index: 10; }
+</style>
+
+<style>
+  :root {
+    --background: #f8fafc;
+    --card: #ffffff;
+    --content: #f1f5f9;
+    --border: #e2e8f0;
+    --foreground: #0f172a;
+    --muted-foreground: #475569;
+    --primary: #0f766e;
+    --primary-foreground: #ffffff;
+    --accent: #e2e8f0;
+    --success: #059669;
+    --warning: #d97706;
+    --error: #dc2626;
+    --chart-1: #0d9488;
+    --chart-2: #2563eb;
+    --chart-3: #7c3aed;
+    --chart-4: #d97706;
+  }
+  html.dark {
+    --background: #090d16;
+    --card: #111827;
+    --content: #1e293b;
+    --border: #2b3648;
+    --foreground: #f1f5f9;
+    --muted-foreground: #94a3b8;
+    --primary: #14b8a6;
+    --primary-foreground: #042f2e;
+    --accent: #273549;
+    --success: #34d399;
+    --warning: #fbbf24;
+    --error: #f87171;
+    --chart-1: #2dd4bf;
+    --chart-2: #60a5fa;
+    --chart-3: #a78bfa;
+    --chart-4: #fbbf24;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Bengali', sans-serif; background: var(--background); color: var(--foreground); font-size: 14px; line-height: 1.5; }
+  /* Offline fallbacks if Tailwind CDN is unreachable */
+  .hidden { display: none; }
+  .max-w-7xl { max-width: 80rem; margin-left: auto; margin-right: auto; }
+  .grid { display: grid; }
+  .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+  .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (min-width: 640px) {
+    .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .sm\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sm\:flex { display: flex; }
+    .sm\:hidden { display: none; }
+    .sm\:flex-row { flex-direction: row; }
+    .sm\:items-center { align-items: center; }
+    .sm\:items-end { align-items: flex-end; }
+  }
+  @media (min-width: 768px) { .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) {
+    .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .lg\:flex-row { flex-direction: row; }
+    .lg\:items-center { align-items: center; }
+  }
+  .flex { display: flex; }
+  .inline-flex { display: inline-flex; }
+  .flex-col { flex-direction: column; }
+  .flex-wrap { flex-wrap: wrap; }
+  .flex-1 { flex: 1 1 0%; }
+  .items-center { align-items: center; }
+  .items-start { align-items: flex-start; }
+  .items-end { align-items: flex-end; }
+  .justify-between { justify-content: space-between; }
+  .justify-center { justify-content: center; }
+  .gap-1 { gap: 0.25rem; } .gap-1\.5 { gap: 0.375rem; } .gap-2 { gap: 0.5rem; } .gap-2\.5 { gap: 0.625rem; } .gap-3 { gap: 0.75rem; } .gap-4 { gap: 1rem; }
+  .space-y-1 > * + * { margin-top: 0.25rem; } .space-y-1\.5 > * + * { margin-top: 0.375rem; } .space-y-2 > * + * { margin-top: 0.5rem; } .space-y-2\.5 > * + * { margin-top: 0.625rem; } .space-y-3 > * + * { margin-top: 0.75rem; } .space-y-4 > * + * { margin-top: 1rem; }
+  .p-2 { padding: 0.5rem; } .p-2\.5 { padding: 0.625rem; } .p-3 { padding: 0.75rem; } .p-4 { padding: 1rem; } .p-5 { padding: 1.25rem; } .p-6 { padding: 1.5rem; }
+  .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; } .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; } .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; } .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+  .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; } .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; } .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; } .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; } .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+  .rounded { border-radius: 0.25rem; } .rounded-lg { border-radius: 0.5rem; } .rounded-xl { border-radius: 0.75rem; } .rounded-2xl { border-radius: 1rem; } .rounded-full { border-radius: 9999px; }
+  .border { border: 1px solid var(--border); } .border-t { border-top: 1px solid var(--border); } .border-b { border-bottom: 1px solid var(--border); } .border-l { border-left: 1px solid var(--border); } .border-r { border-right: 1px solid var(--border); }
+  .text-xs { font-size: 12px; line-height: 16px; } .text-sm { font-size: 14px; line-height: 20px; } .text-base { font-size: 16px; line-height: 24px; } .text-lg { font-size: 18px; } .text-xl { font-size: 20px; }
+  .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .font-medium { font-weight: 500; } .font-semibold { font-weight: 600; } .font-bold { font-weight: 700; } .font-extrabold { font-weight: 800; }
+  .overflow-x-auto { overflow-x: auto; } .overflow-y-auto { overflow-y: auto; } .overflow-hidden { overflow: hidden; }
+  .whitespace-nowrap { white-space: nowrap; } .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .min-w-0 { min-width: 0; } .shrink-0 { flex-shrink: 0; } .w-full { width: 100%; } .text-center { text-align: center; } .text-right { text-align: right; }
+  .fixed { position: fixed; } .inset-0 { inset: 0; } .z-50 { z-index: 50; }
+  button, select, input { font-family: inherit; color: inherit; }
+  button { cursor: pointer; }
+  table { border-collapse: collapse; }
+</style>
+
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased text-sm leading-normal">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-4">
+
+  <!-- Top Header & Marks Distribution Mode Switcher -->
+  <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-4">
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+      <div class="space-y-1 min-w-0">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2 py-0.5 rounded-md font-mono font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">BCS INSIGHT MATRIX</span>
+          <span class="px-2 py-0.5 rounded-md font-mono border border-[var(--border)] text-[var(--muted-foreground)]">35th–46th Empirical + 50th+ Latest Info</span>
+        </div>
+        <h1 class="text-lg sm:text-2xl font-bold tracking-tight text-[var(--foreground)]">BCS Preliminary Question Analysis &amp; Interactive Heatmap</h1>
+        <p class="text-xs text-[var(--muted-foreground)]">Quantitative audit of Unique Digest (35th–46th BCS) mapped dynamically to BPSC&#39;s latest 50th+ Preliminary marks distribution (effective Jan 2026).</p>
+      </div>
+
+      <!-- Distribution Mode Switcher -->
+      <div class="flex flex-col sm:items-end gap-1.5 shrink-0">
+        <span class="text-xs font-medium text-[var(--muted-foreground)]">Active Marks Distribution Blueprint:</span>
+        <div class="flex flex-wrap items-center gap-1.5"><div id="dist-switcher" class="flex flex-wrap gap-1.5"></div><button id="theme-toggle-btn" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] hover:bg-[var(--accent)]" title="Toggle Dark/Light Theme">Theme: Auto</button></div>
+      </div>
+    </div>
+
+    <!-- KPI Strip -->
+    <div id="kpi-strip" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 border-t border-[var(--border)]"></div>
+
+    <!-- Navigation Tabs -->
+    <nav class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pt-1 pb-0.5 hm-scroll" id="main-tabs"></nav>
+  </header>
+
+  <!-- Main Tab Content -->
+  <main id="tab-content" class="space-y-4 min-w-0"></main>
+
+</div>
+
+<!-- Detail Modal -->
+<div id="detail-modal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4" style="background: color-mix(in srgb, var(--background) 70%, transparent); backdrop-filter: blur(4px);">
+  <div class="bg-[var(--card)] border border-[var(--border)] rounded-t-2xl sm:rounded-2xl w-full max-w-2xl max-h-[88vh] overflow-y-auto p-4 sm:p-6 space-y-4 shadow-xl">
+    <div class="flex items-start justify-between gap-3 border-b border-[var(--border)] pb-3">
+      <div id="modal-title-area" class="min-w-0"></div>
+      <button id="modal-close" class="px-2.5 py-1 rounded-lg border border-[var(--border)] text-xs font-medium hover:bg-[var(--accent)] shrink-0">Close</button>
+    </div>
+    <div id="modal-body" class="space-y-4"></div>
+  </div>
+</div>
+
+<script id="bcs-data" type="application/json">{"meta":{"title":"BCS Preliminary Comprehensive Question & Marks Distribution Analysis","source_historical_matrix":"Unique Digest (47th BCS Special Edition, pp. 14–24, covering 35th–46th BCS; plus 10th–46th writer/topic summaries)","latest_syllabus_baseline":"50th+ BCS Revised Preliminary Syllabus (200 Marks, effective from 50th BCS Preliminary held Jan 30, 2026 & continuing for 52nd+ General BCS)","exam_rules":{"total_marks":200,"total_questions":200,"duration_minutes":120,"correct_mark":1.0,"negative_mark":0.5,"special_bcs_note":"39th & 42nd (and 48th/49th/51st) Special BCS exams allocate 100 marks to general subjects + 100 marks to cadre/medical science; therefore General-BCS averages are strictly computed across the 10 General BCS exams (35th–38th, 40th–41st, 43rd–46th)."},"generated_by":"BCSinsyt Analytical Engine"},"subjects":[{"code":"BANGLA","name_en":"Bangla Language & Literature","name_bn":"বাংলা ভাষা ও সাহিত্য","legacy_marks":35,"latest_marks":30,"special_marks":20,"change":-5,"subdivisions_latest":[{"name":"Bangla Language & Grammar (ভাষা ও ব্যাকরণ)","legacy":15,"latest":15},{"name":"Bangla Literature — Ancient & Medieval (প্রাচীন ও মধ্যযুগ)","legacy":5,"latest":5},{"name":"Bangla Literature — Modern Era (আধুনিক যুগ: ১৮০০–বর্তমান)","legacy":15,"latest":10}],"strategy_note":"Cut of 5 marks comes entirely from Modern Bangla Literature (20→15). Grammar remains 15 (now 50% of Bangla!). Prioritize high-frequency grammar + top 15 canonical writers over obscure 1-hit authors."},{"code":"ENGLISH","name_en":"English Language & Literature","name_bn":"ইংরেজি ভাষা ও সাহিত্য","legacy_marks":35,"latest_marks":30,"special_marks":20,"change":-5,"subdivisions_latest":[{"name":"Part-I: English Language (Grammar, Usage, Vocab)","legacy":20,"latest":15},{"name":"Part-II: English Literature (Elizabethan–21st Century)","legacy":15,"latest":15}],"strategy_note":"Official Language syllabus dropped 20→15 while Literature stays at 15 (50/50 split). Note historically Language averaged ~21.7 Qs in General BCS. Focus on Correction, Vocabulary, Prepositions, Phrases, Sentence Transformation + top 12 English writers & Literary Terms/Quotations."},{"code":"BD_AFFAIRS","name_en":"Bangladesh Affairs","name_bn":"বাংলাদেশ বিষয়াবলি","legacy_marks":30,"latest_marks":25,"special_marks":20,"change":-5,"subdivisions_latest":[{"name":"History, Movements & Liberation War (ইতিহাস ও মুক্তিযুদ্ধ — Empirically ~29%)","legacy":8.6,"latest":7.2},{"name":"Constitution, Politics & Govt System (সংবিধান ও সরকার — Empirically ~28%)","legacy":8.4,"latest":7.0},{"name":"Agriculture, Population, Economy & Trade (কৃষি, জনসংখ্যা ও অর্থনীতি — Empirically ~25%)","legacy":7.5,"latest":6.3},{"name":"National Achievements, Culture & Misc (জাতীয় অর্জন ও বিবিধ — Empirically ~18%)","legacy":5.5,"latest":4.5}],"strategy_note":"Reduced 30→25 (−16.7%). BPSC publishes a unified 25-mark syllabus; empirically Constitution (Art. 27-44, amendments), Liberation War/1952-1971 milestones, Ancient-Contemporary History, Agriculture, and Census/Demographics account for >55% of all questions."},{"code":"INTL_AFFAIRS","name_en":"International Affairs","name_bn":"আন্তর্জাতিক বিষয়াবলি","legacy_marks":20,"latest_marks":25,"special_marks":20,"change":5,"subdivisions_latest":[{"name":"Global History, Regional System & Geopolitics","legacy":4,"latest":5},{"name":"International Security & Interstate Power Relations","legacy":4,"latest":5},{"name":"Recent & Current World Affairs","legacy":4,"latest":5},{"name":"International Environmental Issues & Diplomacy","legacy":4,"latest":5},{"name":"International Organizations & Global Economic Institutions","legacy":4,"latest":5}],"strategy_note":"Boosted 20→25 (+25%), now equal in weight to Bangladesh Affairs! Structured into 5 balanced 5-mark pillars. Geopolitics, UN & specialized agencies, treaties/summits, and climate diplomacy are top yield."},{"code":"MATH","name_en":"Mathematical Reasoning","name_bn":"গাণিতিক যুক্তি","legacy_marks":15,"latest_marks":20,"special_marks":10,"change":5,"subdivisions_latest":[{"name":"Arithmetic (পাটিগণিত — Empirically ~27%)","legacy":4.0,"latest":5.4},{"name":"Algebra, Exponents, Logs & Progressions (বীজগণিত, সূচক-লগ ও ধারা — Empirically ~40%)","legacy":6.0,"latest":7.9},{"name":"Geometry & Mensuration (জ্যামিতি ও পরিমিতি — Empirically ~17%)","legacy":2.5,"latest":3.3},{"name":"Set, Permutation, Combination & Statistics/Probability (সেট, বিন্যাস ও সম্ভাবনা — Empirically ~17%)","legacy":2.5,"latest":3.4}],"strategy_note":"Massive +33.3% surge (15→20)! Combined with Mental Ability (15), quantitative reasoning is 35 marks (17.5% of exam). BPSC evaluates Math as a unified 20-mark syllabus (prioritizing Arithmetic & Algebra in recent papers), while Exponents & Logarithms hit 100% exam presence (21 Qs in 10 General BCS)."},{"code":"GEN_SCIENCE","name_en":"General Science","name_bn":"সাধারণ বিজ্ঞান","legacy_marks":15,"latest_marks":15,"special_marks":0,"change":0,"subdivisions_latest":[{"name":"Physical Science (ভৌত বিজ্ঞান)","legacy":5,"latest":5},{"name":"Biological Science (জীববিজ্ঞান)","legacy":5,"latest":5},{"name":"Modern Science & Tech Concepts (আধুনিক বিজ্ঞান)","legacy":5,"latest":5}],"strategy_note":"Stable at 15 marks (5 Physical + 5 Biological + 5 Modern). Notice Modern Physics/X-ray/Radioactivity, Food/Nutrition/Vitamins, Viruses/Bacteria, Static & Current Electricity, and Energy Sources dominate recent exams."},{"code":"ICT","name_en":"Computer & Information Technology","name_bn":"কম্পিউটার ও তথ্যপ্রযুক্তি","legacy_marks":15,"latest_marks":15,"special_marks":0,"change":0,"subdivisions_latest":[{"name":"Computer Fundamentals (কম্পিউটার অংশ)","legacy":7.5,"latest":7.5},{"name":"Information Technology & Networks (তথ্যপ্রযুক্তি অংশ)","legacy":7.5,"latest":7.5}],"strategy_note":"Stable at 15 marks, with strong upward shift toward Cyber Security, Cloud Computing, Computer Networks, Number Systems, CPU/Architecture, and Communication Media in 41st–46th BCS."},{"code":"MENTAL_ABILITY","name_en":"Mental Ability","name_bn":"মানসিক দক্ষতা","legacy_marks":15,"latest_marks":15,"special_marks":10,"change":0,"subdivisions_latest":[{"name":"Verbal Reasoning, Numerical Ability, Problem Solving, Space Relation, Mechanical, Spelling","legacy":15,"latest":15}],"strategy_note":"Stable at 15 marks, highest accuracy ROI section. 'Miscellaneous Mathematical Problems' alone averages 3.6 Qs/exam (and hit 5 Qs in 41st, 45th, 46th!). Coding-Decoding, Direction Sense, Figure Matching & Series Completion follow closely."},{"code":"ETHICS","name_en":"Ethics, Values & Good Governance","name_bn":"নৈতিকতা, মূল্যবোধ ও সুশাসন","legacy_marks":10,"latest_marks":15,"special_marks":0,"change":5,"subdivisions_latest":[{"name":"Ethics & Values Concepts, Sources, Utility & Impact","legacy":5,"latest":7.5},{"name":"Good Governance Pillars, Elements & Institutions","legacy":5,"latest":7.5}],"strategy_note":"Biggest percentage jump (+50%, 10→15)! Definitions (Row 01) + General Concepts (Row 03) + Elements/Pillars (Row 06) historically drive ~70% of all Ethics marks. Watch out for distractor traps—only attempt high-confidence conceptual questions."},{"code":"GEOGRAPHY","name_en":"Geography, Environment & Disaster Management","name_bn":"ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা","legacy_marks":10,"latest_marks":10,"special_marks":0,"change":0,"subdivisions_latest":[{"name":"BD & Regional Geography & Physical Environment","legacy":4,"latest":4},{"name":"Environment, Climate Change & Disaster Management","legacy":6,"latest":6}],"strategy_note":"Smallest subject (10 marks = 5% of exam) but ultra-compact: just 5 core syllabus rows cover 93% of historical questions! Climate Change/Weather and Natural Disasters are spiking in recent BCS."}],"tables":[{"id":"bangla_grammar","code":"BANGLA","subdivision":"Bangla Language & Grammar (ব্যাকরণ অংশ)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":15,"latest_marks":15,"printed":[15,15,15,15,11,15,15,15,15,15,15,15],"diffs":[],"rows":[["01","বাংলা ভাষা ও ব্যাকরণ","Bangla Language & Grammar Overview","Bangla Language & Grammar",[0,0,0,0,0,0,0,0,0,0,0,0]],["02","ধ্বনি","Phonetics & Sound (Dhoni)","Bangla Language & Grammar",[3,2,1,3,1,3,0,1,1,2,2,2]],["03","বর্ণ","Letters & Orthography (Borno)","Bangla Language & Grammar",[0,0,0,0,0,0,0,0,1,0,2,0]],["04","শব্দ","Word Structure & Vocabulary Origin (Shobdo)","Bangla Language & Grammar",[2,2,2,1,1,1,2,1,2,2,1,1]],["05","সন্ধি","Sandhi (Morphophonemic Joining)","Bangla Language & Grammar",[1,0,1,0,0,0,0,1,1,0,1,1]],["06","প্রত্যয়","Suffixes & Affixes (Pratyaya)","Bangla Language & Grammar",[1,0,0,0,1,1,2,0,2,0,1,1]],["07","পদ","Parts of Speech (Pod)","Bangla Language & Grammar",[0,2,0,0,0,0,0,2,0,0,1,1]],["08","সমাস","Compounds (Samas)","Bangla Language & Grammar",[1,1,1,1,1,1,0,1,1,2,1,1]],["09a","বচন","Number (Bochon)","Bangla Language & Grammar",[0,0,1,1,1,2,0,0,1,1,1,1]],["09b","বানান ও বাক্য শুদ্ধি","Spelling & Sentence Correction","Bangla Language & Grammar",[2,1,1,1,3,2,1,0,2,2,1,3]],["10","প্রয়োগ-অপপ্রয়োগ","Usage & Misusage (Proyog-Oproyog)","Bangla Language & Grammar",[0,1,1,0,0,0,0,1,1,1,1,0]],["11","পরিভাষা","Terminology (Poribhasha)","Bangla Language & Grammar",[1,1,0,1,0,0,1,1,1,2,1,1]],["12","সমার্থক শব্দ","Synonyms (Somarthok Shobdo)","Bangla Language & Grammar",[1,1,1,0,0,1,2,2,1,2,1,2]],["13","বিপরীতার্থক শব্দ","Antonyms (Biporitarthok Shobdo)","Bangla Language & Grammar",[1,1,0,0,0,0,1,1,1,0,0,1]],["14","ণ-ত্ব ও ষ-ত্ব বিধান","Natva & Shatva Rules","Bangla Language & Grammar",[0,0,0,0,0,0,0,0,0,0,1,0]],["15","কারক ও বিভক্তি","Case & Inflection (Karok & Bibhokti)","Bangla Language & Grammar",[1,0,0,0,0,0,2,0,0,0,0,0]],["16","বাগধারা","Idioms & Proverbs (Bagdhara)","Bangla Language & Grammar",[0,0,2,3,1,0,2,0,0,0,0,0]],["17","এক কথায় প্রকাশ","One-Word Substitution","Bangla Language & Grammar",[0,0,2,1,1,0,2,0,0,0,0,0]],["18","উপসর্গ","Prefixes (Uposhorgo)","Bangla Language & Grammar",[1,0,0,0,0,1,0,0,0,0,0,0]],["19","উক্তি","Narration / Direct-Indirect Speech (Ukti)","Bangla Language & Grammar",[0,0,0,0,0,1,0,0,0,0,0,0]],["20","বাচ্য","Voice (Bachyo)","Bangla Language & Grammar",[0,0,0,0,0,1,0,0,0,0,0,0]],["21","বিবিধ / অন্যান্য (ব্যাকরণ)","Miscellaneous Grammar (Bibidh)","Bangla Language & Grammar",[0,3,2,3,1,1,0,4,0,1,0,0]]]},{"id":"bangla_literature","code":"BANGLA","subdivision":"Bangla Literature (সাহিত্য অংশ)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":20,"latest_marks":15,"printed":[20,20,20,20,4,20,20,5,20,20,20,20],"diffs":[{"exam":"45th","row_sum":21,"printed_total":20,"delta":1},{"exam":"44th","row_sum":21,"printed_total":20,"delta":1},{"exam":"43rd","row_sum":22,"printed_total":20,"delta":2},{"exam":"41st","row_sum":21,"printed_total":20,"delta":1},{"exam":"40th","row_sum":22,"printed_total":20,"delta":2},{"exam":"39th","row_sum":4,"printed_total":5,"delta":-1},{"exam":"37th","row_sum":24,"printed_total":20,"delta":4},{"exam":"36th","row_sum":22,"printed_total":20,"delta":2},{"exam":"35th","row_sum":21,"printed_total":20,"delta":1}],"rows":[["01a","যুগবিভাগ","Literary Periodization","Ancient & Medieval Era",[0,0,0,1,0,0,0,0,0,0,0,1]],["01b","প্রাচীনযুগ (সাধারণ)","Ancient Era (General)","Ancient & Medieval Era",[1,1,0,0,0,0,1,0,0,0,0,0]],["02a","চর্যাপদ","Charyapada","Ancient & Medieval Era",[0,0,0,3,0,1,2,0,1,2,0,1]],["02b","মধ্যযুগ (সাধারণ)","Medieval Era (General)","Ancient & Medieval Era",[4,2,3,1,0,0,0,0,0,0,0,0]],["03","শ্রীকৃষ্ণকীর্তন কাব্য","Srikrishnakirtana Kavya","Ancient & Medieval Era",[1,0,1,0,0,0,0,0,1,0,0,1]],["04","মঙ্গলকাব্য","Mangalkavya","Ancient & Medieval Era",[0,0,1,1,0,0,0,0,0,0,0,1]],["05","পদাবলী","Vaishnava / Medieval Padabali","Ancient & Medieval Era",[0,1,0,0,0,0,1,0,1,2,0,0]],["06","জীবনী সাহিত্য","Biographical Literature (Medieval)","Ancient & Medieval Era",[0,1,0,0,0,1,1,0,0,0,1,0]],["07","মহাভারত (অনুবাদ)","Mahabharata (Medieval Translations)","Ancient & Medieval Era",[0,0,0,0,0,0,0,0,0,0,0,1]],["08","পুঁথি ও লোক সাহিত্য","Punthi & Folk Literature","Ancient & Medieval Era",[0,0,0,0,1,1,1,0,2,1,0,0]],["09","রোমান্টিক প্রণয়োপাখ্যান","Romantic Narrative Poetry (Medieval)","Ancient & Medieval Era",[0,0,0,0,0,0,0,0,0,0,0,1]],["10","নাথ সাহিত্য","Nath Literature","Ancient & Medieval Era",[0,0,0,0,0,0,0,0,0,1,0,0]],["11","আরাকান রাজসভার বাংলা সাহিত্য","Arakan Royal Court Literature","Ancient & Medieval Era",[1,0,0,0,0,0,0,0,1,0,1,1]],["12","কবিগান","Kobigan","Ancient & Medieval Era",[0,0,0,0,0,0,0,0,0,0,1,0]],["13","যুগসন্ধিক্ষণ","Transitional Era (Jugsondhikkhon)","Ancient & Medieval Era",[0,1,0,0,0,0,0,0,0,0,1,0]],["14","ফোর্ট উইলিয়াম কলেজ","Fort William College","Modern Era (1800–Present) & Misc",[1,0,0,0,0,0,0,0,1,0,1,0]],["15","রাজা রামমোহন রায়","Raja Ram Mohan Roy","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,1,0,0,0,1,0]],["16","ইয়ংবেঙ্গল","Young Bengal Movement","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,1,0,0,0,1,0]],["17","ঈশ্বরচন্দ্র বিদ্যাসাগর","Ishwar Chandra Vidyasagar","Modern Era (1800–Present) & Misc",[1,1,0,1,0,0,0,0,1,0,0,1]],["18","জসীমউদ্‌দীন","Jasimuddin","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,1,0,1,0,1,0]],["19","রোকেয়া সাখাওয়াত হোসেন","Begum Rokeya Sakhawat Hossain","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,1,1,1,0,0]],["20","রবীন্দ্রনাথ ঠাকুর","Rabindranath Tagore","Modern Era (1800–Present) & Misc",[1,2,3,2,0,2,2,1,2,1,2,2]],["21","কাজী নজরুল ইসলাম","Kazi Nazrul Islam","Modern Era (1800–Present) & Misc",[1,1,1,1,0,1,1,1,1,1,2,0]],["22","বঙ্কিমচন্দ্র চট্টোপাধ্যায়","Bankim Chandra Chattopadhyay","Modern Era (1800–Present) & Misc",[1,0,1,1,0,0,2,0,0,1,1,0]],["23","শামসুর রাহমান","Shamsur Rahman","Modern Era (1800–Present) & Misc",[1,1,0,0,0,0,0,0,1,1,0,0]],["24","হুমায়ুন কবির","Humayun Kabir","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,1,0,0,0]],["25","মাইকেল মধুসূদন দত্ত","Michael Madhusudan Dutt","Modern Era (1800–Present) & Misc",[1,1,0,0,0,0,1,0,1,0,1,0]],["26","মুনীর চৌধুরী","Munier Choudhury","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,1,0,1,0]],["27","সঞ্জয় ভট্টাচার্য","Sanjay Bhattacharya","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,1,0,0,0]],["28","প্রমথ চৌধুরী","Pramatha Chaudhuri","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,1,0,1,1]],["29","কায়কোবাদ","Kaikobad","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,1,0,0]],["30","দীনবন্ধু মিত্র","Dinabandhu Mitra","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,1,0,1,0,0,0]],["31","মীর মশাররফ হোসেন","Mir Mosharraf Hossain","Modern Era (1800–Present) & Misc",[0,1,1,0,0,0,0,1,0,1,1,0]],["32","হাসান হাফিজুর রহমান","Hasan Hafizur Rahman","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,1,0,0]],["33","হুমায়ূন আজাদ","Humayun Azad","Modern Era (1800–Present) & Misc",[0,0,0,0,0,1,0,0,0,1,0,0]],["34","আবু জাফর ওবায়দুল্লাহ","Abu Zafar Obaidullah","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,0,1,0]],["35","মোতাহের হোসেন চৌধুরী","Motaher Hossain Chowdhury","Modern Era (1800–Present) & Misc",[0,1,0,0,0,0,0,0,0,1,0,0]],["36","সেলিম আল দীন","Selim Al Deen","Modern Era (1800–Present) & Misc",[1,0,0,0,1,0,0,0,0,1,0,0]],["37","সৈয়দ মুস্তফা সিরাজ","Syed Mustafa Siraj","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,1,0,0]],["38","শওকত ওসমান","Shawkat Osman","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,1,1,0]],["39","জীবনানন্দ দাশ (সারণি-১)","Jibanananda Das (Row 39)","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,1,1,0]],["40","তারেক মাসুদ","Tareque Masud","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,0,0,1]],["41","কৃষ্ণকুমারী (বিবিধ)","Krishnakumari","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,0,0,1]],["42","শেখ ওয়াহিদ","Sheikh Wahid","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,0,0,1]],["43","আখতারুজ্জামান ইলিয়াস","Akhtaruzzaman Elias","Modern Era (1800–Present) & Misc",[0,1,0,0,0,1,0,0,0,0,0,1]],["44","সোমেন চন্দ","Somen Chanda","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,0,0,1]],["45","শেখ মুজিবুর রহমান","Sheikh Mujibur Rahman","Modern Era (1800–Present) & Misc",[0,1,0,1,0,0,0,0,0,0,0,1]],["46","নির্মলেন্দু গুণ","Nirmalendu Goon","Modern Era (1800–Present) & Misc",[0,0,0,0,0,0,0,0,0,0,0,1]],["47","সুনীল গঙ্গোপাধ্যায়","Sunil Gangopadhyay","Modern Era (1800–Present) & Misc",[0,0,0,1,0,0,0,0,0,0,0,1]],["48","সৈয়দ শামসুল হক","Syed Shamsul Haq","Modern Era (1800–Present) & Misc",[0,0,0,0,0,2,0,0,0,0,0,0]],["49","সমরেশ বসু","Samaresh Basu","Modern Era (1800–Present) & Misc",[0,0,0,0,0,1,0,0,0,0,0,0]],["50","জীবনানন্দ দাশ (সারণি-২)","Jibanananda Das (Row 50)","Modern Era (1800–Present) & Misc",[0,0,0,1,0,1,0,0,0,0,0,0]],["51","মমতাজউদ্দীন আহমদ","Momtazuddin Ahmed","Modern Era (1800–Present) & Misc",[0,0,0,0,0,1,0,0,0,0,0,0]],["52","আবুল ফজল","Abul Fazal","Modern Era (1800–Present) & Misc",[1,1,0,0,0,0,0,0,0,0,0,0]],["53","স্বর্ণকুমারী দেবী","Swarnakumari Devi","Modern Era (1800–Present) & Misc",[1,0,0,1,0,0,0,0,0,0,0,0]],["54","হরপ্রসাদ শাস্ত্রী","Haraprasad Shastri","Modern Era (1800–Present) & Misc",[1,0,0,1,0,0,0,0,0,0,0,0]],["55","জরাসন্ধ","Jarasandha","Modern Era (1800–Present) & Misc",[0,0,0,0,0,1,0,0,0,0,0,0]],["56","পত্র-পত্রিকা","Newspapers & Periodicals","Modern Era (1800–Present) & Misc",[0,0,1,1,1,1,1,0,0,1,1,1]],["57","ভাষা বিষয়ক গ্রন্থ","Books on Language & Linguistics","Modern Era (1800–Present) & Misc",[0,1,1,0,0,1,1,0,0,2,0,0]],["58","বিবিধ","Miscellaneous (Bibidh)","Modern Era (1800–Present) & Misc",[1,0,1,0,0,1,0,0,0,0,1,0]],["59","অনুবাদ সাহিত্য","Translated Literature","Modern Era (1800–Present) & Misc",[1,0,0,0,0,0,0,0,0,0,0,1]],["60","অন্যান্য","Others (Onnanno)","Modern Era (1800–Present) & Misc",[0,3,7,5,1,4,4,0,0,1,0,0]]]},{"id":"english_language","code":"ENGLISH","subdivision":"English Language & Grammar","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":20,"latest_marks":15,"printed":[25,20,19,23,9,22,19,5,25,21,18,25],"diffs":[{"exam":"45th","row_sum":23,"printed_total":20,"delta":3},{"exam":"44th","row_sum":18,"printed_total":19,"delta":-1},{"exam":"43rd","row_sum":18,"printed_total":23,"delta":-5},{"exam":"41st","row_sum":17,"printed_total":22,"delta":-5},{"exam":"40th","row_sum":14,"printed_total":19,"delta":-5},{"exam":"38th","row_sum":16,"printed_total":25,"delta":-9},{"exam":"37th","row_sum":15,"printed_total":21,"delta":-6},{"exam":"36th","row_sum":12,"printed_total":18,"delta":-6},{"exam":"35th","row_sum":17,"printed_total":25,"delta":-8}],"rows":[["01","The Noun","The Noun","English Language & Grammar",[0,0,1,2,1,2,1,1,1,1,1,1]],["02","The Pronoun","The Pronoun","English Language & Grammar",[0,0,0,0,0,1,0,0,1,0,0,0]],["03","The Adjective","The Adjective","English Language & Grammar",[0,1,1,0,1,0,1,0,0,0,0,1]],["04","The Verb","The Verb","English Language & Grammar",[3,0,1,0,3,1,0,0,0,0,1,1]],["05","The Adverb","The Adverb","English Language & Grammar",[0,1,0,0,0,1,1,0,1,1,1,1]],["06","The Preposition","The Preposition","English Language & Grammar",[4,0,2,1,0,3,1,1,1,1,3,1]],["07","Gerund","Gerund","English Language & Grammar",[2,4,0,1,0,1,0,0,1,0,0,0]],["08","Participle","Participle","English Language & Grammar",[0,1,1,0,1,0,1,0,1,1,0,0]],["09","The Determiner","The Determiner","English Language & Grammar",[0,0,0,0,1,0,0,0,0,0,0,1]],["10","The Number","The Number","English Language & Grammar",[0,0,1,0,0,1,1,1,1,1,0,0]],["11","Spelling","Spelling","English Language & Grammar",[0,0,1,1,1,1,0,0,0,0,0,0]],["12","Phrase","Idioms & Phrases","English Language & Grammar",[5,1,1,3,1,1,0,0,0,0,0,0]],["13","Active-passive","Voice (Active-Passive)","English Language & Grammar",[0,1,1,1,0,1,0,0,0,0,0,0]],["14","Gender","Gender","English Language & Grammar",[0,2,0,1,0,0,0,0,0,0,0,0]],["15","Tense","Tense","English Language & Grammar",[1,1,0,1,0,0,0,0,0,0,0,0]],["16","Vocabulary","Vocabulary (Synonyms & Antonyms)","English Language & Grammar",[2,7,3,5,0,0,0,0,0,0,0,0]],["17","Correction","Correction & Usage","English Language & Grammar",[4,3,2,1,0,3,6,2,5,5,4,8]],["18","Clause","Clause","English Language & Grammar",[1,0,1,0,0,0,0,0,1,3,0,0]],["19","Sentence Transformation","Sentence Transformation","English Language & Grammar",[3,1,2,1,0,1,2,0,3,2,2,3]]]},{"id":"bangladesh_affairs","code":"BD_AFFAIRS","subdivision":"Bangladesh Affairs (বাংলাদেশ বিষয়াবলি)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":30,"latest_marks":25,"printed":[28,30,30,30,22,30,30,18,30,30,30,30],"diffs":[{"exam":"45th","row_sum":28,"printed_total":30,"delta":-2},{"exam":"40th","row_sum":29,"printed_total":30,"delta":-1},{"exam":"39th","row_sum":4,"printed_total":18,"delta":-14},{"exam":"37th","row_sum":29,"printed_total":30,"delta":-1},{"exam":"36th","row_sum":31,"printed_total":30,"delta":1}],"rows":[["01","প্রাচীনকাল হতে সমসাময়িক কালের ইতিহাস, কৃষ্টি ও সংস্কৃতি","Ancient to Contemporary History, Heritage & Culture","History, Movements & Liberation War",[2,2,6,3,1,7,5,1,2,2,6,3]],["02","ভাষা আন্দোলন (১৯৫২)","Language Movement (1952)","History, Movements & Liberation War",[0,1,4,0,2,1,0,0,1,0,2,1]],["03","১৯৫৪ সালের নির্বাচন","1954 Election","History, Movements & Liberation War",[1,0,0,0,0,0,0,0,1,1,0,0]],["04","ছয়-দফা আন্দোলন ১৯৬৬","Six-Point Movement (1966)","History, Movements & Liberation War",[1,1,0,1,0,1,1,0,1,1,1,0]],["05","গণঅভ্যুত্থান ১৯৬৮-৬৯","Mass Uprising (1968-69)","History, Movements & Liberation War",[0,0,0,0,0,0,1,0,0,0,0,0]],["06","১৯৭০ সালের নির্বাচন","1970 Election","History, Movements & Liberation War",[0,0,0,0,0,0,0,0,0,0,0,0]],["07","অসহযোগ আন্দোলন ১৯৭১","Non-Cooperation Movement (1971)","History, Movements & Liberation War",[0,0,0,0,0,0,0,0,0,0,1,0]],["08","৭ই মার্চের ভাষণ, স্বাধীনতার ঘোষণা, মুজিবনগর সরকার ও মুক্তিযুদ্ধ","7th March Speech, Mujibnagar Govt & Liberation War (1971)","History, Movements & Liberation War",[1,1,3,2,3,4,2,2,1,3,3,4]],["09","বাংলাদেশের কৃষিজ সম্পদ, শস্য উৎপাদন ও খাদ্য ব্যবস্থাপনা","Agricultural Resources, Crop Production & Food Management","Agriculture, Demographics, Economy & Trade",[0,4,2,3,3,0,2,0,2,3,3,2]],["10","বাংলাদেশের জনসংখ্যা, আদমশুমারি","Population & Census (Demographics)","Agriculture, Demographics, Economy & Trade",[1,2,1,2,1,0,1,1,1,4,1,2]],["11","জাতি, গোষ্ঠী ও উপজাতি সংক্রান্ত বিষয়াদি","Ethnic Groups & Indigenous Tribes","Agriculture, Demographics, Economy & Trade",[2,1,1,0,0,1,1,0,0,1,2,0]],["12","উন্নয়ন পরিকল্পনা: প্রেক্ষিত ও পঞ্চবার্ষিকী","Development Plans: Perspective & Five-Year Plans","Agriculture, Demographics, Economy & Trade",[1,2,0,0,0,0,0,0,0,0,2,1]],["13","জাতীয় আয়-ব্যয়","National Income & Expenditure (Budget)","Agriculture, Demographics, Economy & Trade",[1,1,2,0,0,0,3,0,2,0,0,0]],["14","রাজস্ব নীতি ও বার্ষিক উন্নয়ন কর্মসূচি","Fiscal Policy & Annual Development Programme (ADP)","Agriculture, Demographics, Economy & Trade",[0,0,0,1,0,0,1,0,2,0,0,0]],["15","দারিদ্র্য বিমোচন","Poverty Alleviation","Agriculture, Demographics, Economy & Trade",[0,0,1,1,0,0,0,0,0,0,0,0]],["16","বাংলাদেশের শিল্প ও বাণিজ্য","Industry & Commerce of Bangladesh","Agriculture, Demographics, Economy & Trade",[1,1,0,0,1,1,0,0,0,0,0,0]],["17","শিল্প উৎপাদন","Industrial Production","Agriculture, Demographics, Economy & Trade",[0,0,0,0,1,0,0,0,0,1,0,2]],["18","পণ্য আমদানি ও রপ্তানিকরণ","Import & Export Trade","Agriculture, Demographics, Economy & Trade",[2,0,0,0,0,0,0,0,1,2,0,1]],["19","গার্মেন্টস শিল্প, বৈদেশিক লেনদেন ও অর্থ প্রেরণ","RMG Sector, Foreign Transactions & Remittance","Agriculture, Demographics, Economy & Trade",[0,0,0,1,1,0,1,0,1,1,0,0]],["20","ব্যাংক বীমা ব্যবস্থাপনা","Banking & Insurance Management","Agriculture, Demographics, Economy & Trade",[0,0,0,1,0,0,0,0,0,1,0,0]],["21","বাংলাদেশের সংবিধান: প্রস্তাবনা, মৌলিক অধিকার ও সংশোধনী","Constitution of Bangladesh: Preamble, Rights & Amendments","Constitution, Politics & Administration",[4,3,3,5,3,4,4,0,3,2,3,2]],["22","রাজনৈতিক দলসমূহের গঠন, ভূমিকা ও কার্যক্রম","Political Parties: Structure, Role & Activities","Constitution, Politics & Administration",[0,0,0,0,0,0,0,0,1,1,0,0]],["23","ক্ষমতাসীন ও বিরোধী দলের পারস্পরিক সম্পর্কাদি","Ruling & Opposition Party Relations","Constitution, Politics & Administration",[0,0,0,0,0,0,0,0,1,0,0,0]],["24","সুশীল সমাজ ও চাপ সৃষ্টিকারী গোষ্ঠীসমূহ","Civil Society & Pressure Groups","Constitution, Politics & Administration",[0,0,0,1,0,0,1,0,1,0,0,0]],["25","বাংলাদেশের সরকার ব্যবস্থা","Government System of Bangladesh","Constitution, Politics & Administration",[0,0,1,2,0,0,1,0,0,0,0,0]],["26","আইন, শাসন ও বিচার বিভাগসমূহ","Legislature, Executive & Judiciary","Constitution, Politics & Administration",[0,2,1,0,0,2,0,0,1,1,0,0]],["27","আইন প্রণয়ন, নীতি নির্ধারণ","Lawmaking & Policy Formulation","Constitution, Politics & Administration",[0,0,0,1,0,0,0,0,1,0,0,0]],["28","জাতীয় ও স্থানীয় পর্যায়ের প্রশাসনিক কাঠামো ও সংস্কার","National & Local Administrative Structure & Reform","Constitution, Politics & Administration",[2,0,0,1,0,0,0,0,1,1,0,1]],["29","বাংলাদেশের জাতীয় অর্জনাদি","National Achievements of Bangladesh","National Achievements, Personalities & Culture",[0,2,2,1,0,0,1,0,0,1,2,2]],["30","বিশিষ্ট ব্যক্তিত্ব","Eminent Personalities","National Achievements, Personalities & Culture",[3,1,1,0,2,3,0,0,0,0,0,1]],["31","গুরুত্বপূর্ণ প্রতিষ্ঠান ও স্থাপনাসমূহ","Important Institutions & Monuments","National Achievements, Personalities & Culture",[0,1,1,0,4,1,2,0,0,0,0,0]],["32","জাতীয় পুরস্কার","National Awards","National Achievements, Personalities & Culture",[2,1,0,0,0,0,0,0,2,0,0,0]],["33","বাংলাদেশের খেলাধুলা, চলচ্চিত্র ও গণমাধ্যম","Sports, Cinema & Media of Bangladesh","National Achievements, Personalities & Culture",[3,0,0,1,0,1,1,0,1,1,0,3]],["34","অন্যান্য (বাংলাদেশ)","Others (Bangladesh Affairs)","National Achievements, Personalities & Culture",[1,2,1,3,0,4,1,0,3,2,5,5]]]},{"id":"international_affairs","code":"INTL_AFFAIRS","subdivision":"International Affairs (আন্তর্জাতিক বিষয়াবলি)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":20,"latest_marks":25,"printed":[20,20,20,20,20,20,20,20,20,20,20,20],"diffs":[{"exam":"39th","row_sum":19,"printed_total":20,"delta":-1}],"rows":[["01","বৈশ্বিক ইতিহাস ও সভ্যতা","Global History & Civilization","Global History & Civilization / Geopolitics",[0,4,3,1,1,2,0,6,2,2,1,3]],["02","আঞ্চলিক ও আন্তর্জাতিক ব্যবস্থা, ভূ-রাজনীতি","Regional & International System, Geopolitics","Regional & International System, Geopolitics",[5,4,2,4,3,3,2,6,2,5,3,9]],["03","আন্তর্জাতিক নিরাপত্তা ও আন্তঃরাষ্ট্রীয় ক্ষমতা সম্পর্ক","International Security & Interstate Power Relations","International Security & Power Relations",[1,2,3,4,2,4,4,1,2,2,2,1]],["04","আন্তর্জাতিক পরিবেশগত ইস্যু ও কূটনীতি","International Environmental Issues & Diplomacy","International Environmental Issues & Diplomacy",[3,1,0,1,3,1,4,0,2,5,1,4]],["05","জাতিসংঘ ও এর অঙ্গ-সংগঠনসমূহ","United Nations & Its Specialized Agencies","UN & Specialized Agencies / Orgs",[4,1,4,3,2,5,1,2,3,1,4,0]],["06","আন্তর্জাতিক সংগঠনসমূহ (রাজনৈতিক, সামরিক ও আঞ্চলিক)","International Organizations (Political, Military & Regional)","International Organizations (Political/Military)",[1,1,3,2,2,2,2,1,2,0,3,1]],["07","বৈশ্বিক অর্থনৈতিক প্রতিষ্ঠানাদি","Global Economic & Financial Institutions","Global Economic Institutions",[1,2,0,1,1,1,2,2,1,4,1,1]],["08","চুক্তি, সনদ, সম্মেলন, সূচক ও দিবস","Treaties, Charters, Summits, Indices & Days","Treaties, Charters, Summits & Current Affairs",[2,1,4,2,4,2,5,0,1,1,2,0]],["09","অন্যান্য (আন্তর্জাতিক)","Others (International Affairs)","Current Affairs & Miscellaneous",[3,4,1,2,2,0,0,1,5,0,3,1]]]},{"id":"geography_environment","code":"GEOGRAPHY","subdivision":"Geography, Environment & Disaster Management (ভূগোল ও দুর্যোগ)","exams":["46th","45th","44th","43rd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":10,"latest_marks":10,"printed":[12,10,10,10,10,10,0,10,10,10,10],"diffs":[],"rows":[["01","বাংলাদেশ ও আঞ্চলিক ভৌগোলিক অবস্থান, সীমানা, ভূ-রাজনৈতিক গুরুত্ব","Geographical Location, Borders & Geopolitical Importance","Geography & Physical Environment",[2,2,3,3,4,2,0,2,1,1,2]],["02","অঞ্চলভিত্তিক ভৌত পরিবেশ (ভূ-প্রাকৃতিক), সম্পদের বণ্টন ও গুরুত্ব","Regional Physical Environment & Resource Distribution","Geography & Physical Environment",[2,1,2,2,2,1,0,1,2,1,2]],["03","বাংলাদেশের পরিবেশ: প্রকৃতি ও সম্পদ, প্রধান চ্যালেঞ্জসমূহ","Environment of BD: Nature, Resources & Challenges","Environment, Climate Change & Disasters",[2,1,2,1,1,1,0,3,0,2,0]],["04","বাংলাদেশ ও বৈশ্বিক পরিবেশ পরিবর্তন: আবহাওয়া ও জলবায়ু প্রভাব","Climate Change & Sectoral Impact (Local, Regional, Global)","Environment, Climate Change & Disasters",[2,2,1,0,2,2,0,2,5,3,5]],["05","প্রাকৃতিক দুর্যোগ ও ব্যবস্থাপনা: ধরন, প্রকৃতি ও ব্যবস্থাপনা","Natural Disasters & Disaster Management","Environment, Climate Change & Disasters",[4,3,2,4,1,4,0,0,0,1,1]],["06","অন্যান্য (ভূগোল)","Others (Geography)","Environment, Climate Change & Disasters",[0,1,0,0,0,0,0,2,2,2,0]]]},{"id":"general_science","code":"GEN_SCIENCE","subdivision":"General Science (সাধারণ বিজ্ঞান)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":15,"latest_marks":15,"printed":[15,15,15,15,15,15,15,0,15,15,15,15],"diffs":[{"exam":"44th","row_sum":14,"printed_total":15,"delta":-1},{"exam":"43rd","row_sum":13,"printed_total":15,"delta":-2},{"exam":"42nd","row_sum":0,"printed_total":15,"delta":-15},{"exam":"38th","row_sum":16,"printed_total":15,"delta":1},{"exam":"37th","row_sum":14,"printed_total":15,"delta":-1}],"rows":[["01","এটমের গঠন","Atomic Structure (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,2,0,1,0,0,2,0,1,0,0,2]],["02","এসিড, ক্ষার ও লবণ","Acids, Bases & Salts (Physical)","Physical Science (ভৌত বিজ্ঞান)",[1,0,1,0,0,3,0,0,0,0,0,2]],["03","ভৌত রাশি এবং এর পরিমাপ","Physical Quantities & Measurement (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,0,0,0,0,0,0,0,0,1,0,0]],["04","চৌম্বকত্ব, তড়িৎ চৌম্বক, ট্রান্সফরমার","Magnetism, Electromagnetism & Transformer (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,1,0,1,0,0,2,0,0,0,1,0]],["05","আলোর প্রকৃতি ও আলোর যন্ত্রপাতি","Nature of Light & Optical Instruments (Physical)","Physical Science (ভৌত বিজ্ঞান)",[1,0,1,1,0,1,0,0,1,0,0,0]],["06","কার্বনের বহুমুখী ব্যবহার","Versatile Uses of Carbon (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,0,0,0,0,1,0,0,1,0,0,0]],["07","শক্তির উৎস ও ব্যবহার","Sources & Uses of Energy (Physical)","Physical Science (ভৌত বিজ্ঞান)",[1,0,0,1,0,1,1,0,2,1,1,0]],["08","জারণ-বিজারণ ও তড়িৎ কোষ","Oxidation-Reduction & Electric Cells (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,3,0,1,0,0,1,0,0,1,0,0]],["09","তাপ ও তাপগতিবিদ্যা","Heat & Thermodynamics (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,0,1,0,0,0,0,0,0,1,0,1]],["10","তরঙ্গ এবং শব্দ","Waves & Sound (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,1,0,0,0,0,0,0,0,1,0,0]],["11","আধুনিক পদার্থবিজ্ঞান, এক্স-রে, তেজস্ক্রিয়তা","Modern Physics, X-ray & Radioactivity (Physical)","Physical Science (ভৌত বিজ্ঞান)",[3,1,0,0,0,3,1,0,0,0,2,1]],["12","স্থির এবং চল তড়িৎ","Static & Current Electricity (Physical)","Physical Science (ভৌত বিজ্ঞান)",[0,0,2,1,0,2,1,0,0,0,1,1]],["13a","অধাতব পদার্থ","Non-metallic Elements (Physical)","Physical Science (ভৌত বিজ্ঞান)",[1,0,0,0,0,0,0,0,0,0,0,0]],["13b","টিস্যু (কোষ)","Cell & Tissue (Biological)","Biological Science (জীববিজ্ঞান)",[2,0,0,0,0,0,0,0,1,1,0,1]],["14","জীববৈচিত্র্য","Biodiversity (Biological)","Biological Science (জীববিজ্ঞান)",[1,0,0,0,0,0,0,0,0,0,0,1]],["15","ভাইরাস, ব্যাকটেরিয়া","Viruses & Bacteria (Biological)","Biological Science (জীববিজ্ঞান)",[1,1,2,1,0,0,0,0,0,1,1,0]],["16","প্রাণিজগৎ","Animal Kingdom (Biological)","Biological Science (জীববিজ্ঞান)",[0,0,0,0,0,0,0,0,0,1,0,1]],["17","রক্ত ও রক্ত সঞ্চালন, রক্তচাপ","Blood, Circulation & Blood Pressure (Biological)","Biological Science (জীববিজ্ঞান)",[1,1,0,0,0,1,0,0,0,0,1,1]],["18","হৃৎপিণ্ড এবং হৃদরোগ","Heart & Cardiac Diseases (Biological)","Biological Science (জীববিজ্ঞান)",[0,0,0,1,0,1,0,0,0,0,0,1]],["19","স্নায়ু এবং স্নায়ুরোগ","Nervous System & Neurological Diseases (Biological)","Biological Science (জীববিজ্ঞান)",[0,0,0,0,0,0,0,0,0,0,1,0]],["20","খাদ্য ও পুষ্টি, ভিটামিন","Food, Nutrition & Vitamins (Biological)","Biological Science (জীববিজ্ঞান)",[1,1,2,2,0,1,1,0,0,2,2,0]],["21","উদ্ভিদজগৎ","Plant Kingdom (Biological)","Biological Science (জীববিজ্ঞান)",[0,0,1,0,0,0,2,0,1,0,0,0]],["22","মাইক্রোবায়োলজি","Microbiology (Biological)","Biological Science (জীববিজ্ঞান)",[0,0,1,2,0,0,0,0,1,0,1,0]],["23","জেনেটিকস","Genetics (Biological)","Biological Science (জীববিজ্ঞান)",[0,1,0,0,0,0,0,0,0,0,1,1]],["24","আধুনিক কৃষি","Modern Agriculture (Biological)","Biological Science (জীববিজ্ঞান)",[0,0,0,0,0,0,0,0,0,0,0,1]],["25","পৃথিবী সৃষ্টির ইতিহাস","Origin of Earth (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[0,0,0,0,0,0,0,0,1,1,0,0]],["26","বারিমণ্ডল","Hydrosphere (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[0,0,0,1,0,0,2,0,1,0,0,0]],["27","টেকটোনিক প্লেট, সাইক্লোন, সুনামি","Tectonic Plates, Cyclone & Tsunami (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[0,0,0,0,0,0,0,0,0,0,1,0]],["28","রোগের কারণ ও প্রতিকার","Disease Causes & Remedies (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[0,0,1,0,0,0,1,0,1,1,0,0]],["29","মা ও শিশু স্বাস্থ্য","Maternal & Child Health (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[0,0,1,0,0,0,0,0,1,0,0,0]],["30","গ্রিন হাউজ গ্যাস","Greenhouse Gases (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[1,0,0,0,0,0,0,0,1,2,0,0]],["31","বায়ুমণ্ডল","Atmosphere (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[0,1,0,0,0,1,0,0,2,0,1,1]],["32","এপিকালচার","Apiculture (Modern Science)","Modern Science (আধুনিক বিজ্ঞান)",[0,0,0,0,0,0,1,0,1,0,0,0]],["33","বিবিধ (বিজ্ঞান)","Miscellaneous Science","Modern Science (আধুনিক বিজ্ঞান)",[1,2,1,0,0,0,0,0,0,0,1,0]]]},{"id":"computer_ict","code":"ICT","subdivision":"Computer & Information Technology (কম্পিউটার ও তথ্যপ্রযুক্তি)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":15,"latest_marks":15,"printed":[15,15,15,15,0,15,15,1,15,15,15,15],"diffs":[{"exam":"45th","row_sum":19,"printed_total":15,"delta":4},{"exam":"44th","row_sum":18,"printed_total":15,"delta":3},{"exam":"43rd","row_sum":18,"printed_total":15,"delta":3}],"rows":[["01","কম্পিউটার পেরিফেরালস: কী-বোর্ড, মাউস, ওসিআর ইত্যাদি","Computer Peripherals (Keyboard, Mouse, OCR)","Computer Fundamentals & Architecture",[0,0,1,1,0,0,3,0,0,2,2,2]],["02","কম্পিউটারের ইতিহাস","History of Computers","Computer Fundamentals & Architecture",[0,1,0,0,0,0,0,0,0,1,0,1]],["03","অপারেটিং সিস্টেম","Operating Systems","Computer Fundamentals & Architecture",[1,1,1,1,0,1,1,0,1,1,0,0]],["04","কম্পিউটারের অঙ্গসংগঠন: সিপিইউ, এএলইউ, হার্ড ডিস্ক","Computer Architecture (CPU, ALU, Hard Disk)","Computer Fundamentals & Architecture",[3,2,0,1,0,0,1,0,1,2,3,2]],["05","কম্পিউটার প্রোগ্রামিং","Computer Programming","Computer Fundamentals & Architecture",[1,0,1,2,0,2,2,0,0,0,2,2]],["06","কম্পিউটারের নম্বর ব্যবস্থা","Number Systems of Computer","Computer Fundamentals & Architecture",[1,3,1,1,0,3,2,0,4,1,4,0]],["07","কম্পিউটার নেটওয়ার্ক","Computer Networks","IT, Networking, Security & Cloud",[0,3,5,2,0,1,5,0,1,1,3,1]],["08","ই-কমার্স","E-Commerce","IT, Networking, Security & Cloud",[0,0,0,0,0,0,0,0,1,1,0,1]],["09","স্মার্টফোন","Smartphone & Mobile Tech","IT, Networking, Security & Cloud",[0,0,1,0,0,0,1,0,0,1,0,2]],["10","ইন্টারনেট","Internet & Web Protocols","IT, Networking, Security & Cloud",[2,0,0,2,0,3,0,0,2,1,0,1]],["11","কমিউনিকেশন মাধ্যম","Communication Media","IT, Networking, Security & Cloud",[2,0,0,4,0,2,0,0,0,0,0,0]],["12","পূর্ণরূপ","IT Acronyms & Full Forms","IT, Networking, Security & Cloud",[1,0,1,0,0,2,0,0,0,0,0,0]],["13","সাইবার নিরাপত্তা","Cyber Security","IT, Networking, Security & Cloud",[1,3,2,2,0,0,0,0,0,0,0,0]],["14","ক্লাউড","Cloud Computing","IT, Networking, Security & Cloud",[1,1,1,1,0,0,0,0,0,0,0,0]],["15","অন্যান্য (আইসিটি)","Others (ICT)","IT, Networking, Security & Cloud",[2,5,4,1,0,1,0,1,5,4,1,3]]]},{"id":"mathematical_reasoning","code":"MATH","subdivision":"Mathematical Reasoning (গাণিতিক যুক্তি)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":15,"latest_marks":20,"printed":[15,15,15,15,15,15,15,15,15,15,15,15],"diffs":[{"exam":"44th","row_sum":13,"printed_total":15,"delta":-2},{"exam":"43rd","row_sum":14,"printed_total":15,"delta":-1},{"exam":"42nd","row_sum":11,"printed_total":15,"delta":-4},{"exam":"40th","row_sum":14,"printed_total":15,"delta":-1},{"exam":"39th","row_sum":10,"printed_total":15,"delta":-5},{"exam":"38th","row_sum":14,"printed_total":15,"delta":-1},{"exam":"37th","row_sum":14,"printed_total":15,"delta":-1}],"rows":[["01","বাস্তব সংখ্যা","Real Numbers","Arithmetic (পাটিগণিত)",[2,0,1,1,0,1,2,1,0,1,0,0]],["02","ল.সা.গু ও গ.সা.গু","LCM & HCF","Arithmetic (পাটিগণিত)",[1,1,1,1,0,0,1,1,1,0,1,1]],["03","শতকরা","Percentage","Arithmetic (পাটিগণিত)",[0,0,0,1,1,1,0,0,1,0,2,1]],["04","সরল ও যৌগিক মুনাফা","Simple & Compound Interest","Arithmetic (পাটিগণিত)",[1,0,0,1,0,1,1,0,1,1,0,0]],["05","লাভ-ক্ষতি","Profit & Loss","Arithmetic (পাটিগণিত)",[0,1,2,0,1,1,0,2,0,0,0,0]],["06","অনুপাত-সমানুপাত","Ratio & Proportion","Arithmetic (পাটিগণিত)",[1,1,0,0,0,0,1,0,0,1,0,1]],["07","বীজগাণিতিক সূত্রাবলি","Algebraic Formulae","Algebra & Equations (বীজগণিত)",[1,1,0,1,0,1,1,0,1,1,3,1]],["08","বহুপদী উৎপাদক","Polynomial Factorization","Algebra & Equations (বীজগণিত)",[0,0,0,0,0,1,0,0,0,0,0,0]],["09","সরল ও দ্বিপদী সমীকরণ","Linear & Quadratic Equations","Algebra & Equations (বীজগণিত)",[1,1,0,1,0,0,1,0,0,0,0,1]],["10","সরল ও দ্বিপদী অসমতা","Linear & Quadratic Inequalities","Algebra & Equations (বীজগণিত)",[1,0,0,1,1,1,1,0,1,1,0,1]],["11","সরল সহ সমীকরণ","Simultaneous Linear Equations","Algebra & Equations (বীজগণিত)",[0,1,0,0,0,0,0,0,0,0,0,0]],["12","সূচক ও লগারিদম","Exponents & Logarithms","Exponents, Logarithms & Progressions",[2,2,3,2,1,2,2,1,2,1,2,3]],["13","সমান্তর ও গুণোত্তর ধারা","Arithmetic & Geometric Progressions","Exponents, Logarithms & Progressions",[0,1,2,1,1,1,1,1,1,2,1,1]],["14","রেখা, কোণ ও ত্রিভুজ","Lines, Angles & Triangles","Geometry, Mensuration, Set, Comb & Stats",[1,0,1,1,1,1,1,0,3,1,2,0]],["15","চতুর্ভুজসংক্রান্ত উপপাদ্য","Quadrilateral Theorems","Geometry, Mensuration, Set, Comb & Stats",[0,0,0,0,1,0,0,0,0,1,1,0]],["16","পিথাগোরাসের উপপাদ্য","Pythagorean Theorem","Geometry, Mensuration, Set, Comb & Stats",[0,1,0,0,0,0,0,0,0,0,0,0]],["17","বৃত্তসংক্রান্ত উপপাদ্য","Circle Theorems","Geometry, Mensuration, Set, Comb & Stats",[1,1,0,1,1,0,0,0,0,1,0,1]],["18","পরিমিতি: সরলক্ষেত্র ও ঘনবস্তু","Mensuration (Plane & Solid Geometry)","Geometry, Mensuration, Set, Comb & Stats",[1,0,2,0,1,2,0,0,0,0,0,0]],["19","সেট","Set Theory","Geometry, Mensuration, Set, Comb & Stats",[0,1,1,0,0,0,1,1,1,1,1,1]],["20","বিন্যাস","Permutation","Geometry, Mensuration, Set, Comb & Stats",[1,1,0,0,0,0,0,0,0,0,0,1]],["21","সমাবেশ","Combination","Geometry, Mensuration, Set, Comb & Stats",[0,0,0,1,0,1,1,1,1,1,1,1]],["22","পরিসংখ্যান ও সম্ভাব্যতা","Statistics & Probability","Geometry, Mensuration, Set, Comb & Stats",[1,1,0,1,2,1,0,2,1,1,1,1]],["23","ত্রিকোণমিতি","Trigonometry","Geometry, Mensuration, Set, Comb & Stats",[0,1,0,0,0,0,0,0,0,0,0,0]]]},{"id":"mental_ability","code":"MENTAL_ABILITY","subdivision":"Mental Ability (মানসিক দক্ষতা)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":15,"latest_marks":15,"printed":[15,15,15,15,7,15,15,10,15,15,15,15],"diffs":[{"exam":"45th","row_sum":16,"printed_total":15,"delta":1},{"exam":"41st","row_sum":14,"printed_total":15,"delta":-1},{"exam":"39th","row_sum":12,"printed_total":10,"delta":2},{"exam":"37th","row_sum":13,"printed_total":15,"delta":-2},{"exam":"35th","row_sum":14,"printed_total":15,"delta":-1}],"rows":[["01","কোডিং ডিকোডিং","Coding & Decoding","Verbal Logical Reasoning",[1,0,2,3,1,0,4,0,1,1,2,0]],["02","কোনটি ভিন্ন তা বের করা (বেসদৃশ্য)","Odd One Out (Classification)","Verbal Logical Reasoning",[1,1,0,2,0,0,0,0,1,0,0,0]],["03","ছোট বড় নির্ণয়","Comparison & Ranking (Greater/Smaller)","Verbal Logical Reasoning",[0,0,0,0,0,0,0,0,0,0,0,0]],["04","রক্তের সম্পর্ক নির্ণয়","Blood Relations","Verbal Logical Reasoning",[1,0,1,1,0,1,0,0,0,0,0,0]],["05","সাদৃশ্য (Analogy)","Analogy","Verbal Logical Reasoning",[1,0,1,1,1,1,0,0,0,0,0,0]],["06","শূন্যস্থান পূরণ করা","Fill in the Blanks (Verbal)","Verbal Logical Reasoning",[0,0,0,0,0,1,0,1,1,0,0,1]],["07","অসম্ভাব্যতা বিচার","Absurdity / Impossibility Test","Verbal Logical Reasoning",[0,0,0,1,0,0,0,0,0,0,0,0]],["08","সিদ্ধান্ত গ্রহণের সামর্থ্য","Decision Making Ability","Verbal Logical Reasoning",[0,1,0,0,0,0,0,0,0,0,0,1]],["09","বর্ণের ক্রম","Alphabetical Order / Letter Series","Verbal Logical Reasoning",[1,0,1,0,0,0,0,0,0,0,0,0]],["10","সিরিজ সম্পূর্ণকরণ","Number/Letter Series Completion","Numerical Ability",[0,2,2,0,1,0,0,0,1,0,2,2]],["11","চিত্রে যৌক্তিক সংখ্যা বসানো","Missing Number in Figures","Numerical Ability",[1,0,0,1,0,1,0,0,1,1,1,2]],["12","সংখ্যার উপর বিভিন্ন ধাঁধা","Numerical Puzzles","Numerical Ability",[0,2,0,0,0,0,0,2,0,0,1,0]],["13","ঘড়ি সংক্রান্ত সমস্যা","Clock Problems","Problem Solving",[0,0,1,0,0,1,0,1,0,0,0,0]],["14","পঞ্জিকা সংক্রান্ত সমস্যা","Calendar Problems","Problem Solving",[0,0,0,0,0,1,0,0,2,1,0,0]],["15","বিভিন্ন গাণিতিক সমস্যা","Miscellaneous Numerical/Arithmetic Problems","Problem Solving",[5,5,2,2,3,5,1,3,3,3,4,3]],["16","দিক নির্ণয়","Direction Sense","Space Relations",[1,0,0,1,0,1,1,1,1,1,0,0]],["17","সঠিক চিত্র নির্ণয়","Figure Matching / Pattern Completion","Space Relations",[2,0,1,2,1,0,2,0,0,0,0,0]],["18","বিভিন্ন চিত্র নির্ণয়","Figure Counting / Odd Figure","Space Relations",[0,0,2,0,0,0,0,0,0,0,0,2]],["19","আয়নায় শব্দের প্রতিফলন","Mirror & Water Image","Space Relations",[0,1,1,0,0,0,1,1,1,0,3,1]],["20","সারিবদ্ধ থাকার সিরিয়াল বের করা","Queue / Seating Ranking","Space Relations",[0,0,0,0,0,0,0,0,0,0,0,0]],["21","বিভিন্ন যন্ত্রের ব্যবহার","Mechanical Principles & Tools","Mechanical Reasoning",[0,0,0,0,0,0,1,1,1,3,0,0]],["22","ভারসাম্য রক্ষা করা","Lever & Balance Problems","Mechanical Reasoning",[0,1,0,1,0,0,1,0,0,0,1,0]],["23","এলোমেলো অক্ষর থেকে শব্দ তৈরি","Jumbled Letters / Anagram","Spelling, Language & Misc",[0,0,0,0,0,1,0,0,1,0,0,0]],["24","শুদ্ধ বানান (বাংলা এবং ইংরেজি)","Spelling (Bangla & English)","Spelling, Language & Misc",[0,0,0,0,0,1,3,0,0,1,1,2]],["25","সমার্থক ও বিপরীত শব্দ","Synonyms & Antonyms (Bangla)","Spelling, Language & Misc",[0,0,0,0,0,0,0,0,1,1,0,0]],["26","Synonyms & Antonyms","Synonyms & Antonyms (English)","Spelling, Language & Misc",[1,0,0,0,0,0,0,0,0,1,0,0]],["27","মানসিক দক্ষতার বিবিধ","Miscellaneous Mental Ability","Spelling, Language & Misc",[0,3,1,0,0,0,1,2,0,0,0,0]]]},{"id":"ethics_governance","code":"ETHICS","subdivision":"Ethics, Values & Good Governance (নৈতিকতা, মূল্যবোধ ও সুশাসন)","exams":["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"],"legacy_marks":10,"latest_marks":15,"printed":[10,10,10,10,0,10,10,10,10,10,10,10],"diffs":[{"exam":"46th","row_sum":11,"printed_total":10,"delta":1},{"exam":"45th","row_sum":11,"printed_total":10,"delta":1},{"exam":"44th","row_sum":12,"printed_total":10,"delta":2},{"exam":"43rd","row_sum":9,"printed_total":10,"delta":-1},{"exam":"41st","row_sum":8,"printed_total":10,"delta":-2},{"exam":"40th","row_sum":12,"printed_total":10,"delta":2},{"exam":"39th","row_sum":2,"printed_total":10,"delta":-8},{"exam":"38th","row_sum":9,"printed_total":10,"delta":-1},{"exam":"35th","row_sum":11,"printed_total":10,"delta":1}],"rows":[["01","মূল্যবোধ শিক্ষা ও সুশাসনের সংজ্ঞা","Definition of Values Education & Good Governance","Ethics, Values Definitions & Core Concepts",[5,3,4,4,0,3,5,0,2,1,4,3]],["02","মূল্যবোধ শিক্ষার সাথে সুশাসনের সম্পর্ক","Relationship between Values Education & Good Governance","Ethics, Values Definitions & Core Concepts",[0,0,0,0,0,1,0,0,1,1,0,0]],["03","মূল্যবোধ শিক্ষা ও সুশাসনের সাধারণ ধারণা","General Concepts of Values & Good Governance","Ethics, Values Definitions & Core Concepts",[3,2,4,2,0,1,2,0,2,2,0,2]],["04","মূল্যবোধ শিক্ষা ও সুশাসনের গুরুত্ব","Importance of Values Education & Good Governance","Ethics, Values Definitions & Core Concepts",[1,1,0,0,0,1,2,0,1,1,1,3]],["05","জাতীয় উন্নয়নে মূল্যবোধ শিক্ষা ও সুশাসনের প্রভাব","Impact on National Development","Good Governance Pillars, Application & Impact",[1,2,0,1,0,1,1,0,0,1,0,1]],["06","সুশাসন ও মূল্যবোধ শিক্ষার উপাদান","Elements / Pillars of Good Governance & Values","Good Governance Pillars, Application & Impact",[1,2,0,1,0,1,2,0,3,3,3,2]],["07","মূল্যবোধ শিক্ষা ও সুশাসনের উপযোগিতা এবং অভাবজনিত প্রভাব","Utility & Impact of Absence of Values & Governance","Good Governance Pillars, Application & Impact",[0,1,2,1,0,0,0,2,0,1,2,0]],["08","মূল্যবোধ, সুশাসন ও অর্থনীতিতে প্রভাব","Impact on Economy","Good Governance Pillars, Application & Impact",[0,0,1,0,0,0,0,0,0,0,0,0]],["09","আন্তর্জাতিক ক্ষেত্রে সুশাসন নিশ্চিতে বিভিন্ন প্রতিষ্ঠান ও তাদের ভূমিকা","International Institutions Ensuring Good Governance","Good Governance Pillars, Application & Impact",[0,0,1,0,0,0,0,0,0,0,0,0]]]}],"engWriters":[["01","William Shakespeare","Elizabethan / Jacobean",22,[1,1,3,1,0,1,4,1,0,3,2,2],["29th","28th","16th"]],["02","George Bernard Shaw","Modern Period",8,[0,0,1,0,0,1,0,0,1,0,2,1],["12th","12th"]],["03","T. S. Eliot","Modern Period",6,[0,0,1,0,0,1,0,0,0,1,0,1],["17th","13th"]],["04","Ernest Hemingway","Modern (American)",6,[1,0,0,0,0,1,0,0,0,1,0,0],["12th","11th","10th"]],["05","William Wordsworth","Romantic Period",6,[0,1,0,1,0,0,0,0,0,0,3,1],[]],["06","W. B. Yeats","Modern Period",5,[0,0,1,0,0,0,1,0,0,0,2,0],["25th"]],["07","S. T. Coleridge","Romantic Period",4,[0,0,0,0,0,0,0,0,1,1,1,0],["13th"]],["08","Robert Browning","Victorian Period",3,[0,0,0,0,0,0,0,0,0,1,0,0],["17th","11th"]],["09","Charles Dickens","Victorian Period",6,[1,0,0,0,0,1,0,1,0,0,2,0],["29th"]],["10","Thomas Gray","Neoclassical (Age of Sensibility)",2,[0,0,0,0,0,0,0,0,0,0,1,1],[]],["11","Ben Jonson","Jacobean Period",2,[0,0,0,0,0,0,0,0,0,1,0,0],["15th"]],["12","Jonathan Swift","Neoclassical (Augustan)",3,[1,0,0,0,0,0,0,0,1,0,0,0],["12th"]],["13","P. B. Shelley","Romantic Period",4,[0,1,0,1,0,0,0,0,0,1,0,0],["28th"]],["14","Thomas Kyd","Elizabethan Period",1,[0,0,0,0,0,0,0,0,0,1,0,0],[]],["15","E. M. Forster","Modern Period",2,[0,0,0,0,0,1,0,0,0,0,1,0],[]],["16","Thomas Hardy","Victorian Period",2,[0,1,0,0,0,0,0,0,0,0,1,0],[]],["17","Herman Melville","Victorian (American)",1,[0,0,0,1,0,0,0,0,0,0,0,0],[]],["18","Christopher Marlowe","Elizabethan Period",2,[0,0,0,0,0,1,0,0,0,0,0,1],[]],["19","Alexander Pope","Neoclassical (Augustan)",3,[0,0,1,0,0,0,1,0,0,0,0,0],["16th"]],["20","John Keats","Romantic Period",3,[0,0,0,1,0,0,1,0,0,0,0,0],["15th"]],["21","William Blake","Romantic (Pre-Romantic)",2,[0,0,0,1,0,0,0,0,0,0,0,0],["15th"]],["22","D. H. Lawrence","Modern Period",3,[0,0,0,1,0,1,0,0,0,0,0,0],["13th"]],["23","O' Henry","Modern (American)",2,[0,0,0,1,0,0,0,0,0,0,0,0],["13th"]],["24","George Orwell","Modern / Post-Modern",2,[0,1,0,0,0,0,0,0,0,0,0,0],["10th"]],["25","John Donne","Metaphysical (Jacobean)",1,[0,0,0,0,0,0,1,0,0,0,0,0],[]],["26","Emily Bronte","Victorian Period",1,[0,0,0,0,0,0,1,0,0,0,0,0],[]],["27","Lord Byron","Romantic Period",2,[0,1,0,0,0,0,1,0,0,0,0,0],[]],["28","Edward FitzGerald","Victorian Period",1,[0,0,0,0,0,0,1,0,0,0,0,0],[]],["29","Guy de Maupassant","Realist (French)",1,[0,0,0,0,0,0,1,0,0,0,0,0],[]],["30","Alfred Tennyson","Victorian Period",3,[0,1,0,0,0,1,1,0,0,0,0,0],[]],["31","James Joyce","Modern Period",2,[0,1,0,0,0,0,1,0,0,0,0,0],[]],["33","W. M. Thackeray","Victorian Period",1,[0,0,0,0,0,1,0,0,0,0,0,0],[]],["34","Harold Pinter","Post-Modern Period",1,[0,0,0,0,0,1,0,0,0,0,0,0],[]],["35","John Milton","Puritan / Commonwealth",1,[0,0,0,1,0,0,0,0,0,0,0,0],[]],["36","Nobel Laureates","World Literature",1,[0,0,0,0,0,0,0,0,0,0,0,1],[]],["37","Literary Terms","Figures of Speech & Genres",10,[1,1,0,0,0,0,0,0,1,4,1,2],[]],["38","Quotations","Famous Lines & Context",10,[0,0,1,1,0,0,2,0,1,0,3,2],[]]],"banglaSpecial":[["01","বিখ্যাত পত্র-পত্রিকার সম্পাদক ও প্রকাশকাল","Famous Periodicals: Editors & Publication Years",31],["02","ভাষা আন্দোলন সম্পর্কিত সাহিত্য","Language Movement Literature",11],["03","মুক্তিযুদ্ধ ভিত্তিক সাহিত্য","Liberation War Literature",12],["04","উপন্যাস","Novels (Cross-author)",9],["05","নাটক, ছন্দ প্রকরণ","Drama & Prosody/Meter",6],["06","গদ্য, সঙ্গীত","Prose & Music",4],["07","মহাকাব্য, গীতিকবিতা ও সনেট","Epics, Lyrics & Sonnets",4]],"intlClassic":[["01","এশিয়া মহাদেশ","Asia Continent",54],["02","ইউরোপ মহাদেশ","Europe Continent",25],["03","আমেরিকা মহাদেশ","Americas",17],["04","আফ্রিকা মহাদেশ","Africa Continent",1],["05","ওশেনিয়া মহাদেশ","Oceania Continent",1],["06","জাতিসংঘ ব্যতীত অন্যান্য সংস্থা","Non-UN Organizations",63],["07","জাতিপুঞ্জ ও জাতিসংঘ","League of Nations & UN",38],["08","প্রণালী, সীমানা ও বিরোধপূর্ণ অঞ্চল","Straits, Borders & Disputed Territories",34],["09","চুক্তি/প্রটোকল/কনভেনশন","Treaties, Protocols & Conventions",38],["10","সদরদপ্তর বা প্রধান কার্যালয়","Headquarters of Organizations",22],["11","বিখ্যাত বন্দর ও স্থাপনা","Famous Ports & Landmarks",13],["12","যুদ্ধ-বিগ্রহ","Wars & Conflicts",14],["13","রাজধানী","World Capitals",11],["14","ভৌগোলিক উপনাম","Geographical Sobriquets",9],["15","বিভিন্ন পুরস্কার","International Awards (Nobel etc.)",9],["16","শীর্ষ সম্মেলন","Summits (G7, G20, COP, BRICS)",6],["17","আন্তর্জাতিক দিবস","International Days",10],["18","আদিবাসী ও ভাষা","Indigenous Peoples & Languages",6],["19","মুদ্রা","Currencies",6],["20","রিপোর্ট ও সূচক","Global Reports & Indices",7],["21","উপনিবেশ","Colonies & Decolonization",4],["22","আইনসভা","Parliaments of Countries",4],["23","গেরিলা সংগঠন","Guerrilla / Militant Groups",4],["24","বিভিন্ন দেশের পুরাতন নাম","Former Names of Countries",3],["25","খেলাধুলা","International Sports",3],["26","অন্যান্য","Miscellaneous",12]]}</script>
+
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById('bcs-data').textContent);
+  const EXAMS_12 = ["46th","45th","44th","43rd","42nd","41st","40th","39th","38th","37th","36th","35th"];
+  const SPECIAL_SET = new Set(["42nd","39th"]);
+  const ANCIENT_MED_SN = new Set(["01a","01b","02a","02b","03","04","05","06","07","08","09","10","11","12","13"]);
+
+  const state = {
+    distMode: 'latest', // 'latest' | 'legacy' | 'special'
+    activeTab: 'overview', // 'overview' | 'heatmap' | 'writers' | 'pareto' | 'simulator'
+    selectedTableId: 'bangla_grammar',
+    search: '',
+    tierFilter: 'ALL',
+    trendFilter: 'ALL',
+    sortBy: 'gen10',
+    showSpecial: true,
+    showFiltersMobile: false,
+    writerPeriod: 'ALL',
+    writerSearch: '',
+    paretoTableId: 'bangla_grammar',
+    simConfig: {}
+  };
+
+  // Init simulator config
+  RAW.subjects.forEach(s => {
+    state.simConfig[s.code] = { attemptPct: 80, accuracyPct: 78 };
+  });
+
+  // Compute enriched rows per table once
+  const TABLES = RAW.tables.map(t => {
+    const exams = t.exams;
+    const genIdx = [];
+    const e5Idx = [];
+    const r5Idx = [];
+    exams.forEach((ex, i) => {
+      if (!SPECIAL_SET.has(ex)) {
+        genIdx.push(i);
+        const num = parseInt(ex, 10);
+        if (num <= 40) e5Idx.push(i);
+        else r5Idx.push(i);
+      }
+    });
+
+    const subjMeta = RAW.subjects.find(s => s.code === t.code);
+    const totalGen10All = t.rows.reduce((acc, r) => acc + genIdx.reduce((a, idx) => a + r[4][idx], 0), 0);
+
+    // Sub-unit totals for Bangla Lit (Ancient/Med 5 + Modern 10) and Science (5+5+5)
+    const suGen10 = {};
+    t.rows.forEach(r => {
+      const su = r[3];
+      suGen10[su] = (suGen10[su] || 0) + genIdx.reduce((a, idx) => a + r[4][idx], 0);
+    });
+
+    const rows = t.rows.map(r => {
+      const [sn, bn, en, su, vals] = r;
+      const t12 = vals.reduce((a, b) => a + b, 0);
+      const tg10 = genIdx.reduce((a, idx) => a + vals[idx], 0);
+      const gAvg = tg10 / 10;
+      const e5Avg = e5Idx.reduce((a, idx) => a + vals[idx], 0) / e5Idx.length;
+      const r5Avg = r5Idx.reduce((a, idx) => a + vals[idx], 0) / r5Idx.length;
+      const delta = r5Avg - e5Avg;
+      const consistency = genIdx.filter(idx => vals[idx] > 0).length * 10;
+      const sharePct = totalGen10All > 0 ? (tg10 / totalGen10All) * 100 : 0;
+
+      // Latest 50th+ projected marks
+      let projLatest = (sharePct / 100) * t.latest_marks;
+      if (t.id === 'bangla_literature' && suGen10[su] > 0) {
+        const cap = ANCIENT_MED_SN.has(sn) ? 5 : 10;
+        projLatest = (tg10 / suGen10[su]) * cap;
+      } else if (t.id === 'general_science' && suGen10[su] > 0) {
+        projLatest = (tg10 / suGen10[su]) * 5;
+      }
+      const projLegacy = (sharePct / 100) * t.legacy_marks;
+      const specialSubjMarks = subjMeta ? subjMeta.special_marks : 0;
+      const projSpecial = (t.id === 'bangla_grammar' || t.id === 'bangla_literature')
+        ? (sharePct / 100) * 10
+        : (t.id === 'english_language') ? (sharePct / 100) * 10
+        : (sharePct / 100) * specialSubjMarks;
+
+      let trend = 'STEADY';
+      if (tg10 === 0) trend = 'DORMANT';
+      else if (delta >= 0.4) trend = 'SURGING';
+      else if (delta >= 0.15) trend = 'RISING';
+      else if (delta <= -0.4) trend = 'COOLING';
+      else if (delta <= -0.15) trend = 'DECLINING';
+
+      let tier = 'C-Tier Long Tail';
+      if (sharePct >= 8.0 || gAvg >= 1.2 || (consistency >= 80 && gAvg >= 0.8)) tier = 'S-Tier Core';
+      else if (sharePct >= 4.0 || gAvg >= 0.6 || r5Avg >= 0.8) tier = 'A-Tier High Yield';
+      else if (tg10 >= 2) tier = 'B-Tier Selective';
+
+      return {
+        tableId: t.id, code: t.code, subdivision: t.subdivision,
+        sn, bn, en, su, vals, t12, tg10, gAvg, e5Avg, r5Avg, delta, consistency,
+        sharePct, projLatest, projLegacy, projSpecial, trend, tier
+      };
+    });
+
+    const computedTotals = exams.map((_, c) => t.rows.reduce((a, r) => a + r[4][c], 0));
+    const sorted = [...rows].sort((a, b) => b.tg10 - a.tg10 || b.r5Avg - a.r5Avg || b.consistency - a.consistency);
+    let cum = 0, n50 = 0, n80 = 0;
+    const paretoCurve = sorted.map((item, i) => {
+      cum += item.sharePct;
+      if (!n50 && cum >= 50) n50 = i + 1;
+      if (!n80 && cum >= 80) n80 = i + 1;
+      return { rank: i + 1, label: item.bn, share: item.sharePct, cum: Math.min(100, cum) };
+    });
+
+    return { ...t, rows, totalGen10All, computedTotals, n50, n80, paretoCurve };
+  });
+
+  const ALL_ROWS = TABLES.flatMap(t => t.rows);
+
+  function getDistMarks(subj) {
+    if (state.distMode === 'latest') return subj.latest_marks;
+    if (state.distMode === 'legacy') return subj.legacy_marks;
+    return subj.special_marks;
+  }
+
+  function getRowProjected(r) {
+    if (state.distMode === 'latest') return r.projLatest;
+    if (state.distMode === 'legacy') return r.projLegacy;
+    return r.projSpecial;
+  }
+
+  function cellClass(v, isSpec) {
+    let base = 'hm-cell-0';
+    if (v === 1) base = 'hm-cell-1';
+    else if (v === 2) base = 'hm-cell-2';
+    else if (v === 3) base = 'hm-cell-3';
+    else if (v === 4) base = 'hm-cell-4';
+    else if (v >= 5) base = 'hm-cell-5';
+    return base + (isSpec ? ' hm-cell-special' : '');
+  }
+
+  function trendBadge(tr) {
+    const map = {
+      SURGING: 'border-[var(--success)] text-[var(--success)]',
+      RISING: 'border-[var(--chart-1)] text-[var(--chart-1)]',
+      STEADY: 'border-[var(--border)] text-[var(--muted-foreground)]',
+      DECLINING: 'border-[var(--warning)] text-[var(--warning)]',
+      COOLING: 'border-[var(--error)] text-[var(--error)]',
+      DORMANT: 'border-[var(--border)] text-[var(--muted-foreground)] opacity-60'
+    };
+    const arrow = tr === 'SURGING' ? '▲▲' : tr === 'RISING' ? '▲' : tr === 'COOLING' ? '▼▼' : tr === 'DECLINING' ? '▼' : '•';
+    return `<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded border text-xs font-mono ${map[tr] || ''}">${arrow} ${tr}</span>`;
+  }
+
+  function tierBadge(tier) {
+    if (tier.startsWith('S-')) return `<span class="px-1.5 py-0.5 rounded text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">S-Tier</span>`;
+    if (tier.startsWith('A-')) return `<span class="px-1.5 py-0.5 rounded text-xs font-semibold border border-[var(--chart-2)] text-[var(--chart-2)]">A-Tier</span>`;
+    if (tier.startsWith('B-')) return `<span class="px-1.5 py-0.5 rounded text-xs font-medium border border-[var(--border)] text-[var(--foreground)]">B-Tier</span>`;
+    return `<span class="px-1.5 py-0.5 rounded text-xs text-[var(--muted-foreground)] border border-[var(--border)]">C-Tier</span>`;
+  }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  }
+
+  // Render Controls
+  function renderChrome() {
+    const modes = [
+      { id: 'latest', label: 'Latest 50th+ BCS (2026 · 200M)' },
+      { id: 'legacy', label: 'Legacy ≤47th BCS (200M)' },
+      { id: 'special', label: 'Special BCS (100 Gen + 100 Sub)' }
+    ];
+    document.getElementById('dist-switcher').innerHTML = modes.map(m => `
+      <button data-dist="${m.id}" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+        state.distMode === m.id
+          ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+          : 'bg-[var(--content)] text-[var(--foreground)] border-[var(--border)] hover:bg-[var(--accent)]'
+      }">${m.label}</button>
+    `).join('');
+
+    const totalMarks = RAW.subjects.reduce((a, s) => a + getDistMarks(s), 0);
+    const kpis = [
+      {
+        label: state.distMode === 'special' ? 'General Part Marks' : 'Total Exam Marks',
+        val: state.distMode === 'special' ? `${totalMarks} + 100 Subject` : `${totalMarks} MCQs`,
+        sub: '2 Hours · -0.50 Negative/Wrong'
+      },
+      {
+        label: 'Biggest 50th+ Gainers',
+        val: 'Ethics +50% · Math +33%',
+        sub: 'Intl Affairs +25% (20→25)'
+      },
+      {
+        label: 'Reallocated Weight (50th+)',
+        val: '±15 Marks Shifted',
+        sub: 'Bangla/Eng/BD −5 each'
+      },
+      {
+        label: 'Empirical Matrix Audited',
+        val: '260 Topics · 37 Eng Writers',
+        sub: '10 General + 2 Special BCS'
+      }
+    ];
+    document.getElementById('kpi-strip').innerHTML = kpis.map(k => `
+      <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+        <div class="text-xs text-[var(--muted-foreground)]">${k.label}</div>
+        <div class="text-sm sm:text-base font-bold text-[var(--foreground)] mt-0.5">${k.val}</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-0.5">${k.sub}</div>
+      </div>
+    `).join('');
+
+    const tabs = [
+      { id: 'overview', label: 'Marks Distribution & Shift' },
+      { id: 'heatmap', label: 'Interactive Heatmap (35th–46th)' },
+      { id: 'writers', label: 'English Lit & Classic Indices' },
+      { id: 'pareto', label: 'Pareto 80/20 & Momentum' },
+      { id: 'simulator', label: 'Cut-Mark Simulator (-0.50)' }
+    ];
+    document.getElementById('main-tabs').innerHTML = tabs.map(t => `
+      <button data-tab="${t.id}" class="px-3 py-2 rounded-lg text-xs font-semibold border transition-colors ${
+        state.activeTab === t.id
+          ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+          : 'bg-transparent text-[var(--muted-foreground)] border-transparent hover:text-[var(--foreground)] hover:bg-[var(--accent)]'
+      }">${t.label}</button>
+    `).join('');
+  }
+
+  // Tab 1: Marks Distribution & Shift Overview
+  function renderOverview() {
+    const maxMark = Math.max(...RAW.subjects.map(s => Math.max(s.legacy_marks, s.latest_marks)));
+    const cards = RAW.subjects.map(s => {
+      const activeM = getDistMarks(s);
+      const diff = s.change;
+      const pctChg = ((diff / s.legacy_marks) * 100).toFixed(1);
+      const badge = diff > 0
+        ? `<span class="px-1.5 py-0.5 rounded text-xs font-mono font-bold border border-[var(--success)] text-[var(--success)]">+${diff} (+${pctChg}%)</span>`
+        : diff < 0
+        ? `<span class="px-1.5 py-0.5 rounded text-xs font-mono font-bold border border-[var(--error)] text-[var(--error)]">${diff} (${pctChg}%)</span>`
+        : `<span class="px-1.5 py-0.5 rounded text-xs font-mono border border-[var(--border)] text-[var(--muted-foreground)]">Unchanged</span>`;
+
+      const legW = (s.legacy_marks / maxMark) * 100;
+      const latW = (s.latest_marks / maxMark) * 100;
+      const spW = (s.special_marks / maxMark) * 100;
+
+      const linkedTables = TABLES.filter(t => t.code === s.code);
+      const subsHtml = s.subdivisions_latest.map(sd => {
+        const d = sd.latest - sd.legacy;
+        return `<div class="flex items-center justify-between gap-2 text-xs py-1 border-b border-[var(--border)] last:border-b-0">
+          <span class="text-[var(--muted-foreground)] truncate">${esc(sd.name)}</span>
+          <span class="font-mono font-semibold shrink-0">${sd.legacy} → <span class="text-[var(--foreground)]">${sd.latest}</span> ${d !== 0 ? `<span class="${d>0?'text-[var(--success)]':'text-[var(--error)]'}">(${d>0?'+':''}${d.toFixed(1).replace(/\.0$/,'')})</span>` : ''}</span>
+        </div>`;
+      }).join('');
+
+      return `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3 flex flex-col justify-between">
+          <div class="space-y-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <div class="text-xs font-mono text-[var(--muted-foreground)]">${s.code}</div>
+                <h3 class="text-base font-bold text-[var(--foreground)] truncate">${esc(s.name_bn)}</h3>
+                <div class="text-xs text-[var(--muted-foreground)]">${esc(s.name_en)}</div>
+              </div>
+              <div class="text-right shrink-0 space-y-1">
+                <div class="text-xl font-extrabold font-mono text-[var(--primary)]">${activeM}<span class="text-xs font-normal text-[var(--muted-foreground)]"> M</span></div>
+                <div>${badge}</div>
+              </div>
+            </div>
+
+            <!-- Visual Comparison Bars -->
+            <div class="space-y-1.5 pt-1">
+              <div class="flex items-center gap-2 text-xs">
+                <span class="w-16 text-[var(--muted-foreground)] shrink-0">50th+</span>
+                <div class="flex-1 h-2.5 rounded-full bg-[var(--content)] overflow-hidden">
+                  <div class="h-full rounded-full" style="width:${latW}%; background: var(--primary);"></div>
+                </div>
+                <span class="w-7 text-right font-mono font-bold">${s.latest_marks}</span>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="w-16 text-[var(--muted-foreground)] shrink-0">Legacy</span>
+                <div class="flex-1 h-2 rounded-full bg-[var(--content)] overflow-hidden">
+                  <div class="h-full rounded-full" style="width:${legW}%; background: color-mix(in srgb, var(--chart-2) 65%, transparent);"></div>
+                </div>
+                <span class="w-7 text-right font-mono text-[var(--muted-foreground)]">${s.legacy_marks}</span>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="w-16 text-[var(--muted-foreground)] shrink-0">Special</span>
+                <div class="flex-1 h-2 rounded-full bg-[var(--content)] overflow-hidden">
+                  <div class="h-full rounded-full" style="width:${spW}%; background: color-mix(in srgb, var(--chart-4) 70%, transparent);"></div>
+                </div>
+                <span class="w-7 text-right font-mono text-[var(--muted-foreground)]">${s.special_marks}</span>
+              </div>
+            </div>
+
+            <div class="bg-[var(--content)] rounded-xl p-2.5 border border-[var(--border)]">
+              ${subsHtml}
+            </div>
+
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${esc(s.strategy_note)}</p>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5 pt-2 border-t border-[var(--border)]">
+            ${linkedTables.map(lt => `
+              <button data-jump-table="${lt.id}" class="flex-1 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--content)] border border-[var(--border)] hover:bg-[var(--accent)] text-[var(--foreground)] transition-colors">
+                Open Heatmap (${lt.rows.length} Topics) →
+              </button>
+            `).join('')}
+            ${s.code === 'ENGLISH' ? `<button data-jump-writers="1" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--content)] border border-[var(--border)] hover:bg-[var(--accent)] text-[var(--foreground)]">Lit Writers (37) →</button>` : ''}
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    return `
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-2">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-bold">50th+ BCS Strategic Shift Blueprint (200 Marks Total)</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">BPSC shifted 15 marks away from Bangla (−5), English (−5), and Bangladesh Affairs (−5) into Ethics (+5), Math (+5), and International Affairs (+5).</p>
+          </div>
+          <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-[var(--content)] border border-[var(--border)] shrink-0">Click any subject to inspect its Topic Heatmap</span>
+        </div>
+      </section>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${cards}</div>
+    `;
+  }
+
+  // Tab 2: Interactive Heatmap Matrix
+  function renderHeatmap() {
+    const isAll = state.selectedTableId === 'ALL_TOP40';
+    const currentTbl = isAll ? null : TABLES.find(t => t.id === state.selectedTableId) || TABLES[0];
+
+    const pills = [
+      ...TABLES.map(t => ({ id: t.id, label: `${t.subdivision.split('(')[0].trim()} (${state.distMode==='latest'?t.latest_marks:state.distMode==='legacy'?t.legacy_marks:(t.id==='bangla_grammar'||t.id==='bangla_literature'||t.id==='english_language'?10:(RAW.subjects.find(s=>s.code===t.code)?.special_marks||0))}M)` })),
+      { id: 'ALL_TOP40', label: '★ All Subjects Top 40' }
+    ];
+
+    const exams = isAll ? EXAMS_12 : currentTbl.exams;
+    const visibleExams = state.showSpecial ? exams : exams.filter(e => !SPECIAL_SET.has(e));
+
+    let rows = isAll ? [...ALL_ROWS] : [...currentTbl.rows];
+    const q = state.search.trim().toLowerCase();
+    if (q) rows = rows.filter(r => r.bn.toLowerCase().includes(q) || r.en.toLowerCase().includes(q) || r.su.toLowerCase().includes(q));
+    if (state.tierFilter !== 'ALL') rows = rows.filter(r => r.tier.startsWith(state.tierFilter));
+    if (state.trendFilter !== 'ALL') {
+      if (state.trendFilter === 'DOWN') rows = rows.filter(r => r.trend === 'COOLING' || r.trend === 'DECLINING');
+      else rows = rows.filter(r => r.trend === state.trendFilter);
+    }
+
+    rows.sort((a, b) => {
+      if (state.sortBy === 'gen10') return b.tg10 - a.tg10 || b.r5Avg - a.r5Avg;
+      if (state.sortBy === 'proj') return getRowProjected(b) - getRowProjected(a);
+      if (state.sortBy === 'trend') return b.delta - a.delta;
+      if (state.sortBy === 'consistency') return b.consistency - a.consistency || b.tg10 - a.tg10;
+      return String(a.sn).localeCompare(String(b.sn), undefined, { numeric: true });
+    });
+    if (isAll) rows = rows.slice(0, 40);
+
+    const subjHeaderHtml = isAll
+      ? `<div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+           <span class="font-bold text-sm">Cross-Subject Master Heatmap: Top 40 Highest-Yield Topics (200 Marks)</span>
+           <span class="text-[var(--muted-foreground)]">Sorted by ${state.sortBy.toUpperCase()} · Note Geography omits 42nd BCS</span>
+         </div>`
+      : `<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+           <div>
+             <div class="flex flex-wrap items-center gap-2">
+               <h2 class="text-base font-bold">${esc(currentTbl.subdivision)}</h2>
+               <span class="px-2 py-0.5 rounded text-xs font-mono bg-[var(--content)] border border-[var(--border)]">Legacy ${currentTbl.legacy_marks}M → Latest ${currentTbl.latest_marks}M</span>
+             </div>
+             <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
+               Pareto 80/20: Top <strong>${currentTbl.n50}</strong> of ${currentTbl.rows.length} topics = ≥50% marks · Top <strong>${currentTbl.n80}</strong> = ≥80% marks.
+               ${currentTbl.diffs.length ? `Audit diffs in ${currentTbl.diffs.map(d=>`${d.exam} (${d.row_sum} vs ${d.printed_total})`).join(', ')}.` : 'All 12 columns match printed totals 100%.'}
+             </p>
+           </div>
+           <div class="text-xs text-[var(--muted-foreground)] shrink-0">Showing ${rows.length} of ${currentTbl.rows.length} topics</div>
+         </div>`;
+
+    const bodyRowsHtml = rows.map(r => {
+      const tblForRow = TABLES.find(t => t.id === r.tableId);
+      const cells = visibleExams.map(ex => {
+        const idx = tblForRow.exams.indexOf(ex);
+        const val = idx >= 0 ? r.vals[idx] : null;
+        const isSpec = SPECIAL_SET.has(ex);
+        if (val === null) return `<td class="px-1.5 py-2 text-center text-xs text-[var(--muted-foreground)] border-l border-[var(--border)]">—</td>`;
+        return `<td class="px-1.5 py-2 text-center text-xs font-mono border-l border-[var(--border)] cursor-pointer hover:ring-1 hover:ring-[var(--primary)] ${cellClass(val, isSpec)}" data-inspect-row="${r.tableId}::${r.sn}">${val === 0 ? '·' : val}</td>`;
+      }).join('');
+
+      const proj = getRowProjected(r);
+      return `
+        <tr class="border-t border-[var(--border)] hover:bg-[var(--accent)]/40 transition-colors">
+          <td class="sticky-col bg-[var(--card)] px-2.5 py-2 border-r border-[var(--border)] min-w-[210px] max-w-[270px] cursor-pointer" data-inspect-row="${r.tableId}::${r.sn}">
+            <div class="flex items-start gap-1.5">
+              <span class="text-xs font-mono text-[var(--muted-foreground)] shrink-0">${esc(r.sn)}</span>
+              <div class="min-w-0">
+                <div class="text-xs font-semibold text-[var(--foreground)] truncate" title="${esc(r.bn)}">${esc(r.bn)}</div>
+                <div class="text-xs text-[var(--muted-foreground)] truncate" title="${esc(r.en)}">${isAll ? `[${r.code}] ` : ''}${esc(r.en)}</div>
+              </div>
+            </div>
+          </td>
+          ${cells}
+          <td class="px-2 py-2 text-center font-mono text-xs font-bold border-l border-[var(--border)]">${r.tg10}</td>
+          <td class="px-2 py-2 text-center font-mono text-xs border-l border-[var(--border)]">${r.consistency}%</td>
+          <td class="px-2 py-2 text-center border-l border-[var(--border)] whitespace-nowrap">${trendBadge(r.trend)}</td>
+          <td class="px-2 py-2 text-right font-mono text-xs font-bold text-[var(--primary)] border-l border-[var(--border)]">${proj.toFixed(2)}</td>
+          <td class="px-2 py-2 text-center border-l border-[var(--border)] whitespace-nowrap">${tierBadge(r.tier)}</td>
+        </tr>
+      `;
+    }).join('');
+
+    let footerTotalsHtml = '';
+    if (!isAll && currentTbl) {
+      const compCells = visibleExams.map(ex => {
+        const idx = currentTbl.exams.indexOf(ex);
+        return `<td class="px-1.5 py-2 text-center font-mono text-xs font-bold border-l border-[var(--border)]">${currentTbl.computedTotals[idx]}</td>`;
+      }).join('');
+      const prntCells = visibleExams.map(ex => {
+        const idx = currentTbl.exams.indexOf(ex);
+        const comp = currentTbl.computedTotals[idx];
+        const prnt = currentTbl.printed[idx];
+        const mismatch = comp !== prnt;
+        return `<td class="px-1.5 py-2 text-center font-mono text-xs border-l border-[var(--border)] ${mismatch ? 'text-[var(--warning)] font-bold' : 'text-[var(--muted-foreground)]'}">${prnt}</td>`;
+      }).join('');
+      footerTotalsHtml = `
+        <tfoot class="bg-[var(--content)] border-t-2 border-[var(--border)]">
+          <tr>
+            <td class="sticky-col bg-[var(--content)] px-2.5 py-2 text-xs font-bold border-r border-[var(--border)]">Computed Row Sum</td>
+            ${compCells}
+            <td class="px-2 py-2 text-center font-mono text-xs font-bold border-l border-[var(--border)]">${currentTbl.totalGen10All}</td>
+            <td colspan="4" class="px-2 py-2 text-xs text-[var(--muted-foreground)] border-l border-[var(--border)]">Gen-10 Avg Base</td>
+          </tr>
+          <tr>
+            <td class="sticky-col bg-[var(--content)] px-2.5 py-1.5 text-xs text-[var(--muted-foreground)] border-r border-[var(--border)]">Printed Digest Total</td>
+            ${prntCells}
+            <td colspan="5" class="px-2 py-1.5 text-xs text-[var(--muted-foreground)] border-l border-[var(--border)]">Highlighted = Printed vs Row-Sum Audit Variance</td>
+          </tr>
+        </tfoot>
+      `;
+    }
+
+    return `
+      <!-- Subject Pills -->
+      <div class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1 hm-scroll">
+        ${pills.map(p => `
+          <button data-subj-pill="${p.id}" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+            state.selectedTableId === p.id
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+              : 'bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] hover:bg-[var(--accent)]'
+          }">${esc(p.label)}</button>
+        `).join('')}
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 space-y-3">
+        ${subjHeaderHtml}
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--border)]">
+          <div class="flex items-center gap-2 flex-1 min-w-[200px]">
+            <input id="hm-search" type="text" value="${esc(state.search)}" placeholder="Search topic (বাংলা or English)..." class="w-full sm:w-64 px-3 py-1.5 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]" />
+            <button id="toggle-mobile-filters" class="sm:hidden px-2.5 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)]">Filters</button>
+          </div>
+          <div class="${state.showFiltersMobile ? 'flex' : 'hidden'} sm:flex flex-wrap items-center gap-2 w-full sm:w-auto">
+            <select id="hm-tier" class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]">
+              <option value="ALL" ${state.tierFilter==='ALL'?'selected':''}>All Tiers</option>
+              <option value="S-" ${state.tierFilter==='S-'?'selected':''}>S-Tier Core</option>
+              <option value="A-" ${state.tierFilter==='A-'?'selected':''}>A-Tier High Yield</option>
+              <option value="B-" ${state.tierFilter==='B-'?'selected':''}>B-Tier Selective</option>
+              <option value="C-" ${state.tierFilter==='C-'?'selected':''}>C-Tier Long Tail</option>
+            </select>
+            <select id="hm-trend" class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]">
+              <option value="ALL" ${state.trendFilter==='ALL'?'selected':''}>All Trends</option>
+              <option value="SURGING" ${state.trendFilter==='SURGING'?'selected':''}>▲▲ Surging</option>
+              <option value="RISING" ${state.trendFilter==='RISING'?'selected':''}>▲ Rising</option>
+              <option value="STEADY" ${state.trendFilter==='STEADY'?'selected':''}>• Steady</option>
+              <option value="DOWN" ${state.trendFilter==='DOWN'?'selected':''}>▼ Cooling / Declining</option>
+            </select>
+            <select id="hm-sort" class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]">
+              <option value="gen10" ${state.sortBy==='gen10'?'selected':''}>Sort: Gen-10 Total</option>
+              <option value="proj" ${state.sortBy==='proj'?'selected':''}>Sort: Projected Marks</option>
+              <option value="trend" ${state.sortBy==='trend'?'selected':''}>Sort: Trend Momentum</option>
+              <option value="consistency" ${state.sortBy==='consistency'?'selected':''}>Sort: Consistency %</option>
+              <option value="sn" ${state.sortBy==='sn'?'selected':''}>Sort: Syllabus Order</option>
+            </select>
+            <label class="inline-flex items-center gap-1.5 text-xs text-[var(--muted-foreground)] cursor-pointer select-none">
+              <input id="hm-special" type="checkbox" ${state.showSpecial?'checked':''} class="accent-[var(--primary)]" />
+              Show Special (39th/42nd)
+            </label>
+          </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-foreground)]">
+          <span>Heat Intensity:</span>
+          <span class="px-2 py-0.5 rounded border border-[var(--border)] hm-cell-0">0</span>
+          <span class="px-2 py-0.5 rounded border border-[var(--border)] hm-cell-1">1</span>
+          <span class="px-2 py-0.5 rounded border border-[var(--border)] hm-cell-2">2</span>
+          <span class="px-2 py-0.5 rounded border border-[var(--border)] hm-cell-3">3</span>
+          <span class="px-2 py-0.5 rounded border border-[var(--border)] hm-cell-4">4</span>
+          <span class="px-2 py-0.5 rounded border border-[var(--border)] hm-cell-5">5+</span>
+          <span class="px-2 py-0.5 rounded border border-[var(--border)] hm-cell-special">Striped = Special BCS</span>
+          <span class="ml-auto">Click any row for full Topic Inspector</span>
+        </div>
+      </div>
+
+      <!-- Heatmap Table -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden">
+        <div class="overflow-x-auto hm-scroll">
+          <table class="w-full border-collapse text-left">
+            <thead class="bg-[var(--content)] text-xs font-mono text-[var(--muted-foreground)]">
+              <tr>
+                <th class="sticky-col bg-[var(--content)] px-2.5 py-2.5 border-r border-[var(--border)]">Topic (বাংলা / English)</th>
+                ${visibleExams.map(ex => `<th class="px-1.5 py-2.5 text-center border-l border-[var(--border)] ${SPECIAL_SET.has(ex)?'italic':''}">${ex}${SPECIAL_SET.has(ex)?'*':''}</th>`).join('')}
+                <th class="px-2 py-2.5 text-center border-l border-[var(--border)]">Gen10</th>
+                <th class="px-2 py-2.5 text-center border-l border-[var(--border)]">Cons%</th>
+                <th class="px-2 py-2.5 text-center border-l border-[var(--border)]">Trend</th>
+                <th class="px-2 py-2.5 text-right border-l border-[var(--border)]">Est. Marks</th>
+                <th class="px-2 py-2.5 text-center border-l border-[var(--border)]">Tier</th>
+              </tr>
+            </thead>
+            <tbody>${bodyRowsHtml || `<tr><td colspan="20" class="p-6 text-center text-xs text-[var(--muted-foreground)]">No topics match your filters.</td></tr>`}</tbody>
+            ${footerTotalsHtml}
+          </table>
+        </div>
+      </div>
+    `;
+  }
+
+  // Tab 3: English Literature Writers & Special Indices
+  function renderWritersTab() {
+    const periods = ['ALL', ...Array.from(new Set(RAW.engWriters.map(w => w[2])))];
+    let writers = [...RAW.engWriters];
+    if (state.writerPeriod !== 'ALL') writers = writers.filter(w => w[2] === state.writerPeriod);
+    const q = state.writerSearch.trim().toLowerCase();
+    if (q) writers = writers.filter(w => w[1].toLowerCase().includes(q) || w[2].toLowerCase().includes(q));
+    writers.sort((a, b) => b[3] - a[3]);
+
+    const rowsHtml = writers.map(w => {
+      const [sn, name, period, tot, vals, earlyHits] = w;
+      const gen10 = vals.filter((_, i) => !SPECIAL_SET.has(EXAMS_12[i])).reduce((a,b)=>a+b,0);
+      return `
+        <tr class="border-t border-[var(--border)]">
+          <td class="sticky-col bg-[var(--card)] px-2.5 py-2 border-r border-[var(--border)] min-w-[190px]">
+            <div class="text-xs font-bold text-[var(--foreground)]">${esc(sn)}. ${esc(name)}</div>
+            <div class="text-xs text-[var(--muted-foreground)]">${esc(period)}</div>
+          </td>
+          ${vals.map((v, i) => `<td class="px-1.5 py-2 text-center font-mono text-xs border-l border-[var(--border)] ${cellClass(v, SPECIAL_SET.has(EXAMS_12[i]))}">${v || '·'}</td>`).join('')}
+          <td class="px-2 py-2 text-center font-mono text-xs font-bold border-l border-[var(--border)]">${gen10}</td>
+          <td class="px-2 py-2 text-center font-mono text-xs font-bold text-[var(--primary)] border-l border-[var(--border)]">${tot}</td>
+          <td class="px-2 py-2 text-xs text-[var(--muted-foreground)] border-l border-[var(--border)] whitespace-nowrap">${earlyHits.length ? earlyHits.join(', ') : '—'}</td>
+        </tr>
+      `;
+    }).join('');
+
+    const maxBanglaSp = Math.max(...RAW.banglaSpecial.map(x => x[3]));
+    const maxIntlCl = Math.max(...RAW.intlClassic.map(x => x[3]));
+
+    return `
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-bold">English Literature (15 Marks = 50% of English in 50th+ BCS) — Writer Heatmap</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Deduplicated 10th–46th BCS writer frequency matrix (Shakespeare = 22, Literary Terms = 10, Quotations = 10, G.B. Shaw = 8).</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <input id="wr-search" type="text" value="${esc(state.writerSearch)}" placeholder="Search writer..." class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)]" />
+            <select id="wr-period" class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)]">
+              ${periods.map(p => `<option value="${esc(p)}" ${state.writerPeriod===p?'selected':''}>${p==='ALL'?'All Literary Periods':esc(p)}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        <div class="overflow-x-auto hm-scroll border border-[var(--border)] rounded-xl">
+          <table class="w-full border-collapse text-left">
+            <thead class="bg-[var(--content)] text-xs font-mono text-[var(--muted-foreground)]">
+              <tr>
+                <th class="sticky-col bg-[var(--content)] px-2.5 py-2 border-r border-[var(--border)]">Writer / Category</th>
+                ${EXAMS_12.map(e => `<th class="px-1.5 py-2 text-center border-l border-[var(--border)]">${e}</th>`).join('')}
+                <th class="px-2 py-2 text-center border-l border-[var(--border)]">Gen10</th>
+                <th class="px-2 py-2 text-center border-l border-[var(--border)]">10–46th</th>
+                <th class="px-2 py-2 border-l border-[var(--border)]">Earlier (&lt;35th)</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3">
+          <h3 class="text-base font-bold">Bangla Literature Cross-Topic Focus (10th–46th)</h3>
+          <div class="space-y-2">
+            ${RAW.banglaSpecial.map(x => `
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs gap-2">
+                  <span class="font-medium truncate">${esc(x[1])} <span class="text-[var(--muted-foreground)]">(${esc(x[2])})</span></span>
+                  <span class="font-mono font-bold shrink-0">${x[3]}×</span>
+                </div>
+                <div class="h-2 rounded-full bg-[var(--content)] overflow-hidden">
+                  <div class="h-full rounded-full" style="width:${(x[3]/maxBanglaSp)*100}%; background: var(--chart-3);"></div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3">
+          <h3 class="text-base font-bold">International Affairs Classic 26-Topic Cumulative Hits</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${[...RAW.intlClassic].sort((a,b)=>b[3]-a[3]).map(x => `
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs gap-2">
+                  <span class="truncate">${esc(x[1])}</span>
+                  <span class="font-mono font-bold shrink-0">${x[3]}</span>
+                </div>
+                <div class="h-1.5 rounded-full bg-[var(--content)] overflow-hidden">
+                  <div class="h-full rounded-full" style="width:${(x[3]/maxIntlCl)*100}%; background: var(--chart-1);"></div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  // Tab 4: Pareto 80/20 & Momentum Radar
+  function renderParetoTab() {
+    const t = TABLES.find(x => x.id === state.paretoTableId) || TABLES[0];
+    const pts = t.paretoCurve;
+    const W = 640, H = 220, PAD_L = 42, PAD_R = 18, PAD_T = 18, PAD_B = 34;
+    const plotW = W - PAD_L - PAD_R;
+    const plotH = H - PAD_T - PAD_B;
+    const n = pts.length;
+    const coords = pts.map((p, i) => {
+      const x = PAD_L + ((i + 1) / n) * plotW;
+      const y = PAD_T + (1 - p.cum / 100) * plotH;
+      return { x, y, ...p };
+    });
+    const pathD = `M ${PAD_L} ${PAD_T + plotH} ` + coords.map(c => `L ${c.x.toFixed(1)} ${c.y.toFixed(1)}`).join(' ');
+    const areaD = pathD + ` L ${(PAD_L + plotW).toFixed(1)} ${(PAD_T + plotH).toFixed(1)} Z`;
+    const y80 = PAD_T + 0.2 * plotH;
+    const y50 = PAD_T + 0.5 * plotH;
+
+    const surging = [...ALL_ROWS].filter(r => r.tg10 >= 4).sort((a,b) => b.delta - a.delta).slice(0, 12);
+    const cooling = [...ALL_ROWS].filter(r => r.tg10 >= 4).sort((a,b) => a.delta - b.delta).slice(0, 12);
+
+    return `
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-bold">Pareto 80/20 Concentration Curve</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Top <strong>${t.n50}</strong> topics yield 50% of marks; top <strong>${t.n80}</strong> of ${n} topics yield 80% of marks.</p>
+          </div>
+          <select id="pareto-sel" class="px-3 py-1.5 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)]">
+            ${TABLES.map(x => `<option value="${x.id}" ${x.id===t.id?'selected':''}>${esc(x.subdivision)} (80% in ${x.n80}/${x.rows.length})</option>`).join('')}
+          </select>
+        </div>
+
+        <div class="overflow-x-auto hm-scroll">
+          <svg viewBox="0 0 ${W} ${H}" class="w-full min-w-[460px] max-h-[260px]">
+            <line x1="${PAD_L}" y1="${y80}" x2="${W-PAD_R}" y2="${y80}" stroke="var(--success)" stroke-dasharray="4 4" stroke-width="1" />
+            <text x="${PAD_L+4}" y="${y80-4}" fill="var(--success)" font-size="12">80% Threshold (Top ${t.n80} topics)</text>
+            <line x1="${PAD_L}" y1="${y50}" x2="${W-PAD_R}" y2="${y50}" stroke="var(--warning)" stroke-dasharray="4 4" stroke-width="1" />
+            <text x="${PAD_L+4}" y="${y50-4}" fill="var(--warning)" font-size="12">50% Threshold (Top ${t.n50} topics)</text>
+            <path d="${areaD}" fill="color-mix(in srgb, var(--primary) 16%, transparent)" />
+            <path d="${pathD}" fill="none" stroke="var(--primary)" stroke-width="2.5" />
+            ${coords.map(c => `<circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="3" fill="var(--primary)"><title>#${c.rank} ${esc(c.label)}: ${c.cum.toFixed(1)}%</title></circle>`).join('')}
+            <line x1="${PAD_L}" y1="${PAD_T}" x2="${PAD_L}" y2="${PAD_T+plotH}" stroke="var(--border)" />
+            <line x1="${PAD_L}" y1="${PAD_T+plotH}" x2="${W-PAD_R}" y2="${PAD_T+plotH}" stroke="var(--border)" />
+            <text x="6" y="${PAD_T+10}" fill="var(--muted-foreground)" font-size="12">100%</text>
+            <text x="16" y="${PAD_T+plotH}" fill="var(--muted-foreground)" font-size="12">0%</text>
+            <text x="${PAD_L}" y="${H-8}" fill="var(--muted-foreground)" font-size="12">Rank 1</text>
+            <text x="${W-PAD_R-54}" y="${H-8}" fill="var(--muted-foreground)" font-size="12">Rank ${n}</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-2.5">
+          <h3 class="text-base font-bold text-[var(--success)]">▲▲ Top 12 Rising / Surging Topics (41st–46th vs 35th–40th)</h3>
+          <div class="space-y-1.5">
+            ${surging.map(r => `
+              <div class="p-2.5 rounded-xl bg-[var(--content)] border border-[var(--border)] flex items-center justify-between gap-2 cursor-pointer hover:bg-[var(--accent)]" data-inspect-row="${r.tableId}::${r.sn}">
+                <div class="min-w-0">
+                  <div class="text-xs font-semibold truncate">${esc(r.bn)}</div>
+                  <div class="text-xs text-[var(--muted-foreground)] truncate">${r.code} · ${r.e5Avg.toFixed(1)} → ${r.r5Avg.toFixed(1)} Q/exam</div>
+                </div>
+                <span class="font-mono text-xs font-bold text-[var(--success)] shrink-0">+${r.delta.toFixed(1)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-2.5">
+          <h3 class="text-base font-bold text-[var(--error)]">▼▼ Top 12 Cooling Topics (41st–46th vs 35th–40th)</h3>
+          <div class="space-y-1.5">
+            ${cooling.map(r => `
+              <div class="p-2.5 rounded-xl bg-[var(--content)] border border-[var(--border)] flex items-center justify-between gap-2 cursor-pointer hover:bg-[var(--accent)]" data-inspect-row="${r.tableId}::${r.sn}">
+                <div class="min-w-0">
+                  <div class="text-xs font-semibold truncate">${esc(r.bn)}</div>
+                  <div class="text-xs text-[var(--muted-foreground)] truncate">${r.code} · ${r.e5Avg.toFixed(1)} → ${r.r5Avg.toFixed(1)} Q/exam</div>
+                </div>
+                <span class="font-mono text-xs font-bold text-[var(--error)] shrink-0">${r.delta.toFixed(1)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  // Tab 5: Cut-Mark & Negative-Marking (-0.50) Simulator
+  function renderSimulatorTab() {
+    let totalMax = 0, totalAttempt = 0, totalCorrect = 0, totalWrong = 0;
+    const rows = RAW.subjects.map(s => {
+      const m = getDistMarks(s);
+      const cfg = state.simConfig[s.code];
+      const att = m * (cfg.attemptPct / 100);
+      const cor = att * (cfg.accuracyPct / 100);
+      const wrg = att - cor;
+      const net = cor - wrg * 0.5;
+      totalMax += m; totalAttempt += att; totalCorrect += cor; totalWrong += wrg;
+      return { s, m, cfg, att, cor, wrg, net };
+    });
+    const penalty = totalWrong * 0.5;
+    const netTotal = totalCorrect - penalty;
+    const cutThreshold = state.distMode === 'special' ? 60 : 115;
+    let verdict = 'High Risk — Boost Accuracy or Math/Mental Ability';
+    let vCol = 'var(--error)';
+    if (netTotal >= cutThreshold + 12) { verdict = 'Top Cadre Safe Bracket'; vCol = 'var(--success)'; }
+    else if (netTotal >= cutThreshold) { verdict = 'Safe Preliminary Pass Zone'; vCol = 'var(--chart-1)'; }
+    else if (netTotal >= cutThreshold - 10) { verdict = 'Borderline Cut-Mark Zone'; vCol = 'var(--warning)'; }
+
+    return `
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold">Interactive Target Score &amp; Negative-Marking (-0.50) Simulator</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Calibrated to active distribution (${state.distMode==='latest'?'50th+ 200M':state.distMode==='legacy'?'Legacy 200M':'Special 100M General'}). Tune Attempt % and Accuracy % per subject.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button data-preset="safe" class="px-2.5 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)]">Safe Balanced</button>
+            <button data-preset="quant" class="px-2.5 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)]">Math/Science Heavy</button>
+            <button data-preset="arts" class="px-2.5 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)]">GK/Literature Heavy</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">Net Score</div>
+            <div class="text-xl font-extrabold font-mono" style="color:${vCol}">${netTotal.toFixed(1)} <span class="text-xs font-normal text-[var(--muted-foreground)]">/ ${totalMax}</span></div>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">Attempted</div>
+            <div class="text-xl font-bold font-mono">${totalAttempt.toFixed(0)}</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">Correct</div>
+            <div class="text-xl font-bold font-mono text-[var(--success)]">${totalCorrect.toFixed(1)}</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">Penalty (-0.50)</div>
+            <div class="text-xl font-bold font-mono text-[var(--error)]">-${penalty.toFixed(1)}</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] col-span-2 sm:col-span-1">
+            <div class="text-xs text-[var(--muted-foreground)]">Readiness Verdict</div>
+            <div class="text-xs font-bold mt-1" style="color:${vCol}">${verdict}</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          ${rows.map(({ s, m, cfg, net }) => `
+            <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] space-y-2 ${m===0?'opacity-50':''}">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold">${esc(s.name_bn)} (${m}M)</span>
+                <span class="font-mono text-xs font-bold text-[var(--primary)]">Net: ${net.toFixed(1)} / ${m}</span>
+              </div>
+              <div class="grid grid-cols-2 gap-3 text-xs">
+                <label class="space-y-1">
+                  <div class="flex justify-between text-[var(--muted-foreground)]"><span>Attempt</span><span class="font-mono">${cfg.attemptPct}%</span></div>
+                  <input type="range" min="0" max="100" step="5" value="${cfg.attemptPct}" data-sim-att="${s.code}" ${m===0?'disabled':''} class="w-full accent-[var(--primary)]" />
+                </label>
+                <label class="space-y-1">
+                  <div class="flex justify-between text-[var(--muted-foreground)]"><span>Accuracy</span><span class="font-mono">${cfg.accuracyPct}%</span></div>
+                  <input type="range" min="25" max="100" step="1" value="${cfg.accuracyPct}" data-sim-acc="${s.code}" ${m===0?'disabled':''} class="w-full accent-[var(--success)]" />
+                </label>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // Modal Inspector
+  function openModal(key) {
+    const [tid, sn] = key.split('::');
+    const tbl = TABLES.find(t => t.id === tid);
+    const r = tbl?.rows.find(x => x.sn === sn);
+    if (!r) return;
+
+    document.getElementById('modal-title-area').innerHTML = `
+      <div class="text-xs font-mono text-[var(--muted-foreground)]">${esc(tbl.subdivision)} · SN ${esc(r.sn)}</div>
+      <h3 class="text-base sm:text-lg font-bold text-[var(--foreground)] mt-0.5">${esc(r.bn)}</h3>
+      <div class="text-xs text-[var(--muted-foreground)]">${esc(r.en)}</div>
+    `;
+
+    const maxV = Math.max(1, ...r.vals);
+    const barsHtml = tbl.exams.map((ex, i) => {
+      const v = r.vals[i];
+      const isSp = SPECIAL_SET.has(ex);
+      const h = (v / maxV) * 70;
+      return `
+        <div class="flex flex-col items-center gap-1 min-w-[32px]">
+          <span class="font-mono text-xs font-bold">${v}</span>
+          <div class="w-5 h-[72px] rounded bg-[var(--content)] border border-[var(--border)] flex items-end overflow-hidden">
+            <div class="w-full rounded-t" style="height:${h}px; background:${isSp?'var(--muted-foreground)':'var(--primary)'};"></div>
+          </div>
+          <span class="font-mono text-xs text-[var(--muted-foreground)]">${ex}${isSp?'*':''}</span>
+        </div>
+      `;
+    }).join('');
+
+    document.getElementById('modal-body').innerHTML = `
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+        <div class="p-2.5 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Gen-10 Total</div>
+          <div class="text-base font-bold font-mono">${r.tg10} Qs (${r.sharePct.toFixed(1)}%)</div>
+        </div>
+        <div class="p-2.5 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Consistency</div>
+          <div class="text-base font-bold font-mono">${r.consistency}% (${r.consistency/10}/10)</div>
+        </div>
+        <div class="p-2.5 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Era Momentum</div>
+          <div class="text-sm font-bold font-mono">${r.e5Avg.toFixed(1)} → ${r.r5Avg.toFixed(1)}</div>
+        </div>
+        <div class="p-2.5 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Priority Tier</div>
+          <div class="mt-0.5">${tierBadge(r.tier)}</div>
+        </div>
+      </div>
+
+      <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] space-y-2">
+        <div class="text-xs font-semibold">Projected Marks Across Distributions</div>
+        <div class="grid grid-cols-3 gap-2 text-xs">
+          <div class="p-2 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Latest 50th+</div>
+            <div class="font-mono font-bold text-sm text-[var(--primary)]">${r.projLatest.toFixed(2)} M</div>
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Legacy ≤47th</div>
+            <div class="font-mono font-bold text-sm">${r.projLegacy.toFixed(2)} M</div>
+          </div>
+          <div class="p-2 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Special BCS</div>
+            <div class="font-mono font-bold text-sm">${r.projSpecial.toFixed(2)} M</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-2">
+        <div class="text-xs font-semibold">Exam-by-Exam Timeline (* = Special BCS)</div>
+        <div class="flex items-end gap-1.5 overflow-x-auto pb-1 hm-scroll">${barsHtml}</div>
+      </div>
+    `;
+    document.getElementById('detail-modal').classList.remove('hidden');
+  }
+
+  function renderMain() {
+    renderChrome();
+    const el = document.getElementById('tab-content');
+    if (state.activeTab === 'overview') el.innerHTML = renderOverview();
+    else if (state.activeTab === 'heatmap') el.innerHTML = renderHeatmap();
+    else if (state.activeTab === 'writers') el.innerHTML = renderWritersTab();
+    else if (state.activeTab === 'pareto') el.innerHTML = renderParetoTab();
+    else el.innerHTML = renderSimulatorTab();
+    bindEvents();
+  }
+
+  function bindEvents() {
+    document.querySelectorAll('[data-dist]').forEach(b => b.onclick = () => { state.distMode = b.dataset.dist; renderMain(); });
+    document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { state.activeTab = b.dataset.tab; renderMain(); });
+    document.querySelectorAll('[data-jump-table]').forEach(b => b.onclick = () => { state.selectedTableId = b.dataset.jumpTable; state.activeTab = 'heatmap'; renderMain(); });
+    document.querySelectorAll('[data-jump-writers]').forEach(b => b.onclick = () => { state.activeTab = 'writers'; renderMain(); });
+    document.querySelectorAll('[data-subj-pill]').forEach(b => b.onclick = () => { state.selectedTableId = b.dataset.subjPill; renderMain(); });
+    document.querySelectorAll('[data-inspect-row]').forEach(el => el.onclick = () => openModal(el.dataset.inspectRow));
+
+    const srch = document.getElementById('hm-search');
+    if (srch) srch.oninput = e => { state.search = e.target.value; const pos = e.target.selectionStart; renderMain(); const ns = document.getElementById('hm-search'); if (ns) { ns.focus(); ns.setSelectionRange(pos, pos); } };
+    const tmf = document.getElementById('toggle-mobile-filters');
+    if (tmf) tmf.onclick = () => { state.showFiltersMobile = !state.showFiltersMobile; renderMain(); };
+    const tf = document.getElementById('hm-tier');
+    if (tf) tf.onchange = e => { state.tierFilter = e.target.value; renderMain(); };
+    const trf = document.getElementById('hm-trend');
+    if (trf) trf.onchange = e => { state.trendFilter = e.target.value; renderMain(); };
+    const sf = document.getElementById('hm-sort');
+    if (sf) sf.onchange = e => { state.sortBy = e.target.value; renderMain(); };
+    const sp = document.getElementById('hm-special');
+    if (sp) sp.onchange = e => { state.showSpecial = e.target.checked; renderMain(); };
+
+    const wrs = document.getElementById('wr-search');
+    if (wrs) wrs.oninput = e => { state.writerSearch = e.target.value; const pos = e.target.selectionStart; renderMain(); const nw = document.getElementById('wr-search'); if (nw) { nw.focus(); nw.setSelectionRange(pos, pos); } };
+    const wrp = document.getElementById('wr-period');
+    if (wrp) wrp.onchange = e => { state.writerPeriod = e.target.value; renderMain(); };
+    const ps = document.getElementById('pareto-sel');
+    if (ps) ps.onchange = e => { state.paretoTableId = e.target.value; renderMain(); };
+
+    document.querySelectorAll('[data-sim-att]').forEach(inp => inp.oninput = e => { state.simConfig[inp.dataset.simAtt].attemptPct = +e.target.value; renderMain(); });
+    document.querySelectorAll('[data-sim-acc]').forEach(inp => inp.oninput = e => { state.simConfig[inp.dataset.simAcc].accuracyPct = +e.target.value; renderMain(); });
+    document.querySelectorAll('[data-preset]').forEach(btn => btn.onclick = () => {
+      const p = btn.dataset.preset;
+      RAW.subjects.forEach(s => {
+        if (p === 'safe') state.simConfig[s.code] = { attemptPct: 80, accuracyPct: 78 };
+        else if (p === 'quant') state.simConfig[s.code] = { attemptPct: ['MATH','MENTAL_ABILITY','GEN_SCIENCE','ICT'].includes(s.code)?95:75, accuracyPct: ['MATH','MENTAL_ABILITY','GEN_SCIENCE','ICT'].includes(s.code)?88:72 };
+        else state.simConfig[s.code] = { attemptPct: ['BANGLA','ENGLISH','BD_AFFAIRS','INTL_AFFAIRS','ETHICS'].includes(s.code)?90:65, accuracyPct: ['BANGLA','ENGLISH','BD_AFFAIRS','INTL_AFFAIRS'].includes(s.code)?82:70 };
+      });
+      renderMain();
+    });
+  }
+
+  document.getElementById('modal-close').onclick = () => document.getElementById('detail-modal').classList.add('hidden');
+  document.getElementById('detail-modal').onclick = e => { if (e.target.id === 'detail-modal') e.target.classList.add('hidden'); };
+  
+  // Standalone theme switcher
+  const rootEl = document.documentElement;
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    rootEl.classList.add('dark');
+  }
+  const tbtn = document.getElementById('theme-toggle-btn');
+  if (tbtn) {
+    const syncLbl = () => { tbtn.textContent = rootEl.classList.contains('dark') ? 'Theme: Dark' : 'Theme: Light'; };
+    syncLbl();
+    tbtn.onclick = () => { rootEl.classList.toggle('dark'); syncLbl(); window.dispatchEvent(new Event('themechange')); };
+  }
+
+  window.addEventListener('themechange', renderMain);
+  renderMain();
+})();
+</script>
+</body>
+</html>
