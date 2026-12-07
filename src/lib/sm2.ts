@@ -1,68 +1,85 @@
+import type { CardState } from '../types';
+
 /**
- * SuperMemo 2 (SM-2) Spaced Repetition Algorithm Implementation
- * Calculates next review interval, ease factor, and repetition count based on user quality rating (1-4).
- * Ratings:
- * 1 = Again (Complete blackout, restart)
- * 2 = Hard (Correct response with significant hesitation)
- * 3 = Good (Correct response with normal effort)
- * 4 = Easy (Instant, effortless recall)
+ * SM-2 spaced repetition with Anki-style 4-button ratings.
+ *   1 = Again (forgot)   2 = Hard   3 = Good   4 = Easy
+ *
+ * Fixes vs the previous implementation:
+ *  - callers used to pass (rating, interval, ease, reps) in the wrong order;
+ *    this takes the whole CardState so that can't happen again.
+ *  - "Hard" no longer resets progress, and "Easy" gets a bonus.
+ *  - a lapse (Again) is due again in 10 minutes, not tomorrow.
  */
 
-export interface SM2Result {
-  easeFactor: number;
-  intervalDays: number;
-  repetitionCount: number;
-  nextReviewDate: string;
+export type Rating = 1 | 2 | 3 | 4;
+
+export function newCardState(now = new Date()): CardState {
+  return { ease: 2.5, interval: 0, reps: 0, lapses: 0, due: now.toISOString() };
 }
 
-export function calculateSM2(
-  rating: 1 | 2 | 3 | 4,
-  currentEaseFactor: number = 2.5,
-  currentIntervalDays: number = 0,
-  currentRepetitions: number = 0
-): SM2Result {
-  // Map 1-4 scale to standard SM-2 (0-5 scale, where 1->1, 2->3, 3->4, 4->5)
-  const qMap: Record<1 | 2 | 3 | 4, number> = {
-    1: 1, // Again
-    2: 3, // Hard
-    3: 4, // Good
-    4: 5, // Easy
-  };
-  const q = qMap[rating];
+const MIN_EASE = 1.3;
 
-  let easeFactor = currentEaseFactor;
-  let intervalDays = currentIntervalDays;
-  let repetitionCount = currentRepetitions;
+export function schedule(prev: CardState | undefined, rating: Rating, now = new Date()): CardState {
+  const s = prev ?? newCardState(now);
+  let { ease, interval, reps, lapses } = s;
+  let dueMs: number;
 
-  if (q >= 3) {
-    if (repetitionCount === 0) {
-      intervalDays = 1;
-    } else if (repetitionCount === 1) {
-      intervalDays = 6;
-    } else {
-      intervalDays = Math.round(intervalDays * easeFactor);
-    }
-    repetitionCount += 1;
+  if (rating === 1) {
+    lapses += 1;
+    reps = 0;
+    interval = 0;
+    ease = Math.max(MIN_EASE, ease - 0.2);
+    dueMs = now.getTime() + 10 * 60 * 1000;
   } else {
-    // Failure (Again)
-    repetitionCount = 0;
-    intervalDays = 1;
+    if (reps === 0) {
+      interval = rating === 4 ? 4 : rating === 3 ? 1 : 1;
+    } else if (reps === 1) {
+      interval = rating === 4 ? 7 : rating === 3 ? 4 : 2;
+    } else {
+      const base = Math.max(1, interval);
+      const factor = rating === 2 ? 1.2 : rating === 3 ? ease : ease * 1.3;
+      interval = Math.max(base + 1, Math.round(base * factor));
+    }
+    if (rating === 2) ease = Math.max(MIN_EASE, ease - 0.15);
+    if (rating === 4) ease = ease + 0.15;
+    reps += 1;
+    interval = Math.min(interval, 365);
+    const due = new Date(now);
+    due.setDate(due.getDate() + interval);
+    due.setHours(4, 0, 0, 0); // due at the start of that study day
+    dueMs = due.getTime();
   }
-
-  // Adjust Ease Factor (EF' = EF + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)))
-  easeFactor = easeFactor + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02));
-  if (easeFactor < 1.3) {
-    easeFactor = 1.3;
-  }
-
-  // Calculate Next Review Date
-  const nextDate = new Date();
-  nextDate.setDate(nextDate.getDate() + intervalDays);
 
   return {
-    easeFactor: Number(easeFactor.toFixed(2)),
-    intervalDays,
-    repetitionCount,
-    nextReviewDate: nextDate.toISOString(),
+    ease: Math.round(ease * 100) / 100,
+    interval,
+    reps,
+    lapses,
+    due: new Date(dueMs).toISOString(),
+    last: now.toISOString(),
+    lastRating: rating,
   };
+}
+
+/** Human preview of the next interval for each button, e.g. "১০ মি", "৪ দিন". */
+export function previewIntervals(prev: CardState | undefined, now = new Date()): Record<Rating, number> {
+  const out = {} as Record<Rating, number>;
+  ([1, 2, 3, 4] as Rating[]).forEach((r) => {
+    const next = schedule(prev, r, now);
+    out[r] = r === 1 ? 0 : next.interval;
+  });
+  return out;
+}
+
+export function isDue(state: CardState | undefined, now = new Date()): boolean {
+  if (!state) return false;
+  return new Date(state.due).getTime() <= now.getTime();
+}
+
+/** Mastery bucket for a card. */
+export function cardStage(state: CardState | undefined): 'new' | 'learning' | 'young' | 'mature' {
+  if (!state || (state.reps === 0 && !state.last)) return 'new';
+  if (state.reps === 0 || state.interval < 2) return 'learning';
+  if (state.interval < 21) return 'young';
+  return 'mature';
 }

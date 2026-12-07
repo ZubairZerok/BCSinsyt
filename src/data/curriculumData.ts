@@ -1,4 +1,4 @@
-import { Lesson, Unit, SyllabusIntelligence } from '../types';
+import type { Lesson } from '../types';
 
 export interface SubtopicCurriculum {
   id: string;
@@ -23,7 +23,6 @@ export interface SubjectCurriculum {
   subjectCode: string;
   nameBn: string;
   nameEn: string;
-  totalMarks: number;
   descriptionBn: string;
   units: UnitCurriculum[];
 }
@@ -33,8 +32,7 @@ export const CURRICULUM_DATA: Record<string, SubjectCurriculum> = {
     subjectCode: 'BANGLA',
     nameBn: 'বাংলা ভাষা ও সাহিত্য',
     nameEn: 'Bengali Language & Literature',
-    totalMarks: 35,
-    descriptionBn: 'বিসিএস প্রিলিমিনারি সিলেবাসে বাংলা সাহিত্য থেকে ২০ নম্বর এবং বাংলা ব্যাকরণ ও ভাষা থেকে ১৫ নম্বরের প্রশ্ন আসে।',
+        descriptionBn: 'বিসিএস প্রিলিমিনারি সিলেবাসে বাংলা সাহিত্য থেকে ২০ নম্বর এবং বাংলা ব্যাকরণ ও ভাষা থেকে ১৫ নম্বরের প্রশ্ন আসে।',
     units: [
       {
         id: 'unit_bangla_ancient_medieval',
@@ -344,8 +342,7 @@ export const CURRICULUM_DATA: Record<string, SubjectCurriculum> = {
     subjectCode: 'BD_AFFAIRS',
     nameBn: 'বাংলাদেশ বিষয়াবলী',
     nameEn: 'Bangladesh Affairs',
-    totalMarks: 30,
-    descriptionBn: 'সংবিধান, মুক্তিযুদ্ধ, ইতিহাস, অর্থনীতি, ভৌগোলিক সীমানা ও শাসনব্যবস্থার সমন্বিত প্ল্যাটফর্ম।',
+        descriptionBn: 'সংবিধান, মুক্তিযুদ্ধ, ইতিহাস, অর্থনীতি, ভৌগোলিক সীমানা ও শাসনব্যবস্থার সমন্বিত প্ল্যাটফর্ম।',
     units: [
       {
         id: 'unit_constitution',
@@ -537,8 +534,7 @@ export const CURRICULUM_DATA: Record<string, SubjectCurriculum> = {
     subjectCode: 'ENGLISH',
     nameBn: 'ইংরেজি ভাষা ও সাহিত্য',
     nameEn: 'English Language & Literature',
-    totalMarks: 35,
-    descriptionBn: 'ইংরেজি সাহিত্যের যুগবিভাগ, প্রধান সাহিত্যিক ও ব্যাকরণিক কাঠামোর সামগ্রিক বিশ্লেষণ।',
+        descriptionBn: 'ইংরেজি সাহিত্যের যুগবিভাগ, প্রধান সাহিত্যিক ও ব্যাকরণিক কাঠামোর সামগ্রিক বিশ্লেষণ।',
     units: [
       {
         id: 'unit_eng_lit_periods',
@@ -713,109 +709,4 @@ export const CURRICULUM_DATA: Record<string, SubjectCurriculum> = {
       },
     ],
   },
-};
-
-export const GLOBAL_SYLLABUS_INTELLIGENCE: SyllabusIntelligence = {
-  subjectCode: 'GLOBAL',
-  subjectNameBn: 'সার্বিক বিসিএস সিলেবাস বুদ্ধিমত্তা',
-  totalPyqAnalysed: 2450,
-  highYieldTopics: [
-    {
-      titleBn: 'সংবিধানের ৩য় ভাগ: মৌলিক অধিকার (অনুচ্ছেদ ২৭-৪৪)',
-      unitTitleBn: 'বাংলাদেশ বিষয়াবলী • সংবিধান ও শাসনব্যবস্থা',
-      pyqCount: 22,
-      frequencyDescriptionBn: 'গত ১০টি বিসিএস প্রিলিতে শতভাগ (১০/১০) উপস্থিতি। প্রতি পরীক্ষায় গড়ে ২.৫টি প্রশ্ন।',
-      importanceLevel: 'high_yield',
-      lessonSlug: 'articles-26-to-47-rights',
-      routePath: '/learn/BD_AFFAIRS/constitution-governance/fundamental-rights/articles-26-to-47-rights',
-    },
-    {
-      titleBn: 'চর্যাপদ: আবিষ্কার, ভাষা, তাত্ত্বিক দর্শন ও পদকর্তাগণ',
-      unitTitleBn: 'বাংলা ভাষা ও সাহিত্য • প্রাচীন ও মধ্যযুগীয় সাহিত্য',
-      pyqCount: 14,
-      frequencyDescriptionBn: 'গত ১০টি বিসিএস পরীক্ষায় ৮ বার এসেছে। আদি সাহিত্য থেকে সর্বোচ্চ প্রায়োরিটি।',
-      importanceLevel: 'high_yield',
-      lessonSlug: 'charyapada-discovery-analysis',
-      routePath: '/learn/BANGLA/ancient-medieval/charyapada/charyapada-discovery-analysis',
-    },
-    {
-      titleBn: 'The Romantic Period: Wordsworth, Keats, Shelley & Coleridge',
-      unitTitleBn: 'English Literature • Literary Eras',
-      pyqCount: 18,
-      frequencyDescriptionBn: 'ইংরেজি সাহিত্য অংশের সর্বোচ্চ রিপিটেড টপিক। গড়ে প্রতি বছর ৩-৪টি প্রশ্ন আসে।',
-      importanceLevel: 'high_yield',
-      lessonSlug: 'major-romantic-poets',
-      routePath: '/learn/ENGLISH/literary-periods/romantic-period/major-romantic-poets',
-    },
-  ],
-  weakestAreas: [
-    {
-      topicBn: 'জাতীয় বাজেট, মুদ্রানীতি ও ব্যাংক ব্যবস্থা',
-      studentAccuracy: 42,
-      errorCount: 18,
-      recommendedActionBn: 'অর্থনৈতিক সমীক্ষা ২০২৪ ও বাজেট ডাটাবেজ কুইজ রি-টেক করুন।',
-      routePath: '/learn/BD_AFFAIRS',
-    },
-    {
-      topicBn: 'মধ্যযুগের মঙ্গলকাব্য ও অনুবাদ সাহিত্য',
-      studentAccuracy: 51,
-      errorCount: 12,
-      recommendedActionBn: 'অন্নদামঙ্গল ও পদ্মাবতীর ফ্ল্যাশকার্ডগুলো আজই রিভাইজ করুন।',
-      routePath: '/learn/BANGLA',
-    },
-  ],
-  overdueRevisions: [
-    {
-      titleBn: 'সংবিধানের অনুচ্ছেদ ২৭-৪৪ ফ্ল্যাশকার্ড ডেকের ১২টি কার্ড',
-      daysOverdue: 14,
-      cardCount: 12,
-      routePath: '/revision',
-    },
-    {
-      titleBn: 'রোমান্টিক কবিদের বিখ্যাত কোটেশন ও উপাধি',
-      daysOverdue: 8,
-      cardCount: 7,
-      routePath: '/revision',
-    },
-  ],
-  trendInsights: [
-    {
-      topicBn: 'সংবিধানের মৌলিক অধিকার ও অনুচ্ছেদভিত্তিক প্রয়োগ',
-      insightBn: 'সাম্প্রতিক বিসিএস (৪৩তম-৪৬তম) পরীক্ষায় সরাসরি অনুচ্ছেদ নম্বরের চেয়ে অনুচ্ছেদের ভেতরের দফা (Clause) ও ব্যতিক্রম থেকে বেশি প্রশ্ন আসছে।',
-      trendType: 'pattern_shift',
-      evidenceBn: '৪৬তম বিসিএসে অনুচ্ছেদ ২৮(২) ও ৪৪তম বিসিএসে অনুচ্ছেদ ৩৯(২)(ক) সংক্রান্ত প্রশ্ন।',
-    },
-    {
-      topicBn: 'ইংরেজি সাহিত্যের কোটেশন ও থিম্যাটিক অ্যানালাইসিস',
-      insightBn: 'কেবল সাহিত্যিকের নাম নয়, বিখ্যাত উক্তিটি কোন কবিতার এবং এর মূল ভাব কী- তা বেশি জানতে চাওয়া হচ্ছে।',
-      trendType: 'pattern_shift',
-      evidenceBn: '৪৫তম বিসিএসে "If Winter comes..." এবং ৪৩তম বিসিএসে "Water, water everywhere..." এর প্রেক্ষাপট।',
-    },
-  ],
-  studyRecommendations: [
-    {
-      titleBn: 'সংবিধানের ৩য় ভাগ: মৌলিক অধিকার (অনুচ্ছেদ ২৭ হতে ৪৪)',
-      subjectNameBn: 'বাংলাদেশ বিষয়াবলী',
-      priority: 'high',
-      rationaleBn: 'বিসিএস প্রিলিমিনারিতে এটি সর্বোচ্চ নম্বর উৎপাদক অধ্যায় (গড়ে ৩ নম্বর)।',
-      routePath: '/learn/BD_AFFAIRS/constitution-governance/fundamental-rights/articles-26-to-47-rights',
-      readTimeMinutes: 15,
-    },
-    {
-      titleBn: 'চর্যাপদ: আবিষ্কার, ভাষা, তাত্ত্বিক দর্শন ও পদকর্তাগণ',
-      subjectNameBn: 'বাংলা ভাষা ও সাহিত্য',
-      priority: 'high',
-      rationaleBn: 'বাংলা প্রাচীন যুগের এই একটি অধ্যায় থেকেই প্রিলিমিনারিতে ২ নম্বর নিশ্চিত করা সম্ভব।',
-      routePath: '/learn/BANGLA/ancient-medieval/charyapada/charyapada-discovery-analysis',
-      readTimeMinutes: 12,
-    },
-    {
-      titleBn: 'রোমান্টিক যুগ: বৈশিষ্ট্য ও প্রধান কবিগণ',
-      subjectNameBn: 'ইংরেজি ভাষা ও সাহিত্য',
-      priority: 'medium',
-      rationaleBn: 'রোমান্টিক যুগের ৪ প্রধান কবির সৃষ্টি ও কোটেশন নিয়মিত রিভিশন রাখলে ৩ নম্বর নিশ্চিত হয়।',
-      routePath: '/learn/ENGLISH/literary-periods/romantic-period/major-romantic-poets',
-      readTimeMinutes: 14,
-    },
-  ],
 };

@@ -1,0 +1,13 @@
+{
+  "name": "BCSinsyt — বিসিএস প্রস্তুতি",
+  "short_name": "BCSinsyt",
+  "description": "বিসিএস প্রিলিমিনারি, লিখিত ও ভাইভা প্রস্তুতির স্মার্ট সঙ্গী",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#F7FEE7",
+  "lang": "bn",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,70 +1,88 @@
 /** @type {import('tailwindcss').Config} */
+import defaultTheme from 'tailwindcss/defaultTheme';
+
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
       colors: {
-        background: '#FFFFFF',
-        surface: {
-          DEFAULT: '#FAFAFA',
-          50: '#F9FAFB',
-          100: '#F3F4F6',
-          200: '#E5E7EB',
-          300: '#D1D5DB',
-        },
+        // Primary accent — lime. Paired with dark ink text for contrast.
         brand: {
-          50: '#E8FAF0',
-          100: '#CFF5DD',
-          200: '#A3ECC0',
-          300: '#6EE09F',
-          400: '#32D27A',
-          500: '#05DF72', // Primary Light Electric Green
-          600: '#00C862',
-          700: '#00A34E',
-          800: '#037E3E',
-          900: '#066835',
-          950: '#013A1C',
+          50: '#F7FEE7',
+          100: '#ECFCCB',
+          200: '#D9F99D',
+          300: '#BEF264',
+          400: '#A3E635',
+          500: '#84CC16',
+          600: '#65A30D',
+          700: '#4D7C0F',
+          800: '#3F6212',
+          900: '#365314',
+          950: '#1A2E05',
         },
-        dark: {
-          DEFAULT: '#0A0D14',
-          50: '#F8F9FA',
-          100: '#F1F3F5',
-          200: '#E9ECEF',
-          300: '#CED4DA',
-          400: '#868E96',
-          500: '#495057',
-          600: '#343A40',
-          700: '#212529',
-          800: '#151922',
-          900: '#0A0D14',
+        // Neutral ink scale (slightly green-tinted slate)
+        ink: {
+          DEFAULT: '#0C1410',
+          50: '#F6F8F7',
+          100: '#EDF1EF',
+          200: '#DDE4E0',
+          300: '#BCC7C1',
+          400: '#8D9A93',
+          500: '#66736C',
+          600: '#4B5751',
+          700: '#333D38',
+          800: '#1E2622',
+          900: '#0C1410',
         },
       },
       fontFamily: {
-        sans: ['Inter', 'Hind Siliguri', 'system-ui', 'sans-serif'],
-        bengali: ['Hind Siliguri', 'Noto Sans Bengali', 'sans-serif'],
-        mono: ['JetBrains Mono', 'IBM Plex Mono', 'monospace'],
+        sans: ['Inter', '"Hind Siliguri"', ...defaultTheme.fontFamily.sans],
+        bengali: ['"Hind Siliguri"', 'Inter', ...defaultTheme.fontFamily.sans],
+      },
+      borderRadius: {
+        '4xl': '2rem',
       },
       boxShadow: {
-        subtle: '0 1px 2px 0 rgba(0, 0, 0, 0.04)',
-        card: '0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05)',
-        'card-hover': '0 4px 12px -2px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.04)',
-        glow: '0 0 15px rgba(5, 223, 114, 0.25)',
-        'glow-sm': '0 0 8px rgba(5, 223, 114, 0.2)',
-      },
-      animation: {
-        'pulse-subtle': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        'fade-in': 'fadeIn 0.2s ease-out forwards',
-        'slide-up': 'slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        glass: '0 1px 0 0 rgba(255,255,255,0.85) inset, 0 10px 30px -14px rgba(12,20,16,0.18), 0 0 0 1px rgba(12,20,16,0.045)',
+        'glass-lg': '0 1px 0 0 rgba(255,255,255,0.9) inset, 0 24px 60px -24px rgba(12,20,16,0.28), 0 0 0 1px rgba(12,20,16,0.05)',
+        lime: '0 10px 24px -10px rgba(132,204,22,0.75)',
+        'lime-sm': '0 6px 14px -8px rgba(132,204,22,0.8)',
       },
       keyframes: {
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
+        'fade-in': { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+        'rise-in': {
+          '0%': { opacity: '0', transform: 'translateY(10px)' },
+          '100%': { opacity: '1', transform: 'none' },
         },
-        slideUp: {
-          '0%': { opacity: '0', transform: 'translateY(8px)' },
-          '100%': { opacity: '1', transform: 'translateY(0)' },
+        'sheet-up': {
+          '0%': { transform: 'translateY(100%)' },
+          '100%': { transform: 'none' },
         },
+        'pop-in': {
+          '0%': { opacity: '0', transform: 'scale(0.96)' },
+          '100%': { opacity: '1', transform: 'none' },
+        },
+        'slide-left': {
+          '0%': { transform: 'translateX(100%)' },
+          '100%': { transform: 'none' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translate3d(0,0,0) scale(1)' },
+          '50%': { transform: 'translate3d(0,-18px,0) scale(1.04)' },
+        },
+        shimmer: {
+          '0%': { backgroundPosition: '-400px 0' },
+          '100%': { backgroundPosition: '400px 0' },
+        },
+      },
+      animation: {
+        'fade-in': 'fade-in 0.2s ease-out both',
+        'rise-in': 'rise-in 0.35s cubic-bezier(0.16,1,0.3,1) both',
+        'sheet-up': 'sheet-up 0.32s cubic-bezier(0.16,1,0.3,1) both',
+        'pop-in': 'pop-in 0.2s cubic-bezier(0.16,1,0.3,1) both',
+        'slide-left': 'slide-left 0.3s cubic-bezier(0.16,1,0.3,1) both',
+        float: 'float 14s ease-in-out infinite',
+        shimmer: 'shimmer 1.4s linear infinite',
       },
     },
   },

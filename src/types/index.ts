@@ -1,405 +1,331 @@
-// Domain & UI Types for BCSinsyt
+// Domain types for BCSinsyt
+
+export type SubjectCode =
+  | 'BANGLA'
+  | 'ENGLISH'
+  | 'BD_AFFAIRS'
+  | 'INTL_AFFAIRS'
+  | 'MATH'
+  | 'GEN_SCIENCE'
+  | 'ICT'
+  | 'MENTAL_ABILITY'
+  | 'ETHICS'
+  | 'GEOGRAPHY';
 
 export type Stage = 'Preliminary' | 'Written' | 'Viva' | 'All-Rounder';
-export type UserRole = 'candidate' | 'mentor' | 'admin';
-
-export interface UserProfile {
-  id: string;
-  email: string;
-  fullName: string;
-  avatarUrl?: string;
-  targetBcsBatch: number; // e.g. 47
-  targetCadre: string; // 'Administration', 'Police', 'Foreign Affairs', etc.
-  prepStage: Stage;
-  dailyStudyGoalHours: number;
-  streakCount: number;
-  lastActiveDate: string;
-  xp: number;
-  eloRating: number;
-  readinessScore: number; // 0 - 100
-  role: UserRole;
-  university: string;
-  district: string;
-}
+export type OptionKey = 'A' | 'B' | 'C' | 'D';
+export type Difficulty = 'easy' | 'medium' | 'hard';
 
 export interface Subject {
-  id: string;
-  code: string;
-  nameEn: string;
+  code: SubjectCode;
   nameBn: string;
-  totalMarks: number;
-  iconName: string;
-  orderIndex: number;
-  completionPercentage: number;
-  masteryPercentage: number;
-  accuracyPercentage: number;
-  revisionDebtCards: number;
-  weakestTopicBn: string;
-  unitsCount: number;
-  conceptsCount: number;
+  nameEn: string;
+  /** Marks in the revised (50th BCS onward) preliminary syllabus. Sum = 200. */
+  marks: number;
+  /** Marks in the pre-50th syllabus. */
+  legacyMarks: number;
+  icon: string;
+  subdivisions: { name: string; legacy: number; latest: number }[];
+  strategyNote: string;
 }
 
-export interface Unit {
-  id: string;
-  subjectId: string;
-  titleEn: string;
-  titleBn: string;
-  orderIndex: number;
-  subtopics: Subtopic[];
-}
-
-export interface Subtopic {
-  id: string;
-  unitId: string;
-  titleEn: string;
-  titleBn: string;
-  weightPercentage: number;
-  concepts: Concept[];
-}
-
-export interface Concept {
-  id: string;
-  subtopicId: string;
-  tagCode: string; // e.g. "BD-CONST-ART27"
-  titleEn: string;
-  titleBn: string;
-  summaryExplanationBn: string;
-  deepDiveExplanationBn: string;
-  keyFacts: string[];
-  constitutionalArticles?: string[];
-  masteryPercentage: number;
-  isCompleted: boolean;
-  pyqCount: number;
-  flashcardsCount: number;
-  writtenQuestionsCount: number;
-  relatedCurrentAffairs?: string[];
-}
-
-export type ImportanceLevel = 'high_yield' | 'core' | 'supporting' | 'rare';
-
-export interface KeyFactTable {
-  title: string;
-  headers: string[];
-  rows: string[][];
-}
-
-export interface MnemonicItem {
-  title: string;
-  memoryTrickBn: string;
-  explanationBn: string;
-}
-
-export interface BcsFocusPoint {
-  title: string;
-  type: 'preliminary' | 'written' | 'viva' | 'high_yield';
-  points: string[];
-}
-
-export interface LessonCheckpointQuiz {
-  id: string;
-  questionTextBn: string;
-  options: { key: 'A' | 'B' | 'C' | 'D'; textBn: string; isCorrect: boolean }[];
-  explanationBn: string;
-}
-
-export interface TrendAlert {
-  type: 'pattern_shift' | 'high_frequency' | 'recent_update';
-  messageBn: string;
-  evidenceBn: string;
-}
-
-export interface Lesson {
-  id: string;
-  slug: string;
-  subtopicId: string;
-  unitId: string;
-  subjectCode: string;
-  titleBn: string;
-  titleEn: string;
-  subtitleBn?: string;
-  orderIndex: number;
-  readTimeMinutes: number;
-  importanceLevel: ImportanceLevel;
-  pyqFrequencyScore: number; // e.g. 8 (appeared 8 times in past 10 exams)
-  pyqCount: number;
-  mcqCount: number;
-  flashcardsCount: number;
-  writtenQuestionsCount: number;
-  
-  // Interactive Textbook Content
-  contentMarkdown: string;
-  bcsFocusPoints: BcsFocusPoint[];
-  mnemonics: MnemonicItem[];
-  keyFactTables: KeyFactTable[];
-  relatedPyqs: { bcsBatch: string; questionText: string; answerText: string; note?: string }[];
-  checkpointQuiz: LessonCheckpointQuiz[];
-  relatedConceptTags: string[];
-  trendAlert?: TrendAlert | null;
-
-  // Student Telemetry / State
-  isCompleted?: boolean;
-  completedAt?: string;
-  isBookmarked?: boolean;
-  masteryScore?: number;
-  lastStudiedAt?: string;
-  revisionDebt?: boolean;
-}
-
-export interface SyllabusIntelligence {
-  subjectCode: string;
-  subjectNameBn: string;
-  totalPyqAnalysed: number;
-  highYieldTopics: {
-    titleBn: string;
-    unitTitleBn: string;
-    pyqCount: number;
-    frequencyDescriptionBn: string;
-    importanceLevel: ImportanceLevel;
-    lessonSlug: string;
-    routePath: string;
-  }[];
-  weakestAreas: {
-    topicBn: string;
-    studentAccuracy: number;
-    errorCount: number;
-    recommendedActionBn: string;
-    routePath: string;
-  }[];
-  overdueRevisions: {
-    titleBn: string;
-    daysOverdue: number;
-    cardCount: number;
-    routePath: string;
-  }[];
-  trendInsights: {
-    topicBn: string;
-    insightBn: string;
-    trendType: 'pattern_shift' | 'high_frequency' | 'recent_update';
-    evidenceBn: string;
-  }[];
-  studyRecommendations: {
-    titleBn: string;
-    subjectNameBn: string;
-    priority: 'high' | 'medium';
-    rationaleBn: string;
-    routePath: string;
-    readTimeMinutes: number;
-  }[];
-}
-
-export interface UserLessonNote {
-  id: string;
-  lessonId: string;
-  content: string;
-  createdAt: string;
-  updatedAt: string;
-}
-
-export interface UserLessonProgress {
-  lessonId: string;
-  isCompleted: boolean;
-  completedAt?: string;
-  timeSpentSeconds: number;
-  quizScore?: number;
-  quizTotal?: number;
-  isBookmarked: boolean;
-  lastStudiedAt: string;
+export interface TopicIntel {
+  id: string; // `${tableId}:${sn}`
+  subject: SubjectCode;
+  table: string;
+  subdivision: string;
+  nameBn: string;
+  nameEn: string;
+  /** Questions per exam, oldest → newest: 35th…46th */
+  byExam: number[];
+  /** Total across the 10 general BCS exams */
+  total: number;
+  recentAvg: number;
+  trend: 'SURGING' | 'RISING' | 'STEADY' | 'COOLING' | 'DECLINING' | 'DORMANT' | string;
+  tier: 'S' | 'A' | 'B' | 'C';
+  projected: number;
+  consistency: number;
 }
 
 export interface QuestionOption {
-  id: string;
-  key: 'A' | 'B' | 'C' | 'D';
+  key: OptionKey;
   textBn: string;
-  textEn?: string;
   isCorrect: boolean;
 }
 
 export interface Question {
   id: string;
-  conceptId?: string;
-  subjectId: string;
-  subjectCode: string;
+  subjectCode: SubjectCode;
+  topicId?: string;
   questionTextBn: string;
-  questionTextEn?: string;
   options: QuestionOption[];
-  correctOptionKey: 'A' | 'B' | 'C' | 'D';
+  correctOptionKey: OptionKey;
   explanationBn: string;
-  difficulty: 'easy' | 'medium' | 'hard';
-  isPyq: boolean;
-  pyqBcsBatch?: number; // e.g. 45th BCS
-  pyqExamType?: string;
-  isDynamicFact?: boolean;
+  difficulty: Difficulty;
   sourceReference: string;
-  status: 'verified' | 'draft' | 'flagged';
   tags: string[];
+  /** true when authored by the user in the Content Studio */
+  custom?: boolean;
 }
 
-export type TestMode =
-  | 'quick'
-  | 'topic'
-  | 'weakness'
-  | 'pyq'
-  | 'mixed'
-  | 'timed'
-  | 'full_mock'
-  | 'live_battle';
+export type TestMode = 'quick' | 'subject' | 'weakness' | 'mixed' | 'sprint' | 'custom' | 'retry' | 'topic';
 
 export type CognitiveErrorType =
+  | 'optimal'
   | 'knowledge_gap'
   | 'rushed_guess'
   | 'concept_confusion'
   | 'low_confidence_switch'
   | 'calculation_error'
-  | 'misread_question'
-  | 'optimal';
+  | 'unanswered';
 
-export interface UserAnswerRecord {
+export interface AnswerRecord {
   questionId: string;
-  selectedOptionKey: 'A' | 'B' | 'C' | 'D' | null;
+  selected: OptionKey | null;
   isCorrect: boolean;
   timeSpentSeconds: number;
-  switchedOption: boolean;
-  initialOptionKey?: 'A' | 'B' | 'C' | 'D';
-  cognitiveDiagnosis: CognitiveErrorType;
+  switched: boolean;
+  firstChoice?: OptionKey;
+  flagged?: boolean;
+  diagnosis: CognitiveErrorType;
 }
 
 export interface TestResult {
   id: string;
-  testTitle: string;
-  testMode: TestMode;
+  title: string;
+  mode: TestMode;
+  subjectCode?: SubjectCode;
   totalQuestions: number;
-  attemptedCount: number;
-  correctCount: number;
-  wrongCount: number;
-  unansweredCount: number;
-  rawScore: number;
-  negativePenalty: number;
+  correct: number;
+  wrong: number;
+  unanswered: number;
+  negativeMark: number;
   netScore: number;
-  accuracyPercentage: number;
+  accuracy: number; // % of attempted
+  scorePct: number; // net / total
   totalTimeSeconds: number;
-  avgTimePerQuestion: number;
-  percentile: number;
-  predictedRank: number;
-  answers: UserAnswerRecord[];
-  cognitiveBreakdown: Record<CognitiveErrorType, number>;
-  weakestConcepts: { conceptTag: string; titleBn: string; subjectBn: string; accuracy: number }[];
+  durationSeconds: number;
+  answers: AnswerRecord[];
+  bySubject: Partial<Record<SubjectCode, { total: number; correct: number; wrong: number }>>;
+  diagnosis: Record<CognitiveErrorType, number>;
   completedAt: string;
+}
+
+export interface ExamConfig {
+  title: string;
+  mode: TestMode;
+  subjectCode?: SubjectCode;
+  questionIds: string[];
+  /** Option display order per question */
+  optionOrder: Record<string, OptionKey[]>;
+  durationSeconds: number;
+  negativeMark: number;
+  instantFeedback: boolean;
+}
+
+export interface ActiveExam extends ExamConfig {
+  id: string;
+  startedAt: number;
+  endsAt: number;
+  current: number;
+  answers: Record<string, { selected: OptionKey | null; time: number; switched: boolean; firstChoice?: OptionKey; flagged?: boolean }>;
 }
 
 export interface Flashcard {
   id: string;
-  conceptId: string;
-  conceptTitleBn: string;
-  subjectCode: string;
+  subjectCode: SubjectCode;
   frontBn: string;
   backBn: string;
-  keyTag: 'Article' | 'Date' | 'Treaty' | 'Term' | 'Author' | 'Fact';
-  sourceReference: string;
-  easeFactor: number; // default 2.5
-  intervalDays: number;
-  repetitionCount: number;
-  nextReviewDate: string;
-  lastRating?: 1 | 2 | 3 | 4; // 1: Again, 2: Hard, 3: Good, 4: Easy
-  isDue: boolean;
-  isOverdue: boolean;
+  noteBn?: string;
+  tag: string;
+  source: string;
+  custom?: boolean;
 }
 
-export type NewsCategory =
-  | 'bangladesh'
-  | 'international'
-  | 'economy'
-  | 'science_tech'
-  | 'organizations'
-  | 'appointments'
-  | 'awards';
+export interface CardState {
+  ease: number;
+  interval: number; // days
+  reps: number;
+  lapses: number;
+  due: string; // ISO
+  last?: string; // ISO
+  lastRating?: 1 | 2 | 3 | 4;
+}
 
-export interface CurrentAffairItem {
+export interface LessonCheckpointQuiz {
   id: string;
+  questionTextBn: string;
+  options: { key: OptionKey; textBn: string; isCorrect: boolean }[];
+  explanationBn: string;
+}
+
+export interface Lesson {
+  id: string;
+  slug: string;
+  subjectCode: string;
+  unitId: string;
+  subtopicId: string;
   titleBn: string;
-  titleEn?: string;
-  category: NewsCategory;
-  sourceName: string;
-  sourceTier: 1 | 2 | 3;
-  publishedDate: string;
-  summaryBn: string;
-  facts: string[];
-  examRelevanceScore: number; // 0-100
-  relatedConceptTag?: string;
-  isVerified: boolean;
+  titleEn: string;
+  subtitleBn?: string;
+  orderIndex: number;
+  readTimeMinutes: number;
+  importanceLevel: 'high_yield' | 'core' | 'supporting' | 'rare';
+  pyqFrequencyScore: number;
+  pyqCount: number;
+  mcqCount: number;
+  flashcardsCount: number;
+  writtenQuestionsCount: number;
+  contentMarkdown: string;
+  bcsFocusPoints: { title: string; type: 'preliminary' | 'written' | 'viva' | 'high_yield'; points: string[] }[];
+  mnemonics: { title: string; memoryTrickBn: string; explanationBn: string }[];
+  keyFactTables: { title: string; headers: string[]; rows: string[][] }[];
+  relatedPyqs: { bcsBatch: string; questionText: string; answerText: string; note?: string }[];
+  checkpointQuiz: LessonCheckpointQuiz[];
+  relatedConceptTags: string[];
+  trendAlert?: { type: string; messageBn: string; evidenceBn: string } | null;
+}
+
+export interface LessonProgress {
+  completed: boolean;
+  completedAt?: string;
+  timeSpentSeconds: number;
+  quizBest?: number;
+  quizTotal?: number;
+  bookmarked: boolean;
+  lastOpenedAt: string;
+}
+
+export interface LessonNote {
+  content: string;
+  updatedAt: string;
 }
 
 export interface WrittenQuestion {
   id: string;
-  subjectId: string;
-  subjectNameBn: string;
-  conceptTag?: string;
+  subjectCode: SubjectCode;
   questionBn: string;
   marks: number;
-  expectedStructure: {
-    hasIntro: boolean;
-    hasCoreAnalysis: boolean;
-    hasDataPoints: boolean;
-    hasConclusion: boolean;
-  };
+  wordTarget: number;
   modelAnswerBn: string;
   requiredKeywords: string[];
-  recommendedDiagramName?: string;
-  bcsYear?: number;
+  diagramHint?: string;
+}
+
+export interface Evaluation {
+  engine: 'ai' | 'rubric';
+  score: number;
+  outOf: number;
+  breakdown: { label: string; value: number }[];
+  strengths: string[];
+  improvements: string[];
+  matchedKeywords: string[];
+  missingKeywords: string[];
 }
 
 export interface WrittenSubmission {
   id: string;
   questionId: string;
-  submittedText: string;
-  scriptImageUrl?: string;
-  ocrExtractedText?: string;
-  aiScoreEstimate: number;
-  aiFeedback: {
-    strengths: string[];
-    weaknesses: string[];
-    structureRating: number;
-    keywordMatches: string[];
-    missingEvidence: string[];
-    actionableAdvice: string;
-  };
-  mentorScore?: number;
-  mentorFeedback?: string;
-  status: 'submitted' | 'ai_evaluated' | 'mentor_reviewed';
+  text: string;
+  words: number;
+  evaluation: Evaluation;
   submittedAt: string;
 }
 
 export interface VivaQuestion {
   id: string;
-  category: 'personal' | 'cadre' | 'bangladesh_history' | 'current_affairs' | 'ethics_situational' | 'subject_specialized';
+  category: 'personal' | 'cadre' | 'history' | 'current' | 'ethics' | 'bangladesh' | 'english';
   questionBn: string;
   guidelinesBn: string;
   keywords: string[];
+  followUps: string[];
 }
 
-export interface Circular {
+export interface VivaAttempt {
   id: string;
-  organizationName: string;
-  postTitle: string;
-  grade: number;
-  salaryScale: string;
-  minAge: number;
-  maxAge: number;
-  quotaMaxAge: number;
-  requiredDegrees: string[];
-  applicationDeadline: string;
-  examDateTentative?: string;
-  officialPdfUrl: string;
-  applicationUrl: string;
-  isActive: boolean;
-  isEligible: boolean;
-  eligibilityReason?: string;
+  questionId: string;
+  answer: string;
+  scores: { clarity: number; content: number; confidence: number };
+  feedback: string[];
+  followUp: string;
+  engine: 'ai' | 'rubric';
+  at: string;
 }
 
-export interface DailyMissionItem {
+export type NewsCategory = 'bangladesh' | 'international' | 'economy' | 'science_tech' | 'sports' | 'awards' | 'organizations';
+
+export interface CurrentAffairItem {
   id: string;
   titleBn: string;
-  durationMinutes: number;
-  type: 'revision' | 'weakness_drill' | 'topic_study' | 'written_answer';
-  targetSlug: string;
-  isCompleted: boolean;
+  category: NewsCategory;
+  date: string; // YYYY-MM-DD
+  summaryBn: string;
+  facts: string[];
+  source: string;
+  custom?: boolean;
+}
+
+export interface TrackedCircular {
+  id: string;
+  organization: string;
+  post: string;
+  deadline: string; // YYYY-MM-DD
+  link?: string;
+  maxAge?: number;
+  ageCutoffDate?: string;
+  status: 'interested' | 'applied' | 'admit' | 'exam_done';
+  notes?: string;
+  createdAt: string;
+}
+
+export interface DayActivity {
+  minutes: number;
+  questions: number;
+  correct: number;
+  cards: number;
+  lessons: number;
+  written: number;
+}
+
+export interface Profile {
+  name: string;
+  targetBatch: number;
+  targetCadre: string;
+  stage: Stage;
+  dailyGoalMinutes: number;
+  examDate?: string; // YYYY-MM-DD
+  dob?: string; // YYYY-MM-DD
+  newCardsPerDay: number;
+  onboarded: boolean;
+  createdAt: string;
+  xp: number;
+  elo: number;
+}
+
+export interface QuestionStat {
+  attempts: number;
+  correct: number;
+  lastCorrect: boolean;
+  lastAt: string;
+}
+
+export interface BattleRecord {
+  id: string;
+  level: 'easy' | 'medium' | 'hard';
+  you: number;
+  bot: number;
+  won: boolean;
+  eloDelta: number;
+  at: string;
+}
+
+export interface MissionItem {
+  id: string;
+  kind: 'revision' | 'practice' | 'learn' | 'written' | 'viva' | 'diagnostic';
+  titleBn: string;
+  detailBn: string;
+  minutes: number;
+  to: string;
+  done: boolean;
+  auto: boolean;
 }
